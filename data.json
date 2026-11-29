@@ -1,26 +1,26 @@
 {
- "updated": "2026-11-29T10:37:50.276244+09:00",
+ "updated": "2026-11-29T10:46:44.006761+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 398,
-   "adopted": 198,
-   "new": 10
+   "raw": 511,
+   "adopted": 234,
+   "new": 5
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 767,
-   "adopted": 79,
+   "raw": 775,
+   "adopted": 84,
    "new": 4
   },
   "Bingニュース": {
-   "ok": 17,
-   "ng": 5,
-   "raw": 47,
-   "adopted": 28,
-   "new": 21
+   "ok": 22,
+   "ng": 0,
+   "raw": 66,
+   "adopted": 42,
+   "new": 27
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -69,7 +69,7 @@
    "ng": 0,
    "raw": 9,
    "adopted": 9,
-   "new": 3
+   "new": 0
   }
  },
  "items": [
@@ -181,6 +181,16 @@
    "cat": "災害",
    "region": "県内・その他",
    "pub": "2026-11-29T03:52:55+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "17950b4ecf836509",
+   "title": "レゲエで若者ら熱く 玉野で初イベント ３０組出演",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uTEFmN01MNlpNOHZIWUozOGUyakhGU3VzMExoODFBRTE4a2NFS1F2WkJzSTB4WjBsTlBlT0lqdVVaY1U1RDNRY0N1Nk1oRlhvb2pKekZ4Z2Z6cXRQ?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "玉野市",
+   "pub": "2026-11-29T01:17:45+09:00",
    "event_date": ""
   },
   {
@@ -334,6 +344,16 @@
    "event_date": ""
   },
   {
+   "id": "d6f57cc1f1fa638e",
+   "title": "昭和南海地震80年を前に干拓地の災害リスク学ぶ催し 岡山",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zY3VEUXB2cjFHcGYzT0ExUjllTEROM1g1Um84NlFRUlAydTc1c0Q2aG4xZ0s2SVViX3ltbVI2WHJHdU41ZkJqQ2oySkhyYmR4ZFI0Zk1VZGRia0xaMGlN?oc=5",
+   "source": "NHKニュース",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-11-28T14:52:45+09:00",
+   "event_date": ""
+  },
+  {
    "id": "3b4981fe29ec5db0",
    "title": "秋の夜空彩る５０００発 ７日、浅口市制２０周年記念花火大会",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96SFFIZ1ZqbHJzOG5XQWs5LUtRWklMWm8tMllKdGZzSDRzQlNLczdFQkNBcEdyUVllbTd0UzltSFowREwzamUxcXJaQUlWcHNhQkNmeGswOF8ya1p1ajVBOE5DX3k5aEI1?oc=5",
@@ -378,7 +398,7 @@
    "title": "農業と福祉の連携「ノウフクマルシェ」 障害がある人の働く場を広げながら農業の担い手不足解消を【岡山】",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORFUzVlRvMS1rM0VaR3BjMlNmSm1LSkRWV0F1MGZ1UDdDeVlvSkxERnVKME9zSmw3UnZ4Sk92aG1jY2NGTnBTMzFubVhSdUJBLUNYaE1GT1VpbzFSQTJBOXVoWk14SGZFalJuXzJCMXllTXFic1RCNkdPTFFyMUtRLXlJTDZmc0drRVgwZDJIQktDSWE4MGhNUWd0d0Z3T0YtMVFXY3JJY2dCR2RTUnhCelBlZ3dLNDJKZmJiWmdMSU9QaXRa0gF0QVVfeXFMTkZtOTY3QWsxWGM2QWQyUUtKYXZKenVtR21BdHlFNlQyMUMtRFNTMjNTZHQ4OTF1RW45YWtHdUhsNTlVdmZPd0prNVR2UU1jekI5XzZDQmc2aUN3OTZsb0VsV3NsVWxWNlVuVW5JdXRUb0lTOHc?oc=5",
    "source": "ｄメニューニュース",
-   "cat": "事件",
+   "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-11-28T12:02:00+09:00",
    "event_date": ""
@@ -622,6 +642,16 @@
    "region": "県内・その他",
    "pub": "2026-11-27T17:00:00+09:00",
    "event_date": ""
+  },
+  {
+   "id": "11dd3a16bef9ee1a",
+   "title": "岡山県観光PRイベントがJR博多駅博多口賑わい交流空間で開催『巨大ガチャ』抽選に高さ2.0mの「モンスターカプセル」が登場！2026年2月28日(土)・3月1日(日)2日間開催",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzUm5Da3gxYXJYb1VqcnFjWUlDUEd5cXkxNnJlQmc4a3VJZUFCc0pjbTRkU0FYWGhGZDVzWVpjYVBEVXdyb2J6SUd2cXMzdmNPblE?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-11-27T17:00:00+09:00",
+   "event_date": "2027-02-28"
   },
   {
    "id": "3d30b9464726d33f",
@@ -2644,16 +2674,6 @@
    "event_date": ""
   },
   {
-   "id": "a8fa33b53e5b0430",
-   "title": "障害ある人が生産した農作物や加工品を販売する「ノウフクマルシェ」 11月28日 岡山市",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vclJJblRicVZndk1qMWI5LXd4cU16emtUZ2xTcGJmX1ZyYjlVTVRmVkphdTFVSko4QTY3MDZEYVc4NDExNnFIRXpYVmFTS2gz?oc=5",
-   "source": "KSBニュース",
-   "cat": "事件",
-   "region": "岡山市",
-   "pub": "2026-11-23T18:13:00+09:00",
-   "event_date": ""
-  },
-  {
    "id": "c2347221fe60390e",
    "title": "【岡山市北区】岡山一番街で「クリスマスのデザートマルシェ by ...",
    "url": "https://okayamanakaku-minamiku-higashiku.goguynet.jp/2026/11/24/ichibangai-3/",
@@ -3161,6 +3181,16 @@
    "cat": "火災",
    "region": "岡山市",
    "pub": "2026-11-22T12:08:29+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "921501023d5b0214",
+   "title": "【速報】早朝の岡山市東区で住宅火災 消防車14台が出動",
+   "url": "https://news.yahoo.co.jp/articles/43cf7e0b7356b6b0b7bd9c1752103e89ba80d3f7",
+   "source": "Yahoo!ニュース",
+   "cat": "火災",
+   "region": "岡山市",
+   "pub": "2026-11-22T11:24:00+09:00",
    "event_date": ""
   },
   {
