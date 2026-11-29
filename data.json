@@ -1,24 +1,24 @@
 {
- "updated": "2026-11-29T10:46:44.006761+09:00",
+ "updated": "2026-11-29T20:46:14.100731+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 511,
-   "adopted": 234,
-   "new": 5
+   "raw": 473,
+   "adopted": 243,
+   "new": 29
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 775,
-   "adopted": 84,
+   "raw": 769,
+   "adopted": 80,
    "new": 4
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 66,
+   "raw": 64,
    "adopted": 42,
    "new": 27
   },
@@ -67,12 +67,142 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 9,
-   "adopted": 9,
-   "new": 0
+   "raw": 5,
+   "adopted": 5,
+   "new": 3
   }
  },
  "items": [
+  {
+   "id": "7f01892628757ca6",
+   "title": "誰もが一緒に楽しめるスポーツの体験イベント『インクルーシブフェスタ』開催【岡山】（RSK山陽放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMc1lndVd5Y0hqU01oT2hwX050VzVYSXFQZ2R1YUkybUMxU2d5dmwxUmN5TlR0TE1Yc3ZBbnRzckx3bFZmSkpSTkVTVVpiaWdISVczQWNEMlFxbUhTMzFOemxlZ1dHV2dBRkJGZWtYU0ZLS0EwUUpCcC15UmVySWs?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-11-29T19:15:30+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "ec9f9ff1fe466015",
+   "title": "誰もが一緒に楽しめるスポーツの体験イベント『インクルーシブフェスタ』開催【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lcjZGOGh5SnEtOWhfdGJ0cllQWGVkODJGb2xXRUhRNFRSTXVBQ0NzdlBtZzZlMEVKZTRyY01VWUVaQURaS3lLRHZXYm5zVExyTzkwdjlmOE9TZw?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-11-29T19:08:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "957d140c7cbacb8f",
+   "title": "「動物をもっと知ってしっかり飼って」岡山市で動物と触れ合うイベント開催",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rN1hCak11cGtCRFMtNHZqd29BYjRVWGRQLTEyUjktcEs5Q0FJYUE3dS1CVTE4ZFYyR0Y5Mk5CdGYybEtaOHgtYnB0czMzQmRkUzhRbFltVnV5Zw?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "催し",
+   "region": "岡山市",
+   "pub": "2026-11-29T19:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "36b52b988a1fbc07",
+   "title": "倉敷市で殺人未遂事件 母親の首を絞めた男を逮捕 「殺そうと首を絞めた」と供述【岡山 倉敷市】（OHK岡山放送）",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMHpkV05lSEg5X2RQWWVoV29hUkJkNUszVDFWZnVHcUUtdHZtTkxxQmZFOGRRWXBFRC1mZldWZVN4anpOeXJvT0xwQXFZeXpLWXl1ZlFCMnVLSmtOTGhRNERhYXBDR3NBdTV4bzNhMzVYSzNoRUk0REFRUVplRG1NWndPZmNGSmtNY2VUWktn?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事件",
+   "region": "倉敷市",
+   "pub": "2026-11-29T18:36:01+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "a59966851411e9ad",
+   "title": "倉敷市で火事 性別不明の１人の遺体発見 住民の７９歳男性か【岡山 倉敷市】",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xNWFNYmEtWWNvMFlySzBKZGRZenlHX2F1MzFlLVVHVThqclVIMzRnaW5PM2lfdE1lUWlxbkhwOWNwamlnelFKZEg0bmRJQzRIWHFHYW1IQXBOc2lHMEhOYWt4OGtkSzZjZFNHZk9tNA?oc=5",
+   "source": "Excite エキサイト",
+   "cat": "火災",
+   "region": "倉敷市",
+   "pub": "2026-11-29T18:36:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "b43fd6c007c324f7",
+   "title": "倉敷市で火事 性別不明の１人の遺体発見 住民の７９歳男性か【岡山 倉敷市】（OHK岡山放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5Q1RiQU5NSHFreHYwNjFScW1aVGw1ZEhsSWFoMWJ3TGJhTWtZREZQRFB6d2hZSWZEQ2Zud3Vwbl9uTXdVVEVLZG1tS195RFRNcDlzcy1HLVlQbU5LSFVKZ0FRUTFkdzhZSi05TVFWSEVVUEJHck1iYi01MW5oMFE?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "火災",
+   "region": "倉敷市",
+   "pub": "2026-11-29T18:32:01+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "c318d8c5883c47b3",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】注意報を解除します。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-11-29T13:48:22+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "b9babe43c9b38804",
+   "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】注意報を解除します。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-11-29T13:48:22+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "bc98366c57deceb4",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（その他注意報）「【岡山県雷注意報】注意報を解除します。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-11-29T13:48:15+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "c49806b79f4e69cf",
+   "title": "事務所兼住宅が半焼 性別不明の遺体を発見 岡山・倉敷市（KSB瀬戸内海放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wWWVWU2VMZGs2UGVYMnpRdlA0R3Z3THZCazY2ek5lQVhaSmN3M2F1VmZ0bkt4anFIZFFoZmFEdFhOWThTaDFKbmJMdnVjUTlPT1hVeUUwdTVncVBSQ1JZN1NaOGxlWlZNVkhrZEh0VXVQclk2YWIzWndJQUs0Mmc?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "火災",
+   "region": "倉敷市",
+   "pub": "2026-11-29T13:46:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "603e9089f30ec9a5",
+   "title": "事務所兼住宅が半焼 性別不明の遺体を発見 岡山・倉敷市",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xbE8xQ1k0Z0lVZUZoZkZUY2NndXVQQ19ieUlXNFl2QlY3TExsajMwZXl6NmMzcjBURWRNV2tCb2EyU1ZXLVd0Z0VBOFRKWG80?oc=5",
+   "source": "KSBニュース",
+   "cat": "火災",
+   "region": "倉敷市",
+   "pub": "2026-11-29T13:45:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "48c51721095b6f8e",
+   "title": "岡山 倉敷 事務所兼住宅で火事 焼け跡から1人の遺体",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Wdmk3aGYxVWFzM3l4WTN6WGU3ZnkxZ01BYlI1QXhrVEZJMWR0S2xZZDFxeW9Edk96LW1hX2YyQ0daU2N4Y1NiaFl2MUVPVkczaWV0OG13RFhIUDdMc3U4?oc=5",
+   "source": "NHKニュース",
+   "cat": "火災",
+   "region": "倉敷市",
+   "pub": "2026-11-29T13:02:35+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "74f8e6bafa35e8a1",
+   "title": "岡山 倉敷 事務所兼住宅が半焼 焼け跡から1人の遺体",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91OUVJeWpoZDJocFdPNGJlVnp3bU8tVTJDYm45cnpFaDVMREtjMTdwd2c0aVY5MzFpTzAtRWYzdkw4RDN0ZFExWlZSY3VQVmlUZHNONmk1VmFUZTNQZXMw?oc=5",
+   "source": "NHKニュース",
+   "cat": "火災",
+   "region": "倉敷市",
+   "pub": "2026-11-29T12:15:00+09:00",
+   "event_date": ""
+  },
   {
    "id": "04fe6f8a9b904a64",
    "title": "倉敷市新田で建物火災【岡山】（RSK山陽放送）",
@@ -88,6 +218,16 @@
    "title": "倉敷市新田で建物火災【岡山】",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJNjBwTEw2N3d2cHppUTJSWGdrTEVXa0o0UHdQWnVrNTFPNDdvdmJrT1ZwcnVtbThoZGVxNUZOYktHZWtuejZQQzlfT005REFmQjl5RVF1aVpwcFk40gFiQVVfeXFMTmkwSHhoenBDQjk5di1hRVFQNlFZajNyRVVWUFZnRVBxZWpiTTVIbTI2d1lZWTd0VVA0Z055czVpWkNuaXY5SlNqOFRidE1IVjJRVDNNT19yaWU1VVB2RGF0VGc?oc=5",
    "source": "Infoseek",
+   "cat": "火災",
+   "region": "倉敷市",
+   "pub": "2026-11-29T10:14:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "8830faae46b42538",
+   "title": "焼け跡から性別の分からない1人の遺体 倉敷市新田で建設会社の事務所を焼く火事【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ENlNBdkljSndtZ2NMenk5aDdGTWwwN19YbTdBSlUwdDdwVzM3LXBXOTVLUmVaNFZqcDNRcWp5b29zM3RfaVhXWElqRGc1bnI2M1JKTGJ5VWdJdw?oc=5",
+   "source": "TBS NEWS DIG",
    "cat": "火災",
    "region": "倉敷市",
    "pub": "2026-11-29T10:14:00+09:00",
@@ -121,6 +261,76 @@
    "cat": "災害",
    "region": "県内・その他",
    "pub": "2026-11-29T10:02:31+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "c384cbafcfb0b3cf",
+   "title": "倉敷市で殺人未遂事件 母親の首を絞めた男を逮捕 「殺そうと首を ...",
+   "url": "https://www.fnn.jp/articles/-/1161644",
+   "source": "FNNプライムオンライン",
+   "cat": "事件",
+   "region": "倉敷市",
+   "pub": "2026-11-29T10:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "88fa8f320aff9f8a",
+   "title": "倉敷市で火事 性別不明の1人の遺体発見 住民の79歳男性か【岡山 ...",
+   "url": "https://topics.smt.docomo.ne.jp/article/ohk/region/ohk-34109",
+   "source": "dメニューニュース",
+   "cat": "火災",
+   "region": "倉敷市",
+   "pub": "2026-11-29T10:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "f51a347e16f4b308",
+   "title": "ファジアーノ岡山が主催 インクルーシブフェスタ開催 誰もが ...",
+   "url": "https://www.fnn.jp/articles/-/1161645",
+   "source": "FNNプライムオンライン",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-11-29T10:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "7690068a9797ac09",
+   "title": "岡山 倉敷市新田で火災 炎が上がる",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFSjliYzlCUWJmalQwMk8zS2tvZDJxYjdTcTdSZmxKdjctXzRGams5VkhITVRGRXVtV0N2aEpoMUhMdEFSVDZja0ljcmZZZmlkS0s1ZUVsY3pZd3B2UHNTMlRHcDVvVndyZjhhZ0NCMFc?oc=5",
+   "source": "https://newsdigest.jp/",
+   "cat": "火災",
+   "region": "倉敷市",
+   "pub": "2026-11-29T09:59:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "c6bd128414020ec1",
+   "title": "57歳母親の首絞め殺害しようとした疑い 容疑で34歳男逮捕 倉敷署（山陽新聞デジタル）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wSlJnekx0Q2twSkdNbXdmTmlQTUJ4b0NZS1hLdzJCb1RCYVVyc3BQajdOSmN1MENXcWZObU9YWjd1NUxFZ3BmVGJhMEZKS0QxTHVYMThQTEtPc0ZadlM0dXdQX1JhSkFqUzNtcFB5SHFMcEI4UHhIYlhLSDdTNlk?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事件",
+   "region": "倉敷市",
+   "pub": "2026-11-29T09:16:03+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "92b1c673275a39f3",
+   "title": "赤磐の小学校再編・統合 変遷を紹介する企画展 山陽郷土資料館、明治からの校旗など100点展示",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBld3Y4UXpvb0tOakRmUmotN01oQWYzUkNPR1BOR2VDS0lVdXZhQUVvanE4TXBFSi1oS2tiREJKdmtGOEl0MlFMQWFiZFFDUzJjV0xjUkdWS0NYMS1uZlZ2OEFZOElULWJuXzhKMXNMVFNYTS1sbmc?oc=5",
+   "source": "Excite エキサイト",
+   "cat": "催し",
+   "region": "赤磐市",
+   "pub": "2026-11-29T08:50:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "06ce126c14cda7d1",
+   "title": "赤磐の小学校再編・統合 変遷を紹介する企画展 山陽郷土資料館、明治からの校旗など１００点展示",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNzlHR1ZhRUlzaWdOUDlmSDZpUy1MLTZSOXNUbkRYWndleXJVQW1CZTJERGxiTUpnREpZckpSZ095VENfUGZ4RjBPOGl5UW91QTdjcUhnYzR2RlV2ZmJWcTZYcXVhNXdjam1rU1JSNldSRWFmRUc5TUNwRnh1N00zSkwxY9IBgwFBVV95cUxPNzlHR1ZhRUlzaWdOUDlmSDZpUy1MLTZSOXNUbkRYWndleXJVQW1CZTJERGxiTUpnREpZckpSZ095VENfUGZ4RjBPOGl5UW91QTdjcUhnYzR2RlV2ZmJWcTZYcXVhNXdjam1rU1JSNldSRWFmRUc5TUNwRnh1N00zSkwxYw?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "催し",
+   "region": "赤磐市",
+   "pub": "2026-11-29T08:38:00+09:00",
    "event_date": ""
   },
   {
@@ -184,6 +394,26 @@
    "event_date": ""
   },
   {
+   "id": "1757204cd164cc7a",
+   "title": "瀬戸内市民芸術祭６日開幕 人形劇など多彩なイベント",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51S3kzWDdGUVZScF9TTUZlb1ZhV18yQ0tLTERRN1ZuLS1fQUJwVndqT0FtZ05fZm1pUXpuNTdZZURfcVExNzM3TzVGUGE4ODZnM09DbU1BWlpzSmZsTXVjWTRQVQ?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "瀬戸内市",
+   "pub": "2026-11-29T03:46:19+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "da7d332c3bdc8077",
+   "title": "美作・湯郷でＸマス催し開幕 ツリー、そりのオブジェも登場",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pSlRMUmc1SkVSUWVJSzlSekctbzJPUWtOa0w2Vml1Sm8yamdKQTBCN0RIZnJid3c1YXA3THNiX1I4OEdfQTJnS1h1Y1AybXpodmxfbnV1MEpDakZRdGRfYmlzbDFLQnM?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "美作市",
+   "pub": "2026-11-29T03:16:41+09:00",
+   "event_date": ""
+  },
+  {
    "id": "17950b4ecf836509",
    "title": "レゲエで若者ら熱く 玉野で初イベント ３０組出演",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uTEFmN01MNlpNOHZIWUozOGUyakhGU3VzMExoODFBRTE4a2NFS1F2WkJzSTB4WjBsTlBlT0lqdVVaY1U1RDNRY0N1Nk1oRlhvb2pKekZ4Z2Z6cXRQ?oc=5",
@@ -191,6 +421,16 @@
    "cat": "催し",
    "region": "玉野市",
    "pub": "2026-11-29T01:17:45+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "e5fdd1b35a15444b",
+   "title": "岡山 倉敷で建物火災 これまでにけが人の情報なし",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261129de83196",
+   "source": "news.web",
+   "cat": "火災",
+   "region": "倉敷市",
+   "pub": "2026-11-29T00:03:00+09:00",
    "event_date": ""
   },
   {
@@ -261,6 +501,26 @@
    "cat": "催し",
    "region": "瀬戸内市",
    "pub": "2026-11-28T19:22:14+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "97ea959c7e8167e5",
+   "title": "両宮山古墳ツアーや飲食ブース ２３日 赤磐で初の「稚媛マルシェ」",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xdUx2Xy11OUpqWVVhelo0bC03MThTMlJ5WlB4WV9aXzRVTkltVkVCS3Q3bjNfUzRFN1F1VkxOd3kzWWxpX0luQXBfUTRRa0lvcGZydnVVTVgwY2FzMVc3THJ0Y2tfYm8?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "赤磐市",
+   "pub": "2026-11-28T18:50:11+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "a4172133274a8e13",
+   "title": "「命に優劣ない。社会に理解広げたい」 相模原殺傷 岡山の障害者家族の思い",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qZ0lna3BJMGtaMEZHck81eldTX19YaTc3WlZoU2d6cklETUJIM1pNUWx0Rmt1X3l1NjZ4LXJRMWpBUXE3dlVXOWdPb0JPRFpGcFE?oc=5",
+   "source": "山陽新聞",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2026-11-28T18:32:03+09:00",
    "event_date": ""
   },
   {
@@ -652,6 +912,36 @@
    "region": "県内・その他",
    "pub": "2026-11-27T17:00:00+09:00",
    "event_date": "2027-02-28"
+  },
+  {
+   "id": "bf70588e34e31fc2",
+   "title": "少女漫画の定番“曲がり角の出会い”が事故に？ 自転車の“ながらスマホ”に警鐘 岡山トヨペットPR動画『出会いがしラブ』公開",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4ybEY2WUx0M0VwVjJBZ3RUS2gzS2RGd0FGdk9IVUd5SFlLZGNQWERRYmdWSk1NQmtEaTR3V1U1Xzd5YXpNWk90Z2JCaFlQOW1sclE?oc=5",
+   "source": "山陽新聞",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-11-27T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "1c7b51a7374380fe",
+   "title": "吉備中央町産「ジャイアントカボチャ」がソラニアを襲来！食べて、作って、謎を解く秋の特別イベント「SORANIA HALLOWEEN NIGHT」が9月26日（土）より開催",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmQlljbUR5VjhkdE5HQUFnazdxZy1USXRhMWpwUDFJbjU3UUpOcnFoVlJyWmg0dWNqRDlmc0FwNVBTMk16TlhnTDNyNjI4WkNUV2c?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "吉備中央町",
+   "pub": "2026-11-27T17:00:00+09:00",
+   "event_date": "2027-09-26"
+  },
+  {
+   "id": "ed5237371acc6dbc",
+   "title": "倉敷・岡山から100億企業を！地方から100億企業を育てる実践コミュニティ「100億シンクタンク」と共催！地方の未来を語るトークイベントを9月10日(木)に開催",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvQXoxS0ZOZENVVVp4QzdTR0dTN1dNZWpDVko1Tm9kU2lSUGpySDFvUjE1elYycnBITkZjU2dJMnY4UndFVlhIZjdlejMwSnhXc0E?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "倉敷市",
+   "pub": "2026-11-27T17:00:00+09:00",
+   "event_date": "2027-09-10"
   },
   {
    "id": "3d30b9464726d33f",
@@ -1131,6 +1421,36 @@
    "cat": "催し",
    "region": "赤磐市",
    "pub": "2026-11-26T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "1d029107fc2d8d45",
+   "title": "岡山県警警視・不同意わいせつ容疑事件 ９日地裁判決 検察側と弁護側、真っ向から対立 当事者らの証言・供述どう判断",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBla1VVbmZoWUVhSzBIVzZPRU0tWTNwekMyWF8yMXJTaVZiekJaZnMyMDJraGxLT0VGb0xmV0hDVWV3ZHN6QXdXN2g5NmVWSGlOMlE?oc=5",
+   "source": "山陽新聞",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2026-11-26T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "40bdfb4d4d92316d",
+   "title": "少年１９人にわいせつ行為 男に懲役１７年求刑 岡山地裁論告求刑公判で検察側",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtNThQYktQLWE1cmZCTDhMZ1ZXR1VVV3lUcG5DNm81RkVHdlBtOWloRHM5ZkVtUC0xUE1xTDIyX0NveWlaN1BTRmRoV1I3Y3pQS0E?oc=5",
+   "source": "山陽新聞",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2026-11-26T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "6ed7e117b2d7d278",
+   "title": "弟に暴行加えて死亡させた罪 被告に拘禁刑5年の判決 岡山地裁",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83RXBBQ1Z3dzFnekg4a3VFQjVZVHhISTQzWl94TzJlU2prcVRBNlRWcW9ZbHNKWnFMMWJibzdEeDdGTkd1VDY2UC0xNTB3WmJDbTN5d3B0b3lOSW5yOTVZ?oc=5",
+   "source": "NHKニュース",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2026-11-26T16:55:00+09:00",
    "event_date": ""
   },
   {
@@ -1781,6 +2101,16 @@
    "cat": "事故",
    "region": "美作市",
    "pub": "2026-11-25T13:32:27+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "2bfb086b461cfaca",
+   "title": "プレジャーボート2艇にコンクリートブロック38個と20個以上を敷き詰め沈没させ海に不法投棄か 海洋汚染の疑いで岡山市南区の自営業の男性（69）を書類送検 海上保安部",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xc3AwYVE2R1UwUzBQZWNLcW5adlRzX1U4bXl6NHFvV3hlekhlRVFYQ1JHb0hQS3JMdUFjYVkzcUlwV0daVlpGMUVoc3lXeVIyYWhTdHFDNFFIUQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "事件",
+   "region": "岡山市",
+   "pub": "2026-11-25T13:32:00+09:00",
    "event_date": ""
   },
   {
@@ -2764,6 +3094,16 @@
    "event_date": ""
   },
   {
+   "id": "78f37f77e4c617da",
+   "title": "13歳が中心のサッカー国際大会 岡山県内で開催",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GQVpCdGNlWk9rMFRUdDRaaGdIbl9fYjJxU2RYOFFkNXc5bjFLaVBXWjhuSGcwSVF0UGljLWRUOXczaHlZUlI2WVU1cldTUlpFZ3JzYW44UjV0elpDSkNN?oc=5",
+   "source": "NHKニュース",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-11-23T11:37:00+09:00",
+   "event_date": ""
+  },
+  {
    "id": "e3c72e635a21570c",
    "title": "岡山の国道交差点で衝突事故 酒気帯び運転の男、現行犯逮捕",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzSDlMR1Qxa0xET3AxaTVlWEVUZFp5clFucF9SOUhrWlBpZmphT1lvUEljSDlEeE5Ranh6d0lYaTNVNlBpcy1VSXg3QQ?oc=5",
@@ -2902,306 +3242,6 @@
    "region": "井原市",
    "pub": "2026-11-22T21:05:00+09:00",
    "event_date": ""
-  },
-  {
-   "id": "31e590e8850c3a7c",
-   "title": "【岡山県岡山市】青江典礼会館オープニングフェア開催｜事前相談ニーズの高まりを背景に、気軽に見学・相談できる機会を提供。「もしもの備え」を身近に。",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwbnEwUjEyUS1Ud1g1UnRYcF9acmtNNEZrdW1Fa1pKd3o2QXVHdVB5TXJNS25vNzV3bi1oUW1EZHVBa3NKQndnUWJLNVJ4TloxamZWUXRVMmxBSzQ?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2026-11-22T20:37:46+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "f21626036bd2ef98",
-   "title": "自宅に灯油まいて放火した疑い 住人の男を逮捕 岡山",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4NHRVQ0Rza1I2U3E0SnJ6X0xlMmNlZThLX2tCYU1xbFhmanVDV2xNdHYwb3lwM3psdHhvVEh5V3JFc2hJanJLaF8zZTFRUzNj?oc=5",
-   "source": "KSBニュース",
-   "cat": "事件",
-   "region": "県内・その他",
-   "pub": "2026-11-22T18:38:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "8a618f6a56467c78",
-   "title": "岡山市東区で住宅全焼 自宅に放火した疑いで男（63）を逮捕",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3ckM1TXRMT0JXU3BqVVlNSl93T29xTUZkUUtodWhUeXc5WEtoOFpqVDM1dktaemhRYXQtUUYtTC1WR2o0ekhPVkVyRDFnTWZqTENidDNNRUpHdUhPR1B1R3NGUlFSY0k0aUFHaUpB?oc=5",
-   "source": "au Webポータル",
-   "cat": "火災",
-   "region": "岡山市",
-   "pub": "2026-11-22T18:17:10+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "889be79341946d8d",
-   "title": "岡山市東区で住宅全焼 自宅に放火した疑いで無職の男（63）を逮捕 （RSK山陽放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GNS1nM2tucnhYUE5hS3N3LTlfZm9iSVJiSTYxVFhaWi1NdE96S2dzdHBkc29DcEZ4NzlmRXltOWRoSWFhNmY1dWttdHR3SWkzUzZQeUFmc2FqdVYxU0laTE9ULV9QQVRETEpLVlRnQnhoM0ZQaHJtbGRDcUhrRmc?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "火災",
-   "region": "岡山市",
-   "pub": "2026-11-22T18:15:30+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "3ce8e9684b933a50",
-   "title": "岡山市東区で住宅全焼 自宅に放火した疑いで無職の男（63）を逮捕",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GQ3lnbFFqVThoZ3lJTVZiek1YTkdDa1NQeElPSDd6bFVVNjFRUnY4cDhwdW9JOHZLWC16T2k2SDgyTlBtQVYzZjdQMV9RMXhIOWtwakk1WGZxQQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "cat": "火災",
-   "region": "岡山市",
-   "pub": "2026-11-22T18:14:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "6cb99a10930ca9fa",
-   "title": "美作・右手地区の伝統を次代に 勝田中年が和紙作り体験へ",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SVWFvdktROUlNamtZdkNmUUotSmJWYkJlemxtaVM2X0c1X19vMmVvSHJmYlpwNHBqVU9YSkh1MXR6Z051VGdxeC05bndrNEhoNGc?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "美作市",
-   "pub": "2026-11-22T18:13:12+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "c2ec596cbfd463f8",
-   "title": "仏の守護神「天部」にスポット 井原市文化財センターで企画展",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GRG1KbkxOREVNbC1xZEFMMnlGQnBXTXJOTkRWZkVTRTZ4bmpaVE5xbHI5U2ItWFpUbXN5ZGFJTVhzb3VwVlZNaThxdUgydGc1ejhKNkU5V3lVSEhraXdFUW52V2RteW1LNHV1MGtR?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "井原市",
-   "pub": "2026-11-22T17:29:58+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "29abdeaa4b5f28cf",
-   "title": "迫力演奏で選手にエール 赤磐・砂川清流太鼓 「全国ママさんバレー大会」で披露",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fQ2Nhdk9kaFo2VXBEY1lUV2xPcVFMNzJfSmw4LTZoMDdKZmJjcFAwS1BRLWo1SDFRRWs0TXE4d05XTWNKTEJwQS1uM0ZNdzRiMFE?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "赤磐市",
-   "pub": "2026-11-22T17:17:25+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "9d9e3ff3f47de729",
-   "title": "ファジアーノ岡山アカデミー 国内外の名門クラブや強豪招き U-13サッカー国際大会開催",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90WmczMW5ERGlueDBHQ0lhUDlGdC1tdG1va092SHk0YTZUZ0U5bzlGMnJvS0FmdTNPQnZvLVlObFJmb3JIb2JwOE81WlBtQjR4?oc=5",
-   "source": "KSBニュース",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-11-22T17:15:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "4592e18d6de95e8f",
-   "title": "秋風に揺れ８０万本 真庭・北房地域でコスモスまつり",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUX0xtbU9WNTVLM3dFeHl2M1NnazBUUV9xdnRFOTk5cm5lbHpJT2RHdGE0RWhSMnpqU2pQX2QtZkZGSEJaQ1RnNnN1WnFtOGZjWmc?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "真庭市",
-   "pub": "2026-11-22T17:02:20+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "0e4b695ef573edc8",
-   "title": "「西大寺会陽あり方検討委員会」設置へ 祭りの安全対策考える ２人死亡事故受け奉賛会",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05cFVDR2VGWUk1eVgxZWNyR1B0TkVXeU9MdXM1ZjRRTjNDdFkwaWZrVlFEdG8zeTJPZ2tadlNWT0FfejZETmp3VWRRZDdDTXlTTkE?oc=5",
-   "source": "山陽新聞",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-11-22T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "e28e62e6b41a0801",
-   "title": "鏡野・上斎原総合教育施設で室外機や蛇口盗まれる 何者かが侵入か 津山署、窃盗容疑で捜査",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPYko5cm1lZnNqS2tza2E1UmpOU0lQZ3BKZHRnbWdaRjFKUS16YmlkeDJUQndmYjR0TlQ3MnZLSEhiSkE4T19fakphb0cwM3Jkemc?oc=5",
-   "source": "山陽新聞",
-   "cat": "事件",
-   "region": "津山市",
-   "pub": "2026-11-22T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "9753fceb560d346d",
-   "title": "総社・陥没恐れの市道交差点 復旧工事完了で３カ月ぶり通行止め全面解除",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wYnJCMUNBLU1vLUJBQl9JV2FqUDRoR1FfZ2lqUVlmSm9PaThROUozSEFKeWlUSWlRTkVYd0RYNm5PenN5YlQ0VmZZYjZXbUluREE?oc=5",
-   "source": "山陽新聞",
-   "cat": "災害",
-   "region": "総社市",
-   "pub": "2026-11-22T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "2ff21cec30ec2012",
-   "title": "【おかやま祭時記】⑦当人祭 梶並神社（美作市） 〝生き神様〟新たな形模索【動画あり】",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CMDVxbVJDN1VhNk52dE1RRHNnRkF4Y2pHRnZFMEoxZVA0LUR2b1VKUFR3RlFsZUY1QW93LTZlU2lnXzFBMTdZM1BZdWdIOTVMRzN0TFB3RG5aLUJlWTVWc1FQREFMV2RrZkZLMnRTdDMtZklISmlJ?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "美作市",
-   "pub": "2026-11-22T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "e0eece38aa47fad4",
-   "title": "足守の夜空彩るサプライズ花火 若手グループ企画 第２弾は…",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kanNTeWJwUVJuTEMtd0NrWjV5cVV6MEt5Z2w1Q3VVU3dLZ2M4Q09rX3dVcmJNLUhTMjJ0UGJfYncxZ21wS0hrOFotc0dRRFp6blp0Z0ltOXhWWlo4cktsakxNamQ1WXM?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-11-22T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "8fbe643de71a2e38",
-   "title": "赤磐市 合併の歩み紹介 市制２０年記念企画展 協定書やパネル、地図",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DMFYwYjRpVFRJQ25aWW90WnAwN1J1SFhkZkRXVHVuMzVTRFVjdXhkbC1BVmhTeVdET19yZ2RlVGRXMVRkLVFKTzlZc1pQOVJ0RnZMSTFoc29kUXloa1lzTm5BY1lBVkU?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "赤磐市",
-   "pub": "2026-11-22T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "4414a28afa641abf",
-   "title": "住宅用火災警報器点検を 倉敷駅で啓発 県内１４消防本部",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RanJ5UlctU1NodzVuTlZ3cF9pRXdtY2dzbG1FazlIMzg2OE8xUm9lZWNJY19sN3JGTktjdUdfYTJoLVpCZDBJdmVHY19wZlR4SlZOaHJxOEw?oc=5",
-   "source": "山陽新聞",
-   "cat": "火災",
-   "region": "倉敷市",
-   "pub": "2026-11-22T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "9b8749ba5050c80c",
-   "title": "【おかやま祭時記】中世夢が原大神楽（井原市） 継承担うプロフェッショナル「太夫さん」",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkYS03Q1lIVEtPVEItV1ZSWGxPaVJEZ25kREpqNDZNaFlyMkRORGY2WmNqRzBwSlZzX3Rka1dvSEdkZS10dVYwOTBKUlBtWmE2S2t0RlBwdjAxWUxybUFRUzlTQUV1UmZfV3JsWTNSWS1MVzRTQV9v?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "井原市",
-   "pub": "2026-11-22T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "f830b41c9c81f70d",
-   "title": "花火シーズン到来 岡山県内、７、８月の主な大会",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05TDdEMHVLS1hHQzZNR3huazZRWUVKZE5MRTFnck85TVk0dnN3b25FMkpFa2JVd256T1M5VG9RU0F6MVJKNnN4UTZmVmprTnJyRnc?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-11-22T16:08:23+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "57c848756a23702f",
-   "title": "岡山市で住宅が全焼 けが人なし（KSB瀬戸内海放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XTnNIUE1YS1l1WEgtcXNZV0gweWsyNmdhMHRYeHh3WVZaU2prSHY2eUotMWxRaVJUaTVLcjB4THJEMlNnQmk2UmR6dkdpeE84M1dvc0otQ0E2RU52aTBtVzhTZ2F5U1N2MGY1dGkzdVY3ODd4b2w5NFpqUXd3YU0?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "火災",
-   "region": "岡山市",
-   "pub": "2026-11-22T14:20:45+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "19de40121cb104a8",
-   "title": "岡山市で住宅が全焼 けが人なし",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zRFA3ck9FWE4wd0FUUG9uT3FDbmRTZ3B0QnlXeDlSVk9ocXdHbTg5NFRZX1ZxWnVYeTA2YVEyTmdyV1QtV0NQbW5SbC1rbmVkeU5ISWdsV2Vkdi1jMUd1QkgzRmFXdnNMN2xuUkFn?oc=5",
-   "source": "au Webポータル",
-   "cat": "火災",
-   "region": "岡山市",
-   "pub": "2026-11-22T14:20:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "009fb8c62905c087",
-   "title": "岡山で民家全焼 けが人なし",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nRmJoMkRnWEFLWG92dzZ1REJVc0g1NVFtLWkwbTk1bjBJU0FfWFQ1Q1k5dE1yWnJOSmxsdDlvaXFJeEs5bTFpcWN1aWtPaXlpa2ZTZUFnUHhNdXlQazZXQ005bw?oc=5",
-   "source": "山陽新聞",
-   "cat": "火災",
-   "region": "県内・その他",
-   "pub": "2026-11-22T13:55:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "22a79a53560f93bf",
-   "title": "岡山で民家全焼 けが人なし【動画あり】",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HSE8zQTJyS05BVHQybDh2ZUlUN3ZzTVZEZDNMcDJxQVFzbzdLaVBOU2pWWVRlS1g3bmQ2QUhVeUM5eWxHSE5PejVid0dpUUo3aV9KRzZla09vX1ptZVNvcQ?oc=5",
-   "source": "山陽新聞",
-   "cat": "火災",
-   "region": "県内・その他",
-   "pub": "2026-11-22T13:55:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "be6d25384b0a2124",
-   "title": "自宅に火を付けた男を逮捕 岡山東署【動画あり】",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LSUluaFc4VGg2ajlnMUV1cU9wUVhtRk84MnFtRi1uZTlyaFRYQjQtcTJGOGJROVNHb0dwSWdsQnozUkF1VDdTei1fYmEtQzczc2VhcU9veThzQUJ4RUw1NFQyZw?oc=5",
-   "source": "山陽新聞",
-   "cat": "事件",
-   "region": "県内・その他",
-   "pub": "2026-11-22T13:55:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "aee1caf365652b5f",
-   "title": "踊りで猛暑吹き飛ばせ １１日、赤磐で「ＫＯＹＯ祭」",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qUXBCRTc4VDNUOXJWdVlqeFVxTHV2b3VOLVRpU0hudFZaOGpLbW5fVFp4S3dOM0ZRM1hDV0dELVlZN1VYS0xlUnVOSjBhWHRvY2c?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "赤磐市",
-   "pub": "2026-11-22T12:50:07+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "4dc3b7081f6d4084",
-   "title": "大会で集まった浄財 美作市に寄付 市ゴルフ協会",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvSkVfSTdpdUlBNzBIWFR3YXFXN1lTcDl4amZtaDZERzNCN010T3F3QXNzcWZKUkpfZWJXQ0VRWXpKTDlubzFKOXlRVVJscHR4WEE?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "美作市",
-   "pub": "2026-11-22T12:45:30+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "90ce75fa16b50d0f",
-   "title": "音楽ステージや人気グルメ 玉野・セトウチコンテンポラリー開幕",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jdVEtNnRPc1NKMFhVMzNucWJ1bEVUdlR1X2x5SXhHUlBuTVBJbkZxWlZpZkhBWmFpOHBIMXg3dnY5YjJMVXhCTW1FZWVacE0wM29HejF2b3ZtT2VxNzJ5S3lvOA?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "玉野市",
-   "pub": "2026-11-22T12:27:44+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "03430be51d98bd6b",
-   "title": "【速報】早朝の岡山市東区で住宅火災 消防車14台が出動 (2026年11月22日掲載)",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80RXVqVlNUMXJORXFzazgtTGlPWmVwd01aQnFkYWZzM1lnNGwydVlraTBxd2Exd3RjS2lFa3lCT25yWjNXNHRMdk50Z25RVENqem9RZkJNUW4xaFh5YXc?oc=5",
-   "source": "ライブドアニュース",
-   "cat": "火災",
-   "region": "岡山市",
-   "pub": "2026-11-22T12:08:29+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "921501023d5b0214",
-   "title": "【速報】早朝の岡山市東区で住宅火災 消防車14台が出動",
-   "url": "https://news.yahoo.co.jp/articles/43cf7e0b7356b6b0b7bd9c1752103e89ba80d3f7",
-   "source": "Yahoo!ニュース",
-   "cat": "火災",
-   "region": "岡山市",
-   "pub": "2026-11-22T11:24:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "1aea0f242c9a95dd",
-   "title": "井原のまちを〝博覧会場〟に １２月５日、初のイベント デニム製品作りやわな猟、仏道修行 ２０カ所で体験プログラム",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wNkkxSXk4a0RwM08zUFJwUXR5Wkp6d195LXdjRkNxUkxweGRpTUtDLXZFZ0lLUUtwd0tUTEVQTjVhWUt3VmhhVmxZdzVKX0ZpWnc?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "井原市",
-   "pub": "2026-11-22T11:06:06+09:00",
-   "event_date": "2026-12-05"
   }
  ]
 }
