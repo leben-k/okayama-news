@@ -1,26 +1,26 @@
 {
- "updated": "2026-11-29T06:39:57.077670+09:00",
+ "updated": "2026-11-29T10:37:50.276244+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 507,
-   "adopted": 245,
+   "raw": 398,
+   "adopted": 198,
    "new": 10
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 778,
-   "adopted": 84,
-   "new": 6
+   "raw": 767,
+   "adopted": 79,
+   "new": 4
   },
   "Bingニュース": {
-   "ok": 22,
-   "ng": 0,
-   "raw": 63,
-   "adopted": 44,
-   "new": 27
+   "ok": 17,
+   "ng": 5,
+   "raw": 47,
+   "adopted": 28,
+   "new": 21
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -67,12 +67,62 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 8,
-   "adopted": 8,
-   "new": 2
+   "raw": 9,
+   "adopted": 9,
+   "new": 3
   }
  },
  "items": [
+  {
+   "id": "04fe6f8a9b904a64",
+   "title": "倉敷市新田で建物火災【岡山】（RSK山陽放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kUDdqbklOSl9rUkxvREtuMGprVDRBVmZMNEhfTHFQUl9QbWlpVks5d0gwclNWX3V0aDhqa0ptanRKb0NlVGFvY29TeWc3YXpCbEFjdWM2VTlpTEJFdFUtZnZrZlQtbndSVXNoNlZBbWR5NVFjY3RpbU9XMVFtbms?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "火災",
+   "region": "倉敷市",
+   "pub": "2026-11-29T10:18:17+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "62b7fd573b04a6a3",
+   "title": "倉敷市新田で建物火災【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJNjBwTEw2N3d2cHppUTJSWGdrTEVXa0o0UHdQWnVrNTFPNDdvdmJrT1ZwcnVtbThoZGVxNUZOYktHZWtuejZQQzlfT005REFmQjl5RVF1aVpwcFk40gFiQVVfeXFMTmkwSHhoenBDQjk5di1hRVFQNlFZajNyRVVWUFZnRVBxZWpiTTVIbTI2d1lZWTd0VVA0Z055czVpWkNuaXY5SlNqOFRidE1IVjJRVDNNT19yaWU1VVB2RGF0VGc?oc=5",
+   "source": "Infoseek",
+   "cat": "火災",
+   "region": "倉敷市",
+   "pub": "2026-11-29T10:14:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "e64d2609f8322786",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】北部では、落雷に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-11-29T10:02:47+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "887869dd7ee7b44c",
+   "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】北部では、落雷に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-11-29T10:02:47+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "730f062d10bfb6ad",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（その他注意報）「【岡山県雷注意報】北部では、急な強い雨や落雷に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-11-29T10:02:31+09:00",
+   "event_date": ""
+  },
   {
    "id": "8525f33fa8da795d",
    "title": "玉野ショッピングモール メルカ「ベアアート体験ワークショップ」",
@@ -101,6 +151,16 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-11-29T05:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "b1e80547edf2dbd7",
+   "title": "母親の首を絞めて殺害しようとした疑い 会社員の男（34）を現行犯逮捕 本人から警察に「人を殺します」と通報 岡山・倉敷市",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zdW14cTNwN1RkR0VXLUxzVkVTbmRpdWtOOWdsVm8wUGN5RmY4M2lyX2E2SmpBUVB4bUVMV09veWwwSmlvVXRQMXpYZlU0c2VhNlRhU2NwMHh6Z2JrV1V3NmtmVFhYMklKSGVaUTNMQdIBdEFVX3lxTE1CRG81ZUprUUV2bF8tenZhd0tYR01SdmpKdjZEYkVWYmtfR20zRmRwV0VVdDhTaWZKbnUxNFhZUzE3bGJzTzFhLTZkYUhRamtXM3lkTG1RUlltNk1RZUFHeFBDdy12NUNxWFA0TkF6ZDhSRmtI?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "事件",
+   "region": "倉敷市",
+   "pub": "2026-11-29T04:23:00+09:00",
    "event_date": ""
   },
   {
@@ -261,6 +321,26 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-11-28T14:56:55+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "cd483324898d18fd",
+   "title": "地元商店街を盛り上げる 商業高校生徒がイベント 津山",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fTmgtSVBuZ2xhUHBhTjNPZjFRSUFkU3dSQlZYVDNDLUxtY284QVNDbXM5empzMEtjRE5lZFVxQ0FzNUtQQlRsTW51RkFDcUItWUdfQ092RWhuMkM4NDRB?oc=5",
+   "source": "NHKニュース",
+   "cat": "催し",
+   "region": "津山市",
+   "pub": "2026-11-28T14:54:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "3b4981fe29ec5db0",
+   "title": "秋の夜空彩る５０００発 ７日、浅口市制２０周年記念花火大会",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96SFFIZ1ZqbHJzOG5XQWs5LUtRWklMWm8tMllKdGZzSDRzQlNLczdFQkNBcEdyUVllbTd0UzltSFowREwzamUxcXJaQUlWcHNhQkNmeGswOF8ya1p1ajVBOE5DX3k5aEI1?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "浅口市",
+   "pub": "2026-11-28T13:46:37+09:00",
    "event_date": ""
   },
   {
@@ -522,6 +602,26 @@
    "region": "県内・その他",
    "pub": "2026-11-27T17:58:00+09:00",
    "event_date": "2026-12-19"
+  },
+  {
+   "id": "4f283bf443cdd16b",
+   "title": "物価高に負けない！岡山の県産品購入で20%ポイント還元＆特典充実「岡山グルメ・特産品お得キャンペーン」開催！GWは店舗限定イベントで桃太郎トートバッグを進呈！",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50Z29qWVFJUlNkVHpXSnlKaUhYMWV6eG5VZUNyenE5Nzg2U040R3V0UWpieXU1MkRFTjBscGZvYlpUVWJfNlpva2tDRjJSUmtkUFE?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-11-27T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "3785bf8d36f2d45d",
+   "title": "くぼ農園が『秋の里山をまるごと楽しむフルーツフェスタ2026』開催！岡山が誇る「旬のぶどう収穫と自然の中で五感を使って楽しむ体験の一日」",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mZU5aWko0SWk0SlI4ODVQdHUzZDBGU1A2VG9wM2lRN2NRcjVwWGNyWHZhOEJhUmhVNFdPZmxFWUJuMlRYdndRTkQxbGh5b3JJRHc?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-11-27T17:00:00+09:00",
+   "event_date": ""
   },
   {
    "id": "3d30b9464726d33f",
@@ -3072,66 +3172,6 @@
    "region": "井原市",
    "pub": "2026-11-22T11:06:06+09:00",
    "event_date": "2026-12-05"
-  },
-  {
-   "id": "6a98242eb458c474",
-   "title": "早朝の岡山市東区で住宅1棟が全焼 住人2人にけがなし【岡山】（RSK山陽放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56VkNkcGY0X05uRUFpaWpDakVWX3J2QXpfbUdKbnFKV0Zvd2ZCcW9yMjJXeFNsdTZYM1lHYTNkWTF3eUV5T0IybFFERjk0dmhpOWFpVHpJMWRYLUlyS0dPaVpWN1g5QkRKbnM1R0t2dk1OTG52a0xOTU5GdWtzWk0?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "火災",
-   "region": "岡山市",
-   "pub": "2026-11-22T10:24:17+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "9ff93299b54a9175",
-   "title": "【速報】早朝の岡山市東区で住宅火災 消防車14台が出動",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TSUN6QzVqdm9wUUViSVhnZDBaenBhejB0bURXbzdlY1ZubGlObC1SSFF5OGZrMmRRdXdpWklwOE1YMl92TFktRXF6d3RaRXFvOFF2a1lGQ0Y3UQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "cat": "火災",
-   "region": "岡山市",
-   "pub": "2026-11-22T10:23:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "f84255f6b3581367",
-   "title": "早朝の岡山市東区で住宅1棟が全焼 住人2人にけがなし【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HUHlLQTJKWVJSNzlnZDZEUTV0OVZWUExROFh6cFNXV2VNR3hqdm01RnExcUM1RDZUcFdLYXJkTUlhM0JGWFRKVmZDYzdzWGhUY2h5ZDVjWQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "cat": "火災",
-   "region": "岡山市",
-   "pub": "2026-11-22T10:23:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "94108bd7fef92c9c",
-   "title": "【速報】岡山市東区金岡東町の住宅で火災 煙上がる",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9salNqLVV1Ry1VWlZBS0VZV2hHbDRTUy1IbUh0aHFyX2o0WmtoLXNadG9BNFgyRlJJX1dXR1BZaUJwbEpDd0ZmcU1GNmhLcF9FUHRzdUVBd3A4MmRFTlcxdkpTYXc5Tl9BX2txdS1EVE0?oc=5",
-   "source": "newsdigest.jp",
-   "cat": "火災",
-   "region": "岡山市",
-   "pub": "2026-11-22T09:25:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "f6b9ba63bb07ec63",
-   "title": "岡山検察審査協会がイベント初開催 制度へ理解深める演劇披露",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04MmZ5Zk4yYlFGbG5NY0FXai1HeUFtZkwxcTIzREpIMFpKU1NuWnRDZXRVQ1dEWC04cU52SUhudG92Ym80MjdrcWN2bFRfenpqYmNOeUNKYmNhSzNiTHB6a0txT3BOUTl0OTJZbHBUNA?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-11-22T09:24:55+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "c8ec9f8039453f21",
-   "title": "大地震想定し備前市で合同訓練 消防や警察が連携確認",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01cGlDcVMxNzM1aTNqNkZzQjl2Q3VaNVREUFFBYTJoM1V2Z1JUZ3Z1bXV5V3BWcVMxYy1FUkR4eE5JNmRBc3J1dEpJY1pYUlBhZGJ4M1NuSWM?oc=5",
-   "source": "山陽新聞",
-   "cat": "災害",
-   "region": "備前市",
-   "pub": "2026-11-22T09:23:18+09:00",
-   "event_date": ""
   }
  ]
 }
