@@ -1098,6 +1098,17 @@ def main():
                 continue
         except Exception:  # noqa: BLE001
             pass
+        if not official:
+            # 保存済みの記事も、種類と催しの日付を新しい判定でつけ直す
+            cat = find_cat(i["title"])
+            if not cat:
+                continue
+            if cat != i.get("cat"):
+                i["cat"] = cat
+                try:
+                    i["event_date"] = find_event_date(i["title"], datetime.fromisoformat(i["pub"])) if cat == "催し" else ""
+                except Exception:  # noqa: BLE001
+                    i["event_date"] = ""
         keep_old.append(i)
     if len(keep_old) != len(old):
         print("岡山以外の見出しを %d件 外しました。" % (len(old) - len(keep_old)))
