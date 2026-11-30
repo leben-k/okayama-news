@@ -1,26 +1,26 @@
 {
- "updated": "2026-11-30T05:22:40.688177+09:00",
+ "updated": "2026-11-30T11:09:18.441935+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 451,
-   "adopted": 246,
-   "new": 18
+   "raw": 490,
+   "adopted": 274,
+   "new": 16
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 770,
-   "adopted": 77,
-   "new": 4
+   "raw": 782,
+   "adopted": 71,
+   "new": 3
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 64,
-   "adopted": 42,
-   "new": 25
+   "raw": 65,
+   "adopted": 38,
+   "new": 24
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -33,7 +33,7 @@
    "ok": 1,
    "ng": 0,
    "raw": 100,
-   "adopted": 29,
+   "adopted": 30,
    "new": 23
   },
   "岡山県(報道発表)": {
@@ -54,8 +54,8 @@
    "ok": 1,
    "ng": 0,
    "raw": 30,
-   "adopted": 21,
-   "new": 20
+   "adopted": 20,
+   "new": 19
   },
   "岡山市(くらしの情報)": {
    "ok": 1,
@@ -67,12 +67,22 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 5,
-   "adopted": 5,
+   "raw": 8,
+   "adopted": 8,
    "new": 0
   }
  },
  "items": [
+  {
+   "id": "fb3138aab2181a78",
+   "title": "「車がぺしゃんこなのでけが人がいると思う」酒酔い運転で車2台に衝突事故…3人に大けがをさせた危険運転傷害の容疑 建設作業員の男（25）を逮捕【岡山】（RSK山陽放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FWmZDVll1QThpM0NCekxoOENmalBEeHN6V1NRSHNqRXBoWXA4Mjd0RmtkdTQ2STNMSWp1eWJxQzZOSk9YUVR3b3lXYnl6VVBLZWFxZElFQl80aTFqOExhNXJZaExkd25nZU9zbU5DWTFSNWctTy1lUWJIdkR2SXc?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-11-30T10:10:26+09:00",
+   "event_date": ""
+  },
   {
    "id": "b59cddc8d0dda5f3",
    "title": "爆笑問題 with タイタンシネマライブ（岡山）",
@@ -194,6 +204,16 @@
    "event_date": ""
   },
   {
+   "id": "346c3caf1ed5965f",
+   "title": "【岡山市中区】「焼肉まん福 高屋店」が19周年記念の大感謝祭を ...",
+   "url": "https://okayamanakaku-minamiku-higashiku.goguynet.jp/2026/11/30/yakiniku-manpuku/",
+   "source": "号外NET 岡山市",
+   "cat": "催し",
+   "region": "岡山市",
+   "pub": "2026-11-29T17:56:00+09:00",
+   "event_date": ""
+  },
+  {
    "id": "aee1caf365652b5f",
    "title": "踊りで猛暑吹き飛ばせ １１日、赤磐で「ＫＯＹＯ祭」",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qUXBCRTc4VDNUOXJWdVlqeFVxTHV2b3VOLVRpU0hudFZaOGpLbW5fVFp4S3dOM0ZRM1hDV0dELVlZN1VYS0xlUnVOSjBhWHRvY2c?oc=5",
@@ -271,6 +291,16 @@
    "cat": "火災",
    "region": "倉敷市",
    "pub": "2026-11-29T13:02:35+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "591b757b37969c70",
+   "title": "【岡山大学】アントレプレナーシップ教育プログラム「KOBASHI BRIDGE」公開キックオフイベント〔9/15,火 ハイブリッド開催〕",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pUVdOSzdZc1FocVhqQjc2MmNNdWJtRTN4RUxiQ0lqLWVtRXZoRTd1QldVb3NXcng2Rk0zOFRGNWhjTm9vcHNFclE3cHJleG1FY3o5ZWF0Y1JSRG11Z1BjQU5QUmlxdkdQVGNjanpGNA?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-11-29T12:41:03+09:00",
    "event_date": ""
   },
   {
@@ -674,6 +704,16 @@
    "event_date": ""
   },
   {
+   "id": "9eb92f24a425ad39",
+   "title": "岡山県立笠岡工業高校、半導体教育に「GAKUSEE MI」を導入。1年生が全国大会のコンテストに挑戦、好成績",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSZjd2Qnl2SUh1U2YxRnlCYnB2aDdkOHpRVlpiOTZ0Y3E4RmVrY2ZrRWJIUi1LVnl6elNBMXNKUlh1MVZZZTFHNjRfSUV2dDV0YXc?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "笠岡市",
+   "pub": "2026-11-28T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
    "id": "95551ab06619c12f",
    "title": "優美なハーモニーで地域に元気を 岡山学芸館のアカペラグループ「サイダージ」 テレビ番組の大会で２連覇【動画あり】",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RSUUwWTg2OVZxRzlzcmpEbkhTUkF1cXpZamlad2hjYVhuMERCN2FaWUdQR2o3VnlUVTFJNUdCZUZSUG5MSVVKWkRVMVFsN28tSFBxbUoyRzNoWmtqcHRfZGVfZnI2bW8?oc=5",
@@ -954,6 +994,16 @@
    "event_date": "2026-12-19"
   },
   {
+   "id": "310051e3d26f2089",
+   "title": "置物や食器 備前焼1000点出品 28、29日 玉野でチャリティー展",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NUC1wVEl1a1VnMWdlSUVVdHRwZG9SNEFsQS1tcy1sNk1WQ1lzMElNcnl3MHVlX2JadFBuNUFkeVpfVzUyUm1FYXQ1aHJ5ZkJJREdObUQ1ME1lQm9waUw1ZDJEU1RVZEctel8tY2hXNXBTbDViV3c?oc=5",
+   "source": "Excite エキサイト",
+   "cat": "催し",
+   "region": "玉野市",
+   "pub": "2026-11-27T18:20:00+09:00",
+   "event_date": ""
+  },
+  {
    "id": "7b690353598aca69",
    "title": "「東児アートフェス」初開催 ２９日 休校中の玉野・鉾立小が舞台",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DWlBucnpqM0hIWm1RakM2YW1sUWs2QVBfcjBwOFN4SGtqOTdoVng3QXVCRUxKWng5MHdOM0tab0JmTUk3dXVLeTF5c1psUVowYVE?oc=5",
@@ -1070,6 +1120,26 @@
    "source": "山陽新聞",
    "cat": "催し",
    "region": "瀬戸内市",
+   "pub": "2026-11-27T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "b05b36d9c946c724",
+   "title": "【Ｒｅ・美しく作る】古民家宿「むかしのいえ」（津山市加茂町物見） 元庄屋屋敷で昔の暮らし体験",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95bUdnd2pfUmJYVU50bkkzaGQ4R2l4bHRPUG96SEp2MVRmUEpXZDN6OGlzZDdreFdpQjhWNURkZlMzdU5pTFhTRE5NT25xQ0FQTDNEdE02R2lMQzFfTUQtM3A2aWVva28?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "津山市",
+   "pub": "2026-11-27T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "a81a4f04b8ed6a7b",
+   "title": "岡山県真庭市、真庭市社会福祉協議会およびヒョンデが「次世代自動車を活用した地域防災及び地域福祉連携に関する協力協定」を締結",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jdC11ZDd0MFdqWnpHcFpJMHh1eENpMkh2azRZNXlVdE5Wd0NRcVgxZTV0RVppdGFUNUQzcUpzSmw3aUN2R05KREdGRWU1cmU4R2c?oc=5",
+   "source": "山陽新聞",
+   "cat": "災害",
+   "region": "真庭市",
    "pub": "2026-11-27T17:00:00+09:00",
    "event_date": ""
   },
@@ -3271,56 +3341,6 @@
    "cat": "事故",
    "region": "県内・その他",
    "pub": "2026-11-23T11:17:23+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "28e5ddee0ec9c2db",
-   "title": "「売って生活費にしようと思った」岡山・和気町の住宅からタイヤ盗んだ疑い 廃品回収業の男を逮捕",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjdkZlcno4ZlhMaXB3UjE5c1U2NmpCMnotdnZTakh1cWdUOWVBRC1MRjJKenU2N242dk1DcWx6SUlTNmhNSDVwcUxtOUVCMEFh?oc=5",
-   "source": "KSBニュース",
-   "cat": "事件",
-   "region": "和気町",
-   "pub": "2026-11-23T11:01:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "ce9c208991e26404",
-   "title": "岡山市北区の国道交差点で衝突事故 酒気帯び運転の男、現行犯逮捕 ...",
-   "url": "https://news.yahoo.co.jp/articles/d99bfa8f3a1410384e3bf7ccc65fe59623b55e6d",
-   "source": "Yahoo!ニュース",
-   "cat": "事故",
-   "region": "岡山市",
-   "pub": "2026-11-23T09:40:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "46e336ba543b16ac",
-   "title": "酒気帯び運転の疑いで男(51)逮捕 軽自動車にぶつかり大学生3人にけがさせる 岡山（KSB瀬戸内海放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RMF9QaHFlVk5GbmFGbk5tV2RUZy1XYW9ucVFaaVJyUlp0c2tiWmdBUmNzYWRhMWZIaG93cjhWWmtaN3dKSTlaUXJNSFVxSFQzYzc0UjRCWmZxa1AzbDR4XzBWT2V2cGJyV3FpUFNzaTlZVDR3akcwcFpFNW41bjg?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "事件",
-   "region": "県内・その他",
-   "pub": "2026-11-23T09:05:32+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "30e178a5296ce6c5",
-   "title": "酒気帯び運転の疑いで男(51)逮捕 軽自動車にぶつかり大学生3人にけがさせる 岡山",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05OGZWbDFKbmJmYUJOdXVPS3pCczJoX2FMY2hKNU9CajdvcEVfLXd3U0ZmZGxPZWlxclpOYzJBT0xZcHAydHVMdkpUc3UwNDNR?oc=5",
-   "source": "KSBニュース",
-   "cat": "事件",
-   "region": "県内・その他",
-   "pub": "2026-11-23T09:05:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "454a132c2100097f",
-   "title": "ＤＶ被害者の保護を始めて９年の間に…誰も虐げられることのない社会を目指しシェルターを運営する津山市のＮＰＯ法人の「変わりゆく支援環境」への対応【岡山発】",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54cWx0d3FuRm1TLU1hWjBCOVR3MWIxckZBeTlQaWZEOFlvXzdJX0ItZHdSVTRNUTNtcl9Gb0JtbWtoZTNUWURTb3l0SkVManJkemx6WVhoME1EeGc3anh6Q3BWM09DWS1HVjB1U1lR?oc=5",
-   "source": "Excite エキサイト",
-   "cat": "事件",
-   "region": "津山市",
-   "pub": "2026-11-23T08:06:43+09:00",
    "event_date": ""
   }
  ]
