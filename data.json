@@ -1,26 +1,26 @@
 {
- "updated": "2026-11-30T21:10:08.970569+09:00",
+ "updated": "2026-12-01T04:34:12.185791+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 511,
-   "adopted": 283,
-   "new": 36
+   "raw": 460,
+   "adopted": 262,
+   "new": 13
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 798,
-   "adopted": 89,
-   "new": 10
+   "raw": 824,
+   "adopted": 104,
+   "new": 8
   },
   "Bingニュース": {
-   "ok": 8,
-   "ng": 14,
-   "raw": 34,
-   "adopted": 16,
-   "new": 11
+   "ok": 22,
+   "ng": 0,
+   "raw": 62,
+   "adopted": 38,
+   "new": 28
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -41,7 +41,7 @@
    "ng": 0,
    "raw": 100,
    "adopted": 37,
-   "new": 18
+   "new": 17
   },
   "岡山市(緊急情報)": {
    "ok": 1,
@@ -54,8 +54,8 @@
    "ok": 1,
    "ng": 0,
    "raw": 30,
-   "adopted": 20,
-   "new": 19
+   "adopted": 21,
+   "new": 20
   },
   "岡山市(くらしの情報)": {
    "ok": 1,
@@ -73,6 +73,46 @@
   }
  },
  "items": [
+  {
+   "id": "b9cbd190154fc55f",
+   "title": "【倉敷市】12/3 花火見えそう。くらしき冬花火2026が18時から",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhLWkzS0V6SmowTVdadkVhellHM1hESnJlem1lZUw0VnZCOFQ0ZFNOZTlrR1kySGRGUFFHRGVlTTNLc2MxSDk3UmQyNGJEdw?oc=5",
+   "source": "岡山おにさんぽ",
+   "cat": "催し",
+   "region": "倉敷市",
+   "pub": "2026-12-01T02:46:13+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "9766ed74a5a138bc",
+   "title": "酒酔い運転で女性にけが負わす 容疑で男逮捕、岡山南署",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FQ2tyYkh2Rnd6WHhieTNkOEpJNi1WanFhZ1p5T1RudTRyMUdkVkRNUjFsd1pGb1dfd2FmLU1seFJfNndQT2NRUEx0UDNEODVob3EwN3ZlVmZ3S2ZwMWdrS3VMRGN3Ujg?oc=5",
+   "source": "山陽新聞",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2026-11-30T23:17:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "78ad340a5365fce7",
+   "title": "【ダイワハウス（セミオーダー住宅）】12/5（土）～12/6（日）瀬戸内市邑久町にて完成実例見学会 開催！！！",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jSmpvTFpYenNacVhXRkJLSEZ5UEtrbzFwY2k3QlZpS2JLeTd5RURSM3NSRld2RmloanpQWm15WVpXa1otR2ctLUxJZWJQSHJFQnpSRHl3UWNDQTRINkdxQl81Tmt3SmU3WWtmVlB3?oc=5",
+   "source": "rsk.co.jp",
+   "cat": "催し",
+   "region": "瀬戸内市",
+   "pub": "2026-11-30T21:48:38+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "3f58c599f7babde8",
+   "title": "ちぎり絵や小物入れなど222点 井原でふれあいアート展開幕",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaV3pBbVRVZy1KU2QzWGpnTFlZZ3pURzVMUEFnSHFONER3Rjl2aEplaU1DYnQ1dmRENkZEZjlCQnFvNG5CSndqQnRHcWpWZ0tKSTlXeDZpV3Bnck5CUEs3VDR5alF6VlR6TjhNZkR6WkdxNFZhcWc?oc=5",
+   "source": "Excite エキサイト",
+   "cat": "催し",
+   "region": "井原市",
+   "pub": "2026-11-30T19:30:00+09:00",
+   "event_date": ""
+  },
   {
    "id": "1f545b46051dbde3",
    "title": "斜面に乗り上げ車横転か…75歳女性が死亡 岡山・浅口市（KSB瀬戸内海放送）",
@@ -134,6 +174,16 @@
    "event_date": ""
   },
   {
+   "id": "ded5c69d1eae79e5",
+   "title": "SNSで知り合った10代少女にわいせつ行為か 無職男を容疑で逮捕 岡山 ...",
+   "url": "https://www.sanyonews.jp/article/2029763",
+   "source": "山陽新聞デジタル",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2026-11-30T18:55:00+09:00",
+   "event_date": ""
+  },
+  {
    "id": "026ec88b123b1a26",
    "title": "岡山県で１２月１日から「年末年始の交通事故防止県民運動」岡山市のスーパーで啓発活動【岡山】（OHK岡山放送）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KeGZUTlVUeERXZENLMVlha1g3YkhfTTRGenlEVTJBZ040V2RpbjVuSVB2UkRKRk5kNnRPb1FENzFCYnhaMmxNaFA2czY4dFFreHEwbFNyWEV2cndiMHNLNk9XSWUzdkVkVkNGNVBjTDl5V0dyM1Niclo5M3BMUHc?oc=5",
@@ -141,6 +191,26 @@
    "cat": "事故",
    "region": "岡山市",
    "pub": "2026-11-30T18:54:02+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "ccbd14d89689b083",
+   "title": "万引きした疑いで逮捕 浅口市の女性職員を不起訴処分 福山区検 (RSK山陽放送)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObDVNaFdkTE5zaEh3dHRiTFRGYnFVSFZpMUtvNEhrZGtDa2dNTFA1TlRxeEdOTklrWWZJMUNpbnczWmpHaGVoVklLQkFRcEliZGpWMzZ0Q2psNEdRdmx1dDMycTN5VzJ4MDFJUnlpVzVXVm1nOUxiRk50ZEV2VzRXWGpVdmZCZWhwWFFCekJn?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事件",
+   "region": "浅口市",
+   "pub": "2026-11-30T18:47:35+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "197d5970823f1d61",
+   "title": "赤磐・カフェドグラスギャラリー２０周年展 オーナー末藤さん「自己表現追う作家を後押し」",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUXp1LWlBelRjSlZOMTQ4Q3A5MHdCX19HQzltbGpRRzI4R1VLdUlPZW1ieUI5Vm5rWHRpVkpjZGJOWVl6VHVEWGhmWWY0ak9HbGtaTENmWkJ2VWVPVGRkZUE4UF9Uc2dIWC01bm9tWHVlbE9tWTBRRlBTS0lyRkMybkNxVdIBgwFBVV95cUxOUXp1LWlBelRjSlZOMTQ4Q3A5MHdCX19HQzltbGpRRzI4R1VLdUlPZW1ieUI5Vm5rWHRpVkpjZGJOWVl6VHVEWGhmWWY0ak9HbGtaTENmWkJ2VWVPVGRkZUE4UF9Uc2dIWC01bm9tWHVlbE9tWTBRRlBTS0lyRkMybkNxVQ?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "催し",
+   "region": "赤磐市",
+   "pub": "2026-11-30T18:30:00+09:00",
    "event_date": ""
   },
   {
@@ -181,6 +251,16 @@
    "cat": "事故",
    "region": "浅口市",
    "pub": "2026-11-30T17:57:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "a14b260c931542a3",
+   "title": "岡山 過労死等防止啓発月間で専門家が講演",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzeU1idHN6WmJETTExWXJvQmg2ZmNNSFpDazgxTm5pZlJPdUlnMDVNUnVsR3oxT3c0UnY3N0d3bVZJdFRXaHVBRXBINllXRHVBY3hqM2FIaDZqV1AxbGZR?oc=5",
+   "source": "NHKニュース",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-11-30T17:53:11+09:00",
    "event_date": ""
   },
   {
@@ -394,6 +474,16 @@
    "event_date": ""
   },
   {
+   "id": "df2fdc414c07232d",
+   "title": "岡山県で12月1日から「年末年始の交通事故防止県民運動」岡山市の ...",
+   "url": "https://www.msn.com/ja-jp/news/news/%E5%B2%A1%E5%B1%B1%E7%9C%8C%E3%81%A7%EF%BC%91%EF%BC%92%E6%9C%88%EF%BC%91%E6%97%A5%E3%81%8B%E3%82%89-%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AE%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E9%98%B2%E6%AD%A2%E7%9C%8C%E6%B0%91%E9%81%8B%E5%8B%95-%E5%B2%A1%E5%B1%B1%E5%B8%82%E3%81%AE%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%81%A7%E5%95%93%E7%99%BA%E6%B4%BB%E5%8B%95-%E5%B2%A1%E5%B1%B1/ar-AA2ixmtx",
+   "source": "FNNプライムオンライン on MSN",
+   "cat": "事故",
+   "region": "岡山市",
+   "pub": "2026-11-30T11:05:33+09:00",
+   "event_date": ""
+  },
+  {
    "id": "dc8a1d8a2d79684e",
    "title": "【岡山県瀬戸内市】瀬戸内市の「おいしい！」がアートに！子どもたちが描く「こどもの食育アート展」を開催",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yYVhBQkIzdGJvd2FROUJ4SVBldzh4cHVnekc0R2NNWnN1SUZLSjFFSWEtYjVfUzI4Y1hwbHJKOXVIczR5LXhOVUNTT3d1TjhxaHc?oc=5",
@@ -401,6 +491,16 @@
    "cat": "催し",
    "region": "瀬戸内市",
    "pub": "2026-11-30T10:18:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "563101ff0371e7eb",
+   "title": "岡山のホテルでSNSで知り合った10代少女にわいせつ行為か 無職男を ...",
+   "url": "https://news.yahoo.co.jp/articles/9194edcb65d70527fe6039b00fc9904496d514d4",
+   "source": "Yahoo!ニュース",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2026-11-30T10:15:00+09:00",
    "event_date": ""
   },
   {
@@ -414,6 +514,26 @@
    "event_date": ""
   },
   {
+   "id": "6592bf9337dedcd2",
+   "title": "岡山県倉敷市で酒に酔って事故、3人に重傷負わす 危険運転致傷の ...",
+   "url": "https://news.yahoo.co.jp/articles/249d08904a66c0871419eeb4a3b31a979325167a",
+   "source": "Yahoo!ニュース",
+   "cat": "事故",
+   "region": "倉敷市",
+   "pub": "2026-11-30T10:08:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "6733469a0bfdc8c3",
+   "title": "SNSで知り合った少女にわいせつな行為をした疑い 岡山・里庄町の男 ...",
+   "url": "https://news.yahoo.co.jp/articles/9ffc0dadb85942769b668a288b81a100ff2c8d2b",
+   "source": "Yahoo!ニュース",
+   "cat": "事件",
+   "region": "里庄町",
+   "pub": "2026-11-30T07:57:00+09:00",
+   "event_date": ""
+  },
+  {
    "id": "432f4ab702fcd4c1",
    "title": "科学の魅力を体感！ 中高生向けの実験・体験教室 岡山理科大学で12 ...",
    "url": "https://news.ksb.co.jp/article/17091763",
@@ -421,6 +541,16 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-11-30T03:42:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "f354addeb73167bc",
+   "title": "酒酔い運転で交通事故を起こし3人に重傷を負わせた疑い 岡山 ...",
+   "url": "https://www.msn.com/ja-jp/news/other/%E9%85%92%E9%85%94%E3%81%84%E9%81%8B%E8%BB%A2%E3%81%A7%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E3%82%92%E8%B5%B7%E3%81%93%E3%81%973%E4%BA%BA%E3%81%AB%E9%87%8D%E5%82%B7%E3%82%92%E8%B2%A0%E3%82%8F%E3%81%9B%E3%81%9F%E7%96%91%E3%81%84-%E5%B2%A1%E5%B1%B1-%E5%80%89%E6%95%B7%E5%B8%82%E3%81%AE%E7%94%B7-25-%E3%82%92%E9%80%AE%E6%8D%95/ar-AA2ivuDX",
+   "source": "KSBニュース on MSN",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-11-30T03:34:00+09:00",
    "event_date": ""
   },
   {
@@ -1524,6 +1654,16 @@
    "event_date": ""
   },
   {
+   "id": "02fa9ef65f5d20f0",
+   "title": "全焼のコープ総社東店建て替え 来春に営業再開へ",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5Ri01UzFuVnBnci1lVTNwdlBoaC1Rb29rT05YdUt0UGtnT2cyOHdjeVl6RndoV2pJS1JPUEMza29yRllJZGQxcjluc181QkxpVUE?oc=5",
+   "source": "山陽新聞",
+   "cat": "火災",
+   "region": "総社市",
+   "pub": "2026-11-27T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
    "id": "3d30b9464726d33f",
    "title": "津山市で講座開催「心臓を守る生活のヒント」参加者募集 12月19日 岡山県",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6OWhhMThicUZudFdzUEdDYUxFYml0LThtUGtHSVRlRTFuZWNkRnBSbmVuZ3MxaFZVWk5ldXNjSnp6M3dsV05mSnFBOVMzc0ZCS3FJRmYwWUxSMTctdEw1bG9PN3U0QnJKYXF6bU1R?oc=5",
@@ -2461,6 +2601,16 @@
    "cat": "火災",
    "region": "岡山市",
    "pub": "2026-11-25T17:58:17+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "ed45205d1de3397a",
+   "title": "全国で急増する不正アクセスなどの被害防止へ 岡山県警が中小企業向け対策セミナー",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qTS1hbXJrSzRKYnNRM2o4Mkt3d2ttdVpyOEI2Mk1jMVJKNFZ5ajh5eGFoWlFXVS1SVmlQdU1jQXJOaW1fbGhlblBvNXpFTWRB?oc=5",
+   "source": "KSBニュース",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2026-11-25T17:57:00+09:00",
    "event_date": ""
   },
   {
@@ -3531,16 +3681,6 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-11-24T05:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "2c389583d3c346e3",
-   "title": "小企画展 東西青銅器の饗宴",
-   "url": "https://www.city.okayama.jp/orientmuseum/0000077983.html",
-   "source": "岡山市(観光・イベント)",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2026-11-24T00:00:01+09:00",
    "event_date": ""
   }
  ]
