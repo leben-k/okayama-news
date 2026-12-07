@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-07T03:53:13.844480+09:00",
+ "updated": "2026-12-07T10:07:11.981261+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
    "raw": 681,
-   "adopted": 363,
-   "new": 16
+   "adopted": 362,
+   "new": 14
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 760,
-   "adopted": 78,
+   "raw": 751,
+   "adopted": 85,
    "new": 5
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 65,
+   "raw": 63,
    "adopted": 33,
-   "new": 20
+   "new": 23
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -69,10 +69,30 @@
    "ng": 0,
    "raw": 7,
    "adopted": 7,
-   "new": 5
+   "new": 0
   }
  },
  "items": [
+  {
+   "id": "1f5cc40dfe74b2db",
+   "title": "夜空に咲く１５００発 美作・ふるさと祭り",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ubUs1bEZhS1E3RXRpUDUzaFZiZGtYSUxGWm4wZHlCd0xhdzhZRFJxckZNUlVoYmc3RENrQTNCc2d3UEdiMTV3TnJ3aEo2RUUzY3h4M3VzQVJ5b2dhYnM3MUctOGRBVWsyNU11TGhyb1hSZw?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "美作市",
+   "pub": "2026-12-07T06:33:35+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "1fe0e9c279a9050a",
+   "title": "【岡山大学】留学生とともにつくるグローバルキャンパス ― EPOK学生による「Global Fair 2026」を開催",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11ZndUOHBWaUwydkRDVEc5Slk5UlB3ak50VHJmazhFdUhpRGNqSDRMMm9iV0s1NnJQaHpBOWE0ZUdyendMdjk5TzNPZ0JWcUxKOGZMX3ZPYXRsdVlwS1gza3VIbXpINDBpdGc?oc=5",
+   "source": "PR TIMES",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-07T02:02:38+09:00",
+   "event_date": ""
+  },
   {
    "id": "9c67a5b6ac459874",
    "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】岡山県では、落雷や濃霧による視程障害に注意してください。」",
@@ -154,6 +174,26 @@
    "event_date": ""
   },
   {
+   "id": "25d288d41e77b35c",
+   "title": "岡山大学でTEDx Okayama University 2026「BEYOND」開催",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBPV0Q2Q2xRX2NnNWxqQzNNcW90SU1CS2V3RDFDZkZ4TDM3NklsNWEwaGxlZlhwdXJzMkVBUEdYT1FJS2xCZkYw?oc=5",
+   "source": "Dellows News",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-06T16:54:42+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "3270ab755a005b20",
+   "title": "SUPER GT 2026年 第1戦（開幕戦）岡山 イベント情報",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZcUV3VmROTjljSkZUYlZpR3AxUzlzVHU1R1hyNEw1U2d2Nm1GRkotN1BDQWp5bUNlRWUxUndwRHZMN0syWDdueTI4TUx2YXlERXdkdmI5RkkxWGU1RUFLQ0ZzdzllQ3FMMXhYX2Qwcw?oc=5",
+   "source": "GAZOO Racing",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-06T16:49:18+09:00",
+   "event_date": ""
+  },
+  {
    "id": "a2e1dc4ab3de7f00",
    "title": "浴衣、ドレスで華やかに ロボも演舞 倉敷天領夏祭り １２．６万人笑顔",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmVDE1eVIwUmJQaGhndS1WU3k3Z2xYQno2WGp6Z2FlRjR1NzFFRDk1Q3JlU0VhakdtWml3YWgtT29ZN1ByajZ1Ym05WktVREoxVlMxQTd1a01QdDVudWlWLXdSaWZJd0Fwb3pKeU5hVQ?oc=5",
@@ -181,6 +221,16 @@
    "cat": "催し",
    "region": "玉野市",
    "pub": "2026-12-06T11:17:20+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "44b9f2c6b45eb4bd",
+   "title": "玉野市文化祭書道展始まる 高校生から８０代まで４６点",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjRnFuSmsyeVFfRHpvanBvelVhZmlJeWNLdldQZG41Nk03Uk1hb3lCbldrd0VIVmxmOE8xS0tBTURHTk5HdTd2ekJoX0x3LXR2MFhNYzdRRHBqSDdzbGJtVTVyOHNfdmxmQVNpcWZQN280S1k?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "玉野市",
+   "pub": "2026-12-06T10:56:06+09:00",
    "event_date": ""
   },
   {
@@ -324,6 +374,16 @@
    "event_date": ""
   },
   {
+   "id": "3785bf8d36f2d45d",
+   "title": "くぼ農園が『秋の里山をまるごと楽しむフルーツフェスタ2026』開催！岡山が誇る「旬のぶどう収穫と自然の中で五感を使って楽しむ体験の一日」",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mZU5aWko0SWk0SlI4ODVQdHUzZDBGU1A2VG9wM2lRN2NRcjVwWGNyWHZhOEJhUmhVNFdPZmxFWUJuMlRYdndRTkQxbGh5b3JJRHc?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-05T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
    "id": "1c2ea898dbd9d68d",
    "title": "【国道2号】岡山バイパス 東区内で事故 一部通行止め（5日15:45現在）",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LTmpUcWNnOTFsOExwaDlxSWpsSng1QkFzMU1kS3NDMDVsR180NF9YVU5nRzl6VzdVSG9KeVRyVV80dE1TdUthUUdKVHpOSTYtTG9tMXhHaWlaS0Ywelpz?oc=5",
@@ -351,6 +411,16 @@
    "cat": "催し",
    "region": "瀬戸内市",
    "pub": "2026-12-05T16:14:27+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "0ebe4f305d1aac9d",
+   "title": "「森の芸術祭」前に森山未來さんがパフォーマンス 岡山 高梁",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14bXE3MkdvZDNwVUFnQnNYUGdVRmVLcXpNbVV1cVlmRU0wcUt5ajcyV2ZRY3ZhdnpGc3M2eGV5a2VPZEFma2wybF9FWUhDVDZRT3dfSUNtUFN2TEtSZDdz?oc=5",
+   "source": "NHKニュース",
+   "cat": "催し",
+   "region": "高梁市",
+   "pub": "2026-12-05T15:58:00+09:00",
    "event_date": ""
   },
   {
@@ -714,6 +784,16 @@
    "event_date": ""
   },
   {
+   "id": "4ace08b8eb32f5e9",
+   "title": "当事者・家族・専門家が登壇「発達障害の理解と支援のための市民講座」受講者募集 岡山市役所で12月19日開催",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSTGxubklVNE96RENzbUFsOTFEWExJZ3NrdnA3T2tLSGRxa3N2VTZOS2c3T0V3YTV3NWlHam92T0dndHk1ajVBNDVGVnhnTGV4?oc=5",
+   "source": "KSBニュース",
+   "cat": "催し",
+   "region": "岡山市",
+   "pub": "2026-12-04T17:01:00+09:00",
+   "event_date": "2026-12-19"
+  },
+  {
    "id": "ed5237371acc6dbc",
    "title": "倉敷・岡山から100億企業を！地方から100億企業を育てる実践コミュニティ「100億シンクタンク」と共催！地方の未来を語るトークイベントを9月10日(木)に開催",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvQXoxS0ZOZENVVVp4QzdTR0dTN1dNZWpDVko1Tm9kU2lSUGpySDFvUjE1elYycnBITkZjU2dJMnY4UndFVlhIZjdlejMwSnhXc0E?oc=5",
@@ -770,6 +850,16 @@
    "source": "山陽新聞",
    "cat": "催し",
    "region": "県内・その他",
+   "pub": "2026-12-04T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "25b2e5539caf7c46",
+   "title": "岡山デニムの魅力伝える「ＢＬＵＥ ＰＥＡＲＬ」 青木被服（井原）が映画製作 ２０日に上映会開催",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsX3kwb25Pa3B5eDJmM1AzNFdMMHBXbGxSdmZCSXhKcWNfdlhjd2NseTFFNnpvLTFncXNzTWRMckdQNHNhZkViRGF1S3BQbmoyaUE?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "井原市",
    "pub": "2026-12-04T17:00:00+09:00",
    "event_date": ""
   },
@@ -3631,26 +3721,6 @@
    "cat": "事故",
    "region": "倉敷市",
    "pub": "2026-11-30T10:08:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "6733469a0bfdc8c3",
-   "title": "SNSで知り合った少女にわいせつな行為をした疑い 岡山・里庄町の男 ...",
-   "url": "https://news.yahoo.co.jp/articles/9ffc0dadb85942769b668a288b81a100ff2c8d2b",
-   "source": "Yahoo!ニュース",
-   "cat": "事件",
-   "region": "里庄町",
-   "pub": "2026-11-30T07:57:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "63b9aae13e9ccda9",
-   "title": "旬の自然薯求め 家族連れら品定め 吉備中央で祭り、マルシェも開催",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeTdYR0N2LWhPcU42NGpxc2JyT3FKeDUwbFBweTQzaDZmZlAyMHVjS1VSSkhtNWxnSzlqWjhrbzItRUZlUGpLMUlVRTVFTmNTN3FjZGhGX1dEY09pbEFtU3dEU08wVkl6NUM5RkVORnlwU0NQRXg0THZ3eFZsaFNpYmNXRUNJQQ?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "吉備中央町",
-   "pub": "2026-11-30T05:17:29+09:00",
    "event_date": ""
   }
  ]
