@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-18T03:42:39.210872+09:00",
+ "updated": "2026-12-18T07:32:45.676964+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 667,
-   "adopted": 277,
-   "new": 18
+   "raw": 665,
+   "adopted": 269,
+   "new": 8
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 745,
-   "adopted": 63,
+   "raw": 741,
+   "adopted": 60,
    "new": 1
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 67,
-   "adopted": 39,
-   "new": 24
+   "raw": 58,
+   "adopted": 33,
+   "new": 21
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -67,12 +67,42 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 0,
-   "adopted": 0,
-   "new": 0
+   "raw": 5,
+   "adopted": 5,
+   "new": 3
   }
  },
  "items": [
+  {
+   "id": "e9b278d899240203",
+   "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】岡山県では、濃霧による視程障害に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-18T05:43:23+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "805dc3a007352ceb",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】岡山県では、濃霧による視程障害に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-18T05:43:23+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "43bd1f737149194d",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（その他注意報）「【岡山県濃霧注意報】岡山県では、濃霧による視程障害に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-18T05:39:44+09:00",
+   "event_date": ""
+  },
   {
    "id": "15de1bbd1b45f131",
    "title": "総社市長の捨て猫保護動画が心温まる話題に",
@@ -91,6 +121,16 @@
    "cat": "事故",
    "region": "県内・その他",
    "pub": "2026-12-17T20:31:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "d88c7b5d5bb79dcb",
+   "title": "浅口拠点の「座・ベストフレンズ」 来年1月旗揚げ 終活テーマ初公演",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84UmZTTWJHT2UwREc1V3hDWE1VSmZfdWhyNlR2MDFiVGlvNm4wbnl3UGtvSWpmc0FLYnp5MkFpVl9kenA1SGRzNVR4NGZ4am95dUVqOUJJR3l1Qk1tWnJyRXpBV3oxSHFscXZibWNKVTdXRHZqd2c?oc=5",
+   "source": "Excite エキサイト",
+   "cat": "催し",
+   "region": "浅口市",
+   "pub": "2026-12-17T19:20:00+09:00",
    "event_date": ""
   },
   {
@@ -464,6 +504,16 @@
    "event_date": ""
   },
   {
+   "id": "27d493f1de63892a",
+   "title": "岡山理科大学今治キャンパスで女子中高生向けSTEM体験プログラムを ...",
+   "url": "https://www.j-cast.com/news/provider/atPress_news/659896",
+   "source": "J-CAST ニュース",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-17T01:00:00+09:00",
+   "event_date": ""
+  },
+  {
    "id": "16726e9e53f33ba0",
    "title": "倉敷センター街商店街広場でコンサート19日 学生やアイドルグループ クリスマスメドレー",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10RF9mY29RUWdvTlBNaEJSQTQ0ZTQtRUh2aXpwMzlmQkNRT1M4NDFEaVI0c0ZLcHBwSTF1QnlTOERJcEh4TTBqaXgxWlNDRk1XWVJxbEhIaHpGdjBMRTFGVEpySGhGc2Y4UTNmQ1U4U29TdzdSUWc?oc=5",
@@ -711,6 +761,16 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-16T18:01:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "c5ae501b6954d93c",
+   "title": "「溝に人が落ちている」用水路に男性（83）が転落し病院で死亡確認【岡山・赤磐市】 (RSK山陽放送)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVk43OFhJSEphckQwRXFFdUpQUnVUd3N4Yk90ajFUbHpSMGlCeFhiM1JCLU56RE9GbUdUNTJFUVFYTDJwZlhtQmt5YVNTVjgwR2tkUmlEeGI0S0tCTlEtLV9ZZ3FpYnRfUl9SdXM0eF9HUm1iNklxbkhZM19EdFd6LUZ3dTZOTUhqYUVDcTl3?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事故",
+   "region": "赤磐市",
+   "pub": "2026-12-16T17:57:17+09:00",
    "event_date": ""
   },
   {
@@ -2721,26 +2781,6 @@
    "cat": "事件",
    "region": "県内・その他",
    "pub": "2026-12-11T07:39:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "89b5feadd46e2322",
-   "title": "岡山アイドルはるにゃん！初のホールライブ開催に挑戦！",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQak8tZWk4ZVJCbkE1c0lqMl9YRHJENGRRS0VrWE1kbFlhblhFNUdwWG1WeHE5eEhuZmpvTmZwekcySTJKY3NIMzdsZXFxbFlPYnhF?oc=5",
-   "source": "CAMPFIRE (キャンプファイヤー)",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-11T06:26:38+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "ce83ca9b33255000",
-   "title": "岡山：リチウム電池 火災に注意！：地域ニュース",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01QUc4UzNxNG9DdGQ2RzVzMEJlSmt5WkVwQlJnLWxjTUNpRVc4R3VGTG9VTGRJZEJMRjZqNVY4MENMY2NGOUtBNU9kWXAyWm5nLUUySXRuSjBNSmVmM1BwVE9UUFZPNGpMTkxJdFBablBGbEU?oc=5",
-   "source": "読売新聞",
-   "cat": "火災",
-   "region": "県内・その他",
-   "pub": "2026-12-11T05:00:00+09:00",
    "event_date": ""
   }
  ]
