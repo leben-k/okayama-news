@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-17T22:47:51.627077+09:00",
+ "updated": "2026-12-18T03:42:39.210872+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 674,
-   "adopted": 279,
-   "new": 26
+   "raw": 667,
+   "adopted": 277,
+   "new": 18
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 751,
-   "adopted": 62,
-   "new": 2
+   "raw": 745,
+   "adopted": 63,
+   "new": 1
   },
   "Bingニュース": {
-   "ok": 21,
-   "ng": 1,
-   "raw": 60,
-   "adopted": 33,
-   "new": 21
+   "ok": 22,
+   "ng": 0,
+   "raw": 67,
+   "adopted": 39,
+   "new": 24
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -34,14 +34,14 @@
    "ng": 0,
    "raw": 100,
    "adopted": 31,
-   "new": 19
+   "new": 18
   },
   "岡山県(報道発表)": {
    "ok": 1,
    "ng": 0,
    "raw": 100,
    "adopted": 36,
-   "new": 17
+   "new": 16
   },
   "岡山市(緊急情報)": {
    "ok": 1,
@@ -67,12 +67,22 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 4,
-   "adopted": 4,
-   "new": 4
+   "raw": 0,
+   "adopted": 0,
+   "new": 0
   }
  },
  "items": [
+  {
+   "id": "15de1bbd1b45f131",
+   "title": "総社市長の捨て猫保護動画が心温まる話題に",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGQ295OG1CTkxDOVZRTzhveEV4b0YteWJJVmVKcE93NEp6VkMxUlhkZEFtbmI2Skp6THphM3kybFpVTmRiWXg3al9GOWd0dUlaUVNfM2xrVQ?oc=5",
+   "source": "X",
+   "cat": "事件",
+   "region": "総社市",
+   "pub": "2026-12-17T22:23:47+09:00",
+   "event_date": ""
+  },
   {
    "id": "f0c0fe67a9c691c6",
    "title": "福島原発事故岡山訴訟 控訴審結審 来年６月判決へ",
@@ -81,6 +91,16 @@
    "cat": "事故",
    "region": "県内・その他",
    "pub": "2026-12-17T20:31:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "0c783fabec5b4d2f",
+   "title": "全日本アマ将棋名人戦備中地区大会 Ａ級 高山さん（倉敷）優勝、一般戦Ｂ級は坪井さん（総社）",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JNlByOWxzZU16LWNOdjV6MlItRF9fR2xnazFYQ1laUS1TR0Zuc3pKWC0tSWJ2TElDYW53el91MTB5OTYxM0lXLURCQUE4eFZUcGNUdW5TWWZMT3l1NFk3dm0zM1lGd0VzbkM3SmNB?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "倉敷市",
+   "pub": "2026-12-17T18:48:02+09:00",
    "event_date": ""
   },
   {
@@ -514,6 +534,26 @@
    "event_date": ""
   },
   {
+   "id": "c85b50844eaa279a",
+   "title": "「あなたが大好きだと」… 子猫を保護 ⇒ SNSで里親募集 岡山の市長に4万いいね “デレデレ動画” ほっこり（LASISA）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IbnFSaXlEMFZ3Mnp2Ym93cWM0UGY0Y3NVUFJaejlpYl9hRGxITW5mM2l2RTczbC1CMFl6czFMUkVmV0EtQ3d0dzBaQk1kT0ZaS1VNbzdpY2lMM3ozYmUzblgxaHpjel81R04zVTBOaDlVc3RtWV9DV2g0N0RlQm8?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2026-12-16T19:35:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "a2d8da9cbe21669c",
+   "title": "用水路で高齢男性を発見 意識不明の重体 岡山・赤磐市 (2026年12月16日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54QWV1SDZWRFk2UnZjOW1BSXFkWExpSkc5c1hjQm45Y2pwR3VpSEJLdXVwemo5UGZMMzBfY3ZYQjU4WEZCOWhvWXU0YTFiclVMUExqc3RVV3BEaU5JLWc?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "事故",
+   "region": "赤磐市",
+   "pub": "2026-12-16T19:32:25+09:00",
+   "event_date": ""
+  },
+  {
    "id": "a33c7a1233378712",
    "title": "【年末回顧】“伝統”と“安全”の間で揺れた天下の奇祭「西大寺会陽」主催団体と参加者の心の内は【岡山】",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaTGFlZVFlZVJ3ajlIZDU0dUpOOTdBMW5DMjJBNDRQczBqbV9WcXZoSTR6Y0x1bHU5Zmp4a29TaXIzdDdMcHRjd0x4ZWtCNWoyb25mUUx3OXIzVmJl?oc=5",
@@ -574,6 +614,16 @@
    "event_date": ""
   },
   {
+   "id": "438f17924908ad65",
+   "title": "地震保険をテーマにしたセミナー 県南は干拓や埋め立てが多く液状化のリスクも【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zOVd5cW9Hc196QVgwNlViTi1uandoVEQtSkpTZzlMeHlHSnFWb2JKWVNKTDNna3htOE14WHBiQWU5Vm9hdW9rMEMyZEoyOW1wb3lYZlY1azlSSXBrV1ZFblJSeHlUQlc3RS1uaGxn?oc=5",
+   "source": "au Webポータル",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-16T18:20:37+09:00",
+   "event_date": ""
+  },
+  {
    "id": "5760aa1fc46b3799",
    "title": "鏡野で側溝のふた２３枚盗難 被害額は５７万５千円相当",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQaHpRTDAwRDVMREtJOW9Tel9QdmdpYkRubVlKX2FhMzFVallkX2Y3R0lwTUdNS3N2VjJQc3did3Jzd2ctVmNESzg5UzFBb0g5TGc?oc=5",
@@ -621,6 +671,16 @@
    "cat": "事故",
    "region": "赤磐市",
    "pub": "2026-12-16T18:13:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "9ee340e619e08fe7",
+   "title": "高校生考案 ラーメン対決 玉野・深山公園で19日イベント",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xU3hUbXVUYUdOZWdaQ1htSk9ncEhIZDNpNmRkMzBCTGd6NXAyOUpjMzVnZXFfbGV1dm55UEpBMkUxb1l5SmQyUEtMWlJ6R2M2QWNjZUVyVkxFLWFkLUZ3dGdzMGVNUWpRdWlDSGRn?oc=5",
+   "source": "au Webポータル",
+   "cat": "催し",
+   "region": "玉野市",
+   "pub": "2026-12-16T18:05:03+09:00",
    "event_date": ""
   },
   {
@@ -761,6 +821,16 @@
    "cat": "催し",
    "region": "岡山市",
    "pub": "2026-12-16T14:55:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "cf50766a55a483fc",
+   "title": "長さ80センチ、重さ900グラムも！ 小学生が自然薯53キロ収穫／岡山・津山市",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YSmdHVjRuRDRtS0ozb05JRWx4WVlBQ2lkQi04N2FNbnhHb3ZFQ2dZci0wNW80Z2ZVSzlmakdyaXF2aWp6d05yNWJiNG1ueTlRWFFFSS1iNWxxaEIxckJNaUR2ME9SQlQyUWhKU3Vn?oc=5",
+   "source": "au Webポータル",
+   "cat": "催し",
+   "region": "津山市",
+   "pub": "2026-12-16T13:37:00+09:00",
    "event_date": ""
   },
   {
@@ -1154,6 +1224,16 @@
    "event_date": ""
   },
   {
+   "id": "e784db776ba611cf",
+   "title": "岡山県、９市町を高潮浸水想定区域に初指定 ハザードマップ作成など対策義務付け",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CNTQtWEUwMVprS2R5aXB4NktiakxuMGxTWWl4UnVIU2l1THNjd3BqbW5BeDVzN2NuZExzd1Boa1dhVGthXzk5UXhOYUtERkNURXFiQkI4NEM1QTFIcG4xZ3gxZmdoNFk?oc=5",
+   "source": "山陽新聞",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-15T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
    "id": "51cb8f9e86f843be",
    "title": "新春の伝統行事を堪能！「烏城初夢まつり」開催 元日 岡山城天守を無料開放 岡山",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lVmY1UktZbk9vTDZkQ1FOeF9lRktRNlNwSjhlSXZWQ0RYRlRsQWtjY2k3SDEyN2V6V3libXA4V09xUjFuZ0xNTXJxTnRoREdk?oc=5",
@@ -1484,6 +1564,16 @@
    "event_date": ""
   },
   {
+   "id": "d87cb692555f51c6",
+   "title": "雪が解け…オープン日を６日延期する“異例の事態” 新見市のスキー場で安全と降雪を願う祈願祭【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03dG51NjQwaFk5YUVWYU1rU1g0Q2NlN3pfSUxaYjgxODZGSU9VaHJDemk5ci1kWVRSeE0wUDhNQXRBZFQtYkJ1Q1dMX1RfUQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "cat": "催し",
+   "region": "新見市",
+   "pub": "2026-12-15T11:45:00+09:00",
+   "event_date": ""
+  },
+  {
    "id": "0eefdb85251ba090",
    "title": "１２月めどに安全対策取りまとめ 西大寺会陽あり方検討委員会の設置決定 死亡事故受け奉賛会",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTTBqdDNlanBVeFZ0RWZzNmFTZjB0ZzdaNjU5SGg3UHBUOEJJZVc1NDJPeVkzSklJT2VyRW41Ymk3QjBnck9sZ2Rid2l1Z1QxM3UtU19VbmdNRFRWQmhWUl84T2IzZlRrRS10NjVYZzRDZGctX290YzJJRHVVaUNVWnZGaw?oc=5",
@@ -1784,6 +1874,26 @@
    "event_date": ""
   },
   {
+   "id": "771d21b2c12d0c2e",
+   "title": "年末年始の事故防げ 中国運輸局長がＪＲ岡山駅で安全点検",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EN3BrNDlQNTVtekJpazdIbVV2SVJJN1hvQUVCZi1zSEJEeVFCMS05cjctRFhRYXhxWHV2OThFcV9IWGw4WE4tTDU0NHFUeHZ0RjBERGFva0FqTjRTUXI0NG5idDk4dUE?oc=5",
+   "source": "山陽新聞",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-14T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "3e2662165a9580f3",
+   "title": "備中松山城シールで見どころ紹介 高梁市観光協会が１２日発売",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oeC1pc1lfM1VKb3N6QjJORW16MzFxNGhwcjJJaUpXNTZpNm5jamZ5SUY2VFZfcnFJb1l1UlBNMXpOUXcxd3JkTkNsOTVFQXI2dVpjWHZ1NkpXMTRNNGtvM3JpanFyV3c?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "高梁市",
+   "pub": "2026-12-14T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
    "id": "f0b494096043551f",
    "title": "「岡山県高校生議会」を開催します！",
    "url": "https://www.pref.okayama.lg.jp/site/presssystem/1069461.html",
@@ -1930,6 +2040,16 @@
    "source": "山陽新聞",
    "cat": "災害",
    "region": "新見市",
+   "pub": "2026-12-13T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "a2f1985564d758ea",
+   "title": "高校生らボランティアで盛り上げ ３０日、倉敷・児島でおうじ夏祭り",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fUkFhR3o5c2tYb3B5X2VhS0Z4V1h3bGVRY2ZFdVlrLTZwVmVzaFdDV2RBZkJYV2RRVDAzRW5QMS1ZWkY1Z3hOWXpCUG82RldUY1E?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "倉敷市",
    "pub": "2026-12-13T17:00:00+09:00",
    "event_date": ""
   },
