@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:04:15.886622+09:00",
+ "updated": "2026-12-19T07:46:45.355923+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 0,
@@ -17,10 +17,10 @@
    "new": 0
   },
   "Bingニュース": {
-   "ok": 21,
-   "ng": 1,
-   "raw": 56,
-   "adopted": 30,
+   "ok": 22,
+   "ng": 0,
+   "raw": 53,
+   "adopted": 29,
    "new": 19
   },
   "岡山県(緊急情報)": {
@@ -2662,46 +2662,6 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-12T07:48:02+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "63c58bfd1849459c",
-   "title": "熱中症対策で浅口市指定 ５郵便局を「シェルター」活用",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZWmFvQUdnWEVFdzRHZnc2dG41dE5nV3M1R2dSZFZsaFFXb3VZVVhuVjRHU28zczIwYmtteU9Hc2FyeC1jTjNnckdPcXFPMURpRzNreV9oRVZ3VkxoU1ZBV0pzNVRISjJCNEttcDByWQ?oc=5",
-   "source": "山陽新聞",
-   "cat": "災害",
-   "region": "浅口市",
-   "pub": "2026-12-12T07:33:03+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "4a70e7ec5036b1fa",
-   "title": "全国の「総社」大集合 まちかど郷土館で企画展",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NREZlMWJWdE90TUJPZUUteDdUOElRazc5Mm9IZ2FIY2JBbWh4M2hZX2FtMnZ5OThOQUVuaExLdUI3bDZkRVFpSEJpWngwQmdkR2Fhbm1zbXhmOWsxYTJMVUFSUDdzVW1ZemtOSmRFbWJib3ZaLUE?oc=5",
-   "source": "Excite エキサイト",
-   "cat": "催し",
-   "region": "総社市",
-   "pub": "2026-12-12T07:20:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "b982df85e6eea647",
-   "title": "【参加無料】パパと一緒に遊ぼう！子育て応援セミナー「パパと遊ぼう！！」を開催します[岡山県瀬戸内市]",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IR0VHTkN0NXlKLTM5bGlEZjBFV1loaV9NeWpTTWF0STYwd3M4NFRqa0pxT3BJQjJXbDRBZ2ZtOTc1NmNKbEZkX2VEVWNGRFE2LXc?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "瀬戸内市",
-   "pub": "2026-12-12T06:57:54+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "8212d28d39c4bf3c",
-   "title": "DeNA・佐野 来季はエラー防いで自身初ゴールデングラブ賞だ! 故郷岡山市で火災予防広報活動参加",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNGw2dmJmejVFMWE5OGdKbnZHSEhzMG9lSUhxeGhZSUdCSUpKUVR3Y0l3bTZoMXFlVmF5bU1EOEtaY0JnNHJ2QzNHWWd6TXhYU09uMlI5akp2VndOeThhM0xUSEFnNXVoMndROVVlUXEwdGlQRWwyQy1vUzFOMzJzNVFBc2EzUUhrZ3lvNWJ6Zw?oc=5",
-   "source": "スポニチ Sponichi Annex",
-   "cat": "火災",
-   "region": "岡山市",
-   "pub": "2026-12-12T05:30:00+09:00",
    "event_date": ""
   }
  ]
