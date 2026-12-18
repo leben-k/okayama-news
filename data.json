@@ -1,78 +1,94 @@
 {
- "updated": "2026-12-18T07:32:45.676964+09:00",
+ "updated": "2026-12-18T10:44:07.553821+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 665,
-   "adopted": 269,
-   "new": 8
+   "raw": 657,
+   "adopted": 261,
+   "new": 7
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 741,
-   "adopted": 60,
-   "new": 1
+   "raw": 736,
+   "adopted": 55,
+   "new": 0
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 58,
-   "adopted": 33,
-   "new": 21
+   "raw": 60,
+   "adopted": 36,
+   "new": 22
   },
   "岡山県(緊急情報)": {
-   "ok": 1,
-   "ng": 0,
+   "ok": 0,
+   "ng": 1,
    "raw": 0,
+   "error": "ParseError: mismatched tag: line 1, column 234",
    "adopted": 0,
    "new": 0
   },
   "岡山県(新着情報)": {
-   "ok": 1,
-   "ng": 0,
-   "raw": 100,
-   "adopted": 31,
-   "new": 18
+   "ok": 0,
+   "ng": 1,
+   "raw": 0,
+   "error": "ParseError: mismatched tag: line 1, column 234",
+   "adopted": 0,
+   "new": 0
   },
   "岡山県(報道発表)": {
-   "ok": 1,
-   "ng": 0,
-   "raw": 100,
-   "adopted": 36,
-   "new": 16
+   "ok": 0,
+   "ng": 1,
+   "raw": 0,
+   "error": "ParseError: mismatched tag: line 1, column 234",
+   "adopted": 0,
+   "new": 0
   },
   "岡山市(緊急情報)": {
-   "ok": 1,
-   "ng": 0,
+   "ok": 0,
+   "ng": 1,
    "raw": 0,
+   "error": "ParseError: mismatched tag: line 18, column 2",
    "adopted": 0,
    "new": 0
   },
   "岡山市(観光・イベント)": {
-   "ok": 1,
-   "ng": 0,
-   "raw": 30,
-   "adopted": 17,
-   "new": 17
+   "ok": 0,
+   "ng": 1,
+   "raw": 0,
+   "error": "ParseError: mismatched tag: line 18, column 2",
+   "adopted": 0,
+   "new": 0
   },
   "岡山市(くらしの情報)": {
-   "ok": 1,
-   "ng": 0,
-   "raw": 30,
-   "adopted": 8,
-   "new": 6
+   "ok": 0,
+   "ng": 1,
+   "raw": 0,
+   "error": "ParseError: mismatched tag: line 18, column 2",
+   "adopted": 0,
+   "new": 0
   },
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 5,
-   "adopted": 5,
-   "new": 3
+   "raw": 8,
+   "adopted": 8,
+   "new": 1
   }
  },
  "items": [
+  {
+   "id": "f2eda7f37a2a5b65",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（その他注意報）「【岡山県濃霧注意報】注意報を解除します。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-18T10:21:38+09:00",
+   "event_date": ""
+  },
   {
    "id": "e9b278d899240203",
    "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】岡山県では、濃霧による視程障害に注意してください。」",
@@ -101,6 +117,26 @@
    "cat": "災害",
    "region": "県内・その他",
    "pub": "2026-12-18T05:39:44+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "25bf2110bd395e24",
+   "title": "【岡山市北区】人気ブランドの掘り出し物が満載！田町の岡山県通商センター事務所前でカジュアル衣料在庫・サンプル大放出ガレージセールが開催されるみたい。12月18日（金）・19日（土）",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RR01QRDFwMUFzTDM1LU1RWVZYcmc5ZktPaVRDaExJZFFfSnpkVi1EWXFneEFmM3lmbHRrZmktWWJtdGZzR1YtZVhB?oc=5",
+   "source": "岡山おにさんぽ",
+   "cat": "催し",
+   "region": "岡山市",
+   "pub": "2026-12-18T02:56:04+09:00",
+   "event_date": "2026-12-18"
+  },
+  {
+   "id": "05777bf6300f1c55",
+   "title": "ティーパーティーで素敵な出会いを！岡山市が婚活イベントの ...",
+   "url": "https://news.yahoo.co.jp/articles/c9ead4bc429c68f821c438f2c51cd5572f6a0f7e",
+   "source": "Yahoo!ニュース",
+   "cat": "催し",
+   "region": "岡山市",
+   "pub": "2026-12-18T02:39:00+09:00",
    "event_date": ""
   },
   {
@@ -601,6 +637,16 @@
    "cat": "事故",
    "region": "赤磐市",
    "pub": "2026-12-16T19:32:25+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "1e7072093981bec7",
+   "title": "岡山県総社市の市長が捨て猫を保護し、里親探しをすることを報告→どう見ても市長に懐いてて、おじさんと猫のイチャイチャを見せつけられてる「両方かわいい」",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE41cjNxYjVYbTRRRktKa0RfdjVCQWdhQktWY0tvZGNRcGhBX0drQW5lODYwZW1KMG1xSDhaS3hsOHVPeVdGdXc?oc=5",
+   "source": "Togetter",
+   "cat": "事件",
+   "region": "総社市",
+   "pub": "2026-12-16T19:13:46+09:00",
    "event_date": ""
   },
   {
@@ -2711,76 +2757,6 @@
    "cat": "事件",
    "region": "県内・その他",
    "pub": "2026-12-11T10:47:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "73da6fdd3da1a22b",
-   "title": "酒気帯び運転の疑い 会社経営者の男（41）を現行犯逮捕 岡山（KSB瀬戸内海放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDdkdnU0k0ZDdYaGNZTkJOTDk5Zy1lV2RQVU1KQmc0X0xJUTVsVHlEcG4xWFJFeVJUU1hFNTRRd2FNZEliRVRMQkdQdEFkUEtFWGlMSEwyWTMybkxoUV90UUJmcXlyQ1dtU2tGdnJTUVhyWHI4ci1HMlZ0a1RUeFE?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "事件",
-   "region": "県内・その他",
-   "pub": "2026-12-11T10:25:20+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "cd7304f4d255af41",
-   "title": "酒気帯び運転の疑い 会社経営者の男（41）を現行犯逮捕 岡山",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yaTZkMFdSTExTaFlvUldMS2RnQW1RVUpuMWVySmNQRmVOS2Z3NndmdUJQZ3hfZWJZb1JOOFZETlVhTFVSOUFYdWdzQVB3Q2NN?oc=5",
-   "source": "KSBニュース",
-   "cat": "事件",
-   "region": "県内・その他",
-   "pub": "2026-12-11T10:25:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "9e9df26d0ba7c008",
-   "title": "全国障害者技能競技大会（アビリンピック）について",
-   "url": "https://www.pref.okayama.lg.jp/page/886529.html",
-   "source": "岡山県(新着情報)",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-11T10:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "0cf2a30228aeea58",
-   "title": "令和9年2月13日（土曜日）いちば大学（市場体験ツアー）を開催します",
-   "url": "https://www.city.okayama.jp/kankou/0000087298.html",
-   "source": "岡山市(観光・イベント)",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2026-12-11T09:37:04+09:00",
-   "event_date": "2027-02-13"
-  },
-  {
-   "id": "dda1414b5f18f75e",
-   "title": "土居宿マラソン、マルシェＰＲ 美作・土居小児童がのぼり旗設置",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QaDZ3ZE5nQkNxWkVQSWNMcktWM3hsZXBhcVJFUmRjV1NIRHVCWGpwTTRsRnh0OFZMOWNXQmVhLUJrNi1HMjZBZVZOb1R3eHVEWUZNdmdPQ0xLNmh2Wl9NTmNBVEc?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "美作市",
-   "pub": "2026-12-11T09:31:55+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "4dc3b7081f6d4084",
-   "title": "大会で集まった浄財 美作市に寄付 市ゴルフ協会",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvSkVfSTdpdUlBNzBIWFR3YXFXN1lTcDl4amZtaDZERzNCN010T3F3QXNzcWZKUkpfZWJXQ0VRWXpKTDlubzFKOXlRVVJscHR4WEE?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "美作市",
-   "pub": "2026-12-11T08:46:12+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "884c199cdcd93c0d",
-   "title": "10人逮捕の岡山ポーカー賭博場事件、店の経営に関与した容疑の ...",
-   "url": "https://www.yomiuri.co.jp/local/kansai/incident/20261211-GYO1T00091/",
-   "source": "読売新聞オンライン",
-   "cat": "事件",
-   "region": "県内・その他",
-   "pub": "2026-12-11T07:39:00+09:00",
    "event_date": ""
   }
  ]
