@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-19T10:45:21.089539+09:00",
+ "updated": "2026-12-19T16:05:00.725982+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 692,
-   "adopted": 293,
-   "new": 40
+   "raw": 708,
+   "adopted": 300,
+   "new": 12
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 751,
-   "adopted": 67,
-   "new": 3
+   "raw": 753,
+   "adopted": 68,
+   "new": 1
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 57,
-   "adopted": 33,
-   "new": 22
+   "raw": 48,
+   "adopted": 25,
+   "new": 17
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -41,7 +41,7 @@
    "ng": 0,
    "raw": 100,
    "adopted": 34,
-   "new": 14
+   "new": 15
   },
   "岡山市(緊急情報)": {
    "ok": 1,
@@ -73,6 +73,46 @@
   }
  },
  "items": [
+  {
+   "id": "0ac2f2ca68228405",
+   "title": "井原高生が綿花を収穫 新小１に贈るバッグの材料に",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxakI1WGx0ZjZNOXF1SEFfdkl5akRiazNYeTI5bW9aNmdXMzNwV1BCOEtWVDRHdWM2ejhYRFFPaXZ4Y01UTjBmWERsNE9UazNQYnc?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "井原市",
+   "pub": "2026-12-19T13:20:29+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "4b49cdbde10ffcd3",
+   "title": "横断歩道を渡っていた高齢男性が軽乗用車と接触・転倒し重体 ８３歳の女を現行犯逮捕【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tTW5fVVZCMjlCOTJZYVJRMkNia01jYWxCTGh1OWgwSTdtVy1nd0ZTRDdreFlDYm9YTjg5TjRCazFsTjhlT2lBeFJmT0t4Rm1QeHRWMHlWS3RKRGlMaHFqc3JwYmJnc0lSWXNRbdIBckFVX3lxTFBFVGZJNFZ0NEdqRVNiVERSUEFsQVFXUWlIWUdhSWk1dnEtTm9HdjBCT2lQYUNQc29PbmNDY1JrcVNLd3hqRHBjVGZXSjRsWkp0WGs0dV8wYmFtUm5VSW1VRm5QM0pyaTNjeFdOcDJfUmpWZw?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-19T12:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "1610f99a03982b9a",
+   "title": "高梁ふれあいマラソン走ろう 来年２月１４日、大東大選手ら招待",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MaGVpUWdDbjJLVWgxZkttSy1oY0FtWW9Bb0wyUVl3MEVRZG12eEVuQTZ4cGdldmRvS2tvWHEzNEtjRm9RUmxtQW41aGl6QVJZRXc?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "高梁市",
+   "pub": "2026-12-19T11:58:22+09:00",
+   "event_date": "2027-02-14"
+  },
+  {
+   "id": "2c4eda14d98962c8",
+   "title": "【おかやま祭時記】④ 御瀧祭り 龍泉寺（岡山） 滝に打たれリフレッシュ",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQzBRNDJrem4zeE1QbGdycDVaVnlrYUVfeDIyd1BOZERiZGI0aXVLTFgyYVhEcGZXNS15Y3BhNzNWZE9jQVQyd3RHTG1lYzR3ZTFxbDJiai1zaFYxSVd0ZC1kNUY4T2Z6RmU1a2Z6OXcxRVlIWmJ1c0VFSXFEV1ZvRjJjYWQ?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-19T10:58:56+09:00",
+   "event_date": ""
+  },
   {
    "id": "5c21e53ffe1782cb",
    "title": "いばらのたからばこ 井原市体験博覧会",
@@ -121,6 +161,16 @@
    "cat": "催し",
    "region": "井原市",
    "pub": "2026-12-18T21:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "2de72e65ad43e9c4",
+   "title": "高梁中の給食から金属片 健康被害の報告なし",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jZC10QnBETUdQVUdwZkdpeHdnWV9GVHYtMnlJQ1hweHZyc0oyUXlTQTR0RXVTQ3VOZWVIZGRVazdLRHJXMjNFUlBzMVlFNnV4RDB0bmNxWkVtQTdTcF9xOFFrbUJDclU?oc=5",
+   "source": "山陽新聞",
+   "cat": "事件",
+   "region": "高梁市",
+   "pub": "2026-12-18T20:57:00+09:00",
    "event_date": ""
   },
   {
@@ -2951,16 +3001,6 @@
    "cat": "事件",
    "region": "倉敷市",
    "pub": "2026-12-12T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "74d2cbf8932db24f",
-   "title": "テニス競技人口増へ 高校生らが小学生対象の大会を企画 岡山市",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QaFY1RURaMkx4alIxTDRKclFoc3AtaEtKQ0RneVlxeGVOZlgzY0dwbTJ4RHZ0WWFScTVIWmVMc2M5djROeW04WVdIeGJselpT?oc=5",
-   "source": "KSBニュース",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2026-12-12T15:01:00+09:00",
    "event_date": ""
   }
  ]
