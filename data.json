@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-19T16:05:00.725982+09:00",
+ "updated": "2026-12-19T22:13:59.021832+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 708,
-   "adopted": 300,
-   "new": 12
+   "raw": 715,
+   "adopted": 306,
+   "new": 24
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 753,
-   "adopted": 68,
-   "new": 1
+   "raw": 748,
+   "adopted": 66,
+   "new": 2
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 48,
-   "adopted": 25,
-   "new": 17
+   "raw": 52,
+   "adopted": 30,
+   "new": 21
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -33,8 +33,8 @@
    "ok": 1,
    "ng": 0,
    "raw": 100,
-   "adopted": 28,
-   "new": 16
+   "adopted": 27,
+   "new": 15
   },
   "岡山県(報道発表)": {
    "ok": 1,
@@ -74,6 +74,116 @@
  },
  "items": [
   {
+   "id": "df1524cc81dd106d",
+   "title": "森山未來さん 高梁市成羽美術館でパフォーマンス 「森の芸術祭」プレイベント",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oSGZyM2dxMkZSb29rd0tnRllkc2QzdUZ0WW1MT0k0cDNNUjlWZkJKd213aVgwV2RUZW8wY2ZRVDdVRmtVZTczWlQ3OGJLRFlhVy14Rk03QmFyU3hZV19wR00yOUhMN2xf?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "高梁市",
+   "pub": "2026-12-19T20:58:34+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "6e44eddf890336d0",
+   "title": "ＳＶリーグ・岡山シーガルズと大同生命が地域活性化イベント ロンドン五輪銅メダリストの元女子日本代表・山口舞さんも登場",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOVGdBa1duTkJTb2c0enhRVzlsdUdEUndnZzhLODhPQUhOT19tQS00WHZjYXZfdHNGZHY4T3JseVlnQU80TU1keWhIRTBndUNoZG1nbHRra3dvNXZvaDg0RjR1VkUtbDh2WkpoTEpn?oc=5",
+   "source": "au Webポータル",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-19T20:52:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "3720114e45b3fb6d",
+   "title": "【山陽自動車道】笠井山トンネル付近（上り）で軽自動車の事故 車線規制により1キロ渋滞【岡山】（RSK山陽放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yUElSMUduWEtmY21Zaktlb3ZSOW1aNFFxdUJvWG80UEFBM05ib2pFQzItNUIyd0V6a1Jzdm0ySmt0alFrZ3RVMUhNck5nTTlTTzFJdEpIc21Dc3hWYktKbUhvY2w0TUU4Qy05ZTI4dVhTNFBrRWNSYy1reFd5YXc?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-19T18:40:26+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "957a155f04dc208e",
+   "title": "【山陽自動車道】笠井山トンネル付近（上り）で軽自動車の事故 車線規制により1キロ渋滞【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JQzRXUEJRTXA3T1Q2dnJVQ0NscEdJczZrTjBsTnF0NlBOMkZ4VFVCRFNJT1l5VG1CWG5uYXZHLWtaNEZIWkdyWUV6R0M2c2ludWdQWHdXN2hJdw?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-19T18:40:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "ed8274cbeaf76c55",
+   "title": "岡山県古代吉備文化財センター講演会 縄文から弥生へ－食とアクセサリーから探る－",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBLLVNQanh2cEVYRWhQRjVZYmg1UnNRaE14VGdWeGVvSndEM0REbU9MTUEyMGs1ZHlYS1EzQTlxM1JKcEdBSWJMdGdn?oc=5",
+   "source": "OHK岡山放送",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-19T18:31:32+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "607adf14f63b06eb",
+   "title": "補助金名目で現金259万円をだまし取った疑い 大分県の自称アルバイトの男（51）逮捕 岡山県警",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PVXhYemRGVDM1S3B2ZjFJR0p0Z3JOdE9DbTQ5YS03U0Vyd3drOUFVQUE4WjBVemZ1MXZVcVprNkFCUlRTSTdFWXU2Ukd3Z1haS00zbXA5ZXNnSlRSNjZHaFVxTnh6bzh6dlUzMFFuamXSAXZBVV95cUxOYjhSeVZKRENQQTJrMW51MnQ3NnczSTFmdTRydV82eU4xYUxiX18tNnZXRTdKUFVSRlRkY19hUnNwaHN1MUxfeWdlamFjLW5HNzFQZGtrdWlOaFNyNFZfLWk4cGc2b2J6MVIzM2IxU1ZOZmdqU1pR?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2026-12-19T17:32:25+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "a154adec185add1c",
+   "title": "「渋野日向子杯」岡山県小学生ソフトボール大会はじまる",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kUTlzbFREUWhoMmZRdllMZmtFeTlvMnU4WFVWSUVBSEtJZXJ2RkdoRXVLbm93c2lrOXY4bjU3SkJlU0hzejlnS0IteVc2eTZtVWFDbnlPRFdOUQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-19T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "62cce9fc6c93d054",
+   "title": "岡山 井原 子どもたちが鉄道の運転を体験する催し",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sODgtenhCUkplZGMtRGhmUU9GV2toX1NTMDhiN2kwaFF6STRvdklNeHNpZUppczlHRUhTbmdqRWFlNERnMVJPQVpoS01nTHpnMnF6cEh1SEZTLXNhaFpv?oc=5",
+   "source": "NHKニュース",
+   "cat": "催し",
+   "region": "井原市",
+   "pub": "2026-12-19T16:53:29+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "7fd64dd0c0e19936",
+   "title": "岡山 津山 親子で餅つきや正月飾り作りを体験",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VUGRVcVc0YUhQcHkzSjZIU1RSbU1Xb2F5NmIwazFRQ0pjdDRIZTVjU2J5WHpILVVVZDBxNXZOTUhJWGVOanFOaW1RLXlKdUF5MjFyOXhJblFLRkgyN21Z?oc=5",
+   "source": "NHKニュース",
+   "cat": "催し",
+   "region": "津山市",
+   "pub": "2026-12-19T16:51:55+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "fd4165c4df8c51bf",
+   "title": "名古屋の潜伏先に...補助金交付名目で高齢女性から現金259万円をだまし取った疑い 自称アルバイトの男（51）を逮捕【岡山県警】",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3X0t0c25ueTBjdUxFd1Bic0h4b05TeFlxSy1XYTRHUzViMzkwcThxaEdVbkpfelY3Q0d4NjdwSUExWWlmNDdVbWp4NmdDLTlMellsbHo1czhyUQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2026-12-19T16:30:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "2a4cd03743177763",
+   "title": "2024年9月の倉敷商店街火災から約2年――。地域に愛された『笑咲屋 はなび』が2026年12月3日(木)に復活グランドオープン！豪快な「藁焼き」と彩り豊かな「野菜巻き串」を掲げ再び倉敷に笑顔を灯す",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zRnRaTk1sUEF6d2ZmTGwtLTlPVUJLcVdNdFhXZTNxTFVPU0l3SzR1Y3Ewc0lXNjZfb280QTNOSU5QNjA5ZVhRR2tpSHdqMi1MWWc?oc=5",
+   "source": "山陽新聞",
+   "cat": "火災",
+   "region": "倉敷市",
+   "pub": "2026-12-19T14:31:43+09:00",
+   "event_date": ""
+  },
+  {
    "id": "0ac2f2ca68228405",
    "title": "井原高生が綿花を収穫 新小１に贈るバッグの材料に",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxakI1WGx0ZjZNOXF1SEFfdkl5akRiazNYeTI5bW9aNmdXMzNwV1BCOEtWVDRHdWM2ejhYRFFPaXZ4Y01UTjBmWERsNE9UazNQYnc?oc=5",
@@ -81,6 +191,16 @@
    "cat": "催し",
    "region": "井原市",
    "pub": "2026-12-19T13:20:29+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "a3386395ff613fe3",
+   "title": "SVリーグ・岡山シーガルズと大同生命が地域活性化イベント ...",
+   "url": "https://www.msn.com/ja-jp/sports/%E5%85%A8%E8%88%AC/%EF%BD%93%EF%BD%96%E3%83%AA%E3%83%BC%E3%82%B0-%E5%B2%A1%E5%B1%B1%E3%82%B7%E3%83%BC%E3%82%AC%E3%83%AB%E3%82%BA%E3%81%A8%E5%A4%A7%E5%90%8C%E7%94%9F%E5%91%BD%E3%81%8C%E5%9C%B0%E5%9F%9F%E6%B4%BB%E6%80%A7%E5%8C%96%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88-%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3%E4%BA%94%E8%BC%AA%E9%8A%85%E3%83%A1%E3%83%80%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E5%85%83%E5%A5%B3%E5%AD%90%E6%97%A5%E6%9C%AC%E4%BB%A3%E8%A1%A8-%E5%B1%B1%E5%8F%A3%E8%88%9E%E3%81%95%E3%82%93%E3%82%82%E7%99%BB%E5%A0%B4/ar-AA2jVc5r",
+   "source": "スポーツ報知 on MSN",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-19T12:52:00+09:00",
    "event_date": ""
   },
   {
@@ -121,6 +241,16 @@
    "cat": "催し",
    "region": "井原市",
    "pub": "2026-12-19T10:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "e38568e57935f990",
+   "title": "山車激しくぶつけ合う 津山・阿波八幡神社で「花祭り」",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LWTRqbzNuYy1EOXpwSmhFUGxHdDVaVGVnN1NXXzdtQzlqMTlNVmlhanBuWW5TWXpsZWtfR1BtcHlaeHZtcE5nUEYwVjN2Y1FQXzRhWDY3Z0J6SHhFYzJUZFJ0aC0?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "津山市",
+   "pub": "2026-12-19T09:37:06+09:00",
    "event_date": ""
   },
   {
@@ -854,6 +984,16 @@
    "event_date": ""
   },
   {
+   "id": "769c4b512d29254a",
+   "title": "火災被害の岡山・奉還町商店街 アーケード復旧へ地域の支援広がる",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zQ1FaRHpqUkFMbklTTkU2RWJMTU9BVW9TMUl6aS1NSTJfUjloSGotUWloY3hVU0h2TFJpVVJvTEdFQWNvWHpPa3psSi1wX0tNSHhpUjlNVXplVWotT0s5aGxnVkQ1ZWpz?oc=5",
+   "source": "山陽新聞",
+   "cat": "火災",
+   "region": "県内・その他",
+   "pub": "2026-12-17T15:19:34+09:00",
+   "event_date": ""
+  },
+  {
    "id": "202f2b715beb8cee",
    "title": "人間国宝や現代作家の茶碗が、岡山・備前で一堂に。備前市美術館「形山コレクション 現代茶碗考」1月18日(月)から開催",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Fbm9sS1ZPUFYxektzVURfdXZHQk1NLUEyUTlDT3dvVjFHaDFjNjdTSGZxZUxtT085S3lhb3lxVWktc1BOeEZQTl9xYU8xaUNFQkIydTVIOEhPVzgwX2RxcjdLX0dtZzVLVjUwSi1vbE4?oc=5",
@@ -891,6 +1031,16 @@
    "cat": "事故",
    "region": "赤磐市",
    "pub": "2026-12-17T12:22:58+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "3fe95039b3e4686c",
+   "title": "津山 工業高校デザイン科の生徒たちの作品展 岡山",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PN281ZVJEaE1kNTIwc0p4ZGNlbHppUWpMNXVoSzZ1cmdyaWI0b0duejUwWEtFQjRrUGJzLXlyV1c3T2YtVmI5TWVjY1lSdGFsT1dsNTVneHlOWVNoM1lJ?oc=5",
+   "source": "NHKニュース",
+   "cat": "催し",
+   "region": "津山市",
+   "pub": "2026-12-17T11:58:00+09:00",
    "event_date": ""
   },
   {
@@ -1390,6 +1540,26 @@
    "source": "山陽新聞",
    "cat": "事件",
    "region": "笠岡市",
+   "pub": "2026-12-16T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "e0eece38aa47fad4",
+   "title": "足守の夜空彩るサプライズ花火 若手グループ企画 第２弾は…",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kanNTeWJwUVJuTEMtd0NrWjV5cVV6MEt5Z2w1Q3VVU3dLZ2M4Q09rX3dVcmJNLUhTMjJ0UGJfYncxZ21wS0hrOFotc0dRRFp6blp0Z0ltOXhWWlo4cktsakxNamQ1WXM?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-16T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "307b73672b393048",
+   "title": "倉敷市玉島の殺傷事件 実行犯、起訴内容認める",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2cWpacW5OMnh5SFlUY2RKYmJwakVmZThMUnlxQW1ReUtBeTN0V0tuVnR1S0pndmdIdTJWVVNNOUxwSFN5VlZGZ3MwS0NweS11UjRMZVd0SjdqbVF4d3E2Y2Fob0xFWEFXd2lDOXpzRVJfR0U1RHNF?oc=5",
+   "source": "山陽新聞",
+   "cat": "事件",
+   "region": "倉敷市",
    "pub": "2026-12-16T17:00:00+09:00",
    "event_date": ""
   },
@@ -1910,6 +2080,16 @@
    "source": "山陽新聞",
    "cat": "事件",
    "region": "県内・その他",
+   "pub": "2026-12-15T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "e8923639324dfca1",
+   "title": "「一家を長年恨んでいた」おいの４１歳男 動機供述 倉敷市真備町殺人事件",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wdzFseDdtUTRMWjZtOWxPU1pxOTlkRkpsTWlmcWt4QXMyQ2xQelFHNU5aNHdDWmRyZUJCYUdLeWJPNzJRUnNSS1E2QXZGVlEwRUE?oc=5",
+   "source": "山陽新聞",
+   "cat": "事件",
+   "region": "倉敷市",
    "pub": "2026-12-15T17:00:00+09:00",
    "event_date": ""
   },
@@ -2861,146 +3041,6 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-13T01:01:54+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "fbda1a106f0be99e",
-   "title": "【岡山市】3/27～28 コンベックスでエイトボールフェス2027！第1弾出演アーティストが発表されてる。秦基博、10-FEET、ヤバイTシャツ屋さん、緑黄色社会など",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BcVJuTkxRQ0k0a3JjZ1k2WE5Qb3NCNkJTUEZqeU8xNFdwUnhEbmRPUWtBS2JqejdxUW9ZYWRvcEQ4VnlCclZWUlJ3MTdGY0U?oc=5",
-   "source": "岡山おにさんぽ",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2026-12-12T22:12:21+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "5188939f3b9fa6a0",
-   "title": "柔道全日本学生YAWARAチャレンジ 全国５８校５００人熱戦 岡山初開催",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kbllKeDd5YVFWblFTdEltRE9zWk9aYmJLd1YwUWM4am0wY053TktVeVhMTFQyVHo2djlTZkJYeUpCY0lrb0Y0VS1vdWxQem9UVlE?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-12T21:44:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "b40a87e86f4ef11c",
-   "title": "【岡山市北区】12/13 西川緑道公園周辺の一部が車両通行止めになるみたい。10時〜17時。イベント開催のため",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1INzRYd3NWa3FQajdzX3ZsVXRKWDR2cmJMTW9SZVNZY0ZVN0R1dFI1SExDRkd0NVpPQy1jWnF3cHlUX1M5NzctWU1R?oc=5",
-   "source": "岡山おにさんぽ",
-   "cat": "災害",
-   "region": "岡山市",
-   "pub": "2026-12-12T18:43:10+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "8a81bfe8c8075305",
-   "title": "竹久夢二など岡山ゆかりの文学者１２人の作品 約１１０点を紹介 吉備路文学館特別展【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOWEhnQVVXM2syemdySHlIVTdkbHlfZ2pKMTZnS000REVRUkZsZmJSbkYyZnlfdHkwcnRSRTBjdE5ldlJvLWUxQjhXLVgtUDhEY19WWlBBN25YaXJvaXhnaWJfVFVHT1A2Q0J6ctIBckFVX3lxTE83X3ZfeFd4Qy1xbmhFZXVlbmxaeHpHNDJlSXI1R3VOcVpBMFJwaE5IRWl5blN5UjJrcUJfd3FfSXk5UGdQbVNQUTZuYVFLUVBkVHZodU9CUnNPS3d1RnNuMzM2OF9uU0xudnRXcklTMk1YZw?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-12T18:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "c9f0cb6c5f59788e",
-   "title": "【速報】バイクが転倒する事故 20代とみられる男性が死亡【岡山】（RSK山陽放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RN1Y0RHdkR080eWo0eTdiNGltQTlFaEl4aUduVWcwWG5yNm4zMkRJTjQ2TEwwRnJfcUE5b1kxRmxuWkpha3R4RDB1eXMxY3ZZZDI0cDR5SzZmaVJYa2NCaml6SFRaRjNGSUU0SUc5SXFmUHJZVU4zZFU5NklINFk?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-12T17:52:14+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "ac05d33d22ca5713",
-   "title": "【速報】バイクが転倒する事故 20代とみられる男性が死亡【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10c0pnVG40RWNPLU9xRzVjLWN5WWdpRDdiTWZrallReTBVZi1vNmFhNl9YcEM5eF91TzZ6eXFMT01xUUlBMEExci1lMmxEOXNzQUtnNTMtOA?oc=5",
-   "source": "TBS NEWS DIG",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-12T17:50:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "c01a16161612b1ef",
-   "title": "スマホでスカート内を盗撮しようとした疑い 岡山県教委職員を逮捕 広島中央署",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpOW9aRVlMcGZJc2VtdmNya2ZCQThIek1KeFRzak9KOWFYQUhRYl9oZ29Gc0tpd0pYRkxUSWhIaXpmR096SmFudDhUYWFkdXRuT1E?oc=5",
-   "source": "山陽新聞",
-   "cat": "事件",
-   "region": "県内・その他",
-   "pub": "2026-12-12T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "62263281586cf773",
-   "title": "住宅用火災警報器点検を 倉敷駅で啓発 県内１４消防本部",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KQ19YMENGYnoyRzUtOER0MkRmZy1ETlFaZzdhUU55ak5IODBMRzA5N2RjQV9lQmtXZXh3ZVROTktBTnpNU0tzSndFR2FDNVQ4NlE?oc=5",
-   "source": "山陽新聞",
-   "cat": "火災",
-   "region": "倉敷市",
-   "pub": "2026-12-12T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "a91bc968d09b8a09",
-   "title": "コーヒー香る焼き菓子発売 倉敷市、洋菓子店ラ・ビッシュ",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tMmQtR1I0ZDhrVDhudWY3elphcm9hU3czNE5vSnI3UkpweVZaVjJlR0JVWjhIMTdFM2FFMU9mWC16eGdtN1NBNnRJT21aOVVTbVE?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "倉敷市",
-   "pub": "2026-12-12T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "5f64c63c9ffd2531",
-   "title": "新見の８４歳女性が行方不明 ２１日最後の目撃、身長１５０センチ",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80STFSYkVleHY3TjVTOHpHOE91Wml4UEFVMG5KbUMwZGpLN0lmbFdGaW5CQVFlNHJkZEt6M1hla0dTNXg4czZZcUlKbkt4RGxQdTJlQnV1OTJWZW82T2pRbkM2MzQyQzQ?oc=5",
-   "source": "山陽新聞",
-   "cat": "事件",
-   "region": "新見市",
-   "pub": "2026-12-12T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "dc3aca9c6fd048f6",
-   "title": "[岡山県瀬戸内市] 令和8年度 瀬戸内タウンミーティングを開催します",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xeFJTM2ZzMkRqN3BmZmpVRkM1cThUTEZ0U0lqQUtOVGxBZlVPOUdtcERHb0pidlRQNFdsOTlBNzdfOEgySUJlRnBOb25LNEp0aWJjMjk0UGZUd2JvQTRxYUppMlJ5WEJOTVNZZ0NlVQ?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "瀬戸内市",
-   "pub": "2026-12-12T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "f4a1f92ff6109eab",
-   "title": "慈愛込め娘の成長描く 浅口で洋画家山本佳子個展",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wQk9INzBjSENEY016WDB2c3ZHVVQ4Y2FaQWh5Yzl6N2tqb2p4OU0tWmk0YmhpcGJaZXpPaXFKVVRDNFlOS0lGZFVfZnJjQnRYdHc?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "浅口市",
-   "pub": "2026-12-12T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "e2c279f2ae8bd27c",
-   "title": "台風６号、岡山市中心部で雨量１４１・５ミリ 最大瞬間風速は玉野市で２３・５メートル",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xTTNjWXczblpYNHR6X2FRRnVQVkptUFpQcENHckdGVHlJNXlSeUhBSjBjTS04d2I4SUptbXRNZUY2dFVtM2ZkSmNJNno5dmlhMnc?oc=5",
-   "source": "山陽新聞",
-   "cat": "災害",
-   "region": "岡山市",
-   "pub": "2026-12-12T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "5e74fe111cdf5626",
-   "title": "倉敷署警官をわいせつ容疑で兵庫県警が書類送検 岡山県警は停職１カ月処分、依願退職",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sZk84bWhVSERDU2RzVU1pQi1rWnA0eGlYMU9mYTVaWXE0eXNJQ0xoWkROYVNjcU1JcmhiOG1zeVlxZlg1VDlFc1JtTjl4cTdDT1E?oc=5",
-   "source": "山陽新聞",
-   "cat": "事件",
-   "region": "倉敷市",
-   "pub": "2026-12-12T17:00:00+09:00",
    "event_date": ""
   }
  ]
