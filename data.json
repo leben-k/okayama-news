@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-20T05:37:18.825436+09:00",
+ "updated": "2026-12-20T08:33:06.672417+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 714,
+   "raw": 703,
    "adopted": 304,
-   "new": 12
+   "new": 17
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 745,
+   "raw": 747,
    "adopted": 64,
-   "new": 2
+   "new": 0
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 53,
-   "adopted": 28,
-   "new": 19
+   "raw": 58,
+   "adopted": 34,
+   "new": 23
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -73,6 +73,26 @@
   }
  },
  "items": [
+  {
+   "id": "7817b4200c74c2aa",
+   "title": "【おかやま祭時記】⑧花祭り 阿波八幡神社（津山） 〝大輪の攻防〟山村彩る【動画あり】",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mR3BOZHY2SGV3TWprWEZfRHk1NVY3eGhpdVBQdzMwR2t2UzkzSEoxSVVEbkE2YXVNenlVTC13UmRxWjNaNEh6RVpscWJkTkpYbWNHQXZXRFNWZElyRzNFdHhYTjdUeDQ?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "津山市",
+   "pub": "2026-12-20T05:37:30+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "c828d72b7d6f4a13",
+   "title": "【おかやま祭時記】花祭り 阿波八幡神社（津山） 伝統の飾り 住民手作り",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTTAtMlhDcXBWTnpJZVRtQUtjSUtoM2hraUJwbGNXcHdjSnJDdi1hZTh5OE5IYVBUUWViMUd4MjFid1l1MWY0dTdyd3B6UW02X3BWdmp0OTRiMVg0cEVrcWtqZ0ZyczdDMHBDZ3diWUlFQlVxT2w0?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "津山市",
+   "pub": "2026-12-20T05:07:20+09:00",
+   "event_date": ""
+  },
   {
    "id": "df1524cc81dd106d",
    "title": "森山未來さん 高梁市成羽美術館でパフォーマンス 「森の芸術祭」プレイベント",
@@ -281,6 +301,16 @@
    "cat": "催し",
    "region": "玉野市",
    "pub": "2026-12-19T11:14:48+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "939664fb1895737e",
+   "title": "岡山市内でまた橋名板盗まれる １０月以降、被害は計５カ所に",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54QTN0X0NYS1BwTkNnNHp1RUx2bmFHLUhFVlpqZXhvQjRlX0lHc2g3TUNiSnF6b3ljYlhTaTNGR3FHakVUVHI3cUo4ZXczYzlrRkZVaGJCX0w3ZDY1UWJYeXpYcGZ1ZDM5d052SVU4eHZtT1h6SDU0?oc=5",
+   "source": "山陽新聞",
+   "cat": "事件",
+   "region": "岡山市",
+   "pub": "2026-12-19T11:02:29+09:00",
    "event_date": ""
   },
   {
@@ -1754,6 +1784,16 @@
    "event_date": ""
   },
   {
+   "id": "4ffb191b7eee53cb",
+   "title": "今月（12月）20日開催される山陽女子ロードレース大会 地元・天満屋グループから大会に出場する3選手の意気込みは【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwOFp2NFFDcDVPdFJjUW01U3N2NVB5MW0wencxWDBkN1dtbEU1amY2MUFjb3ZiamJKYWhXUXphZkdQVUg5a3p4VS1RVEhpUTE2TGJKUThadlJGSUtfVURxVUdoRXVGQ2s?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-16T15:00:00+09:00",
+   "event_date": ""
+  },
+  {
    "id": "eb993ae3b7be4eec",
    "title": "「野菜を食べよう！小学生ポスター展」入賞作品を公表 岡山市",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QeFJLRy1CY2h2Q3BxZEJxblZDYnJBTUhDTTdpX1BPdlgzUXlHenhDYUh3bWR1b0dGZUNKU3poWTBHZFpESUJsRXQtcWVWMmJs?oc=5",
@@ -3111,26 +3151,6 @@
    "cat": "事故",
    "region": "笠岡市",
    "pub": "2026-12-13T09:32:22+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "02403d210dc10454",
-   "title": "来秋開催「森の芸術祭 晴れの国・岡山」2027に向け、トークイベントを開催！",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWZUl5VmdraFlDZ3U0MWVPZDBwMk5sb3NmSUxwMTA1bzRNQU1ranZsYllOY25vZ3pQMEpHeW1yMXFNZFYzb1poaHBha01tQnFYX3RkcUpRUTdSYmRj?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-13T08:26:29+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "553de69c5e39adad",
-   "title": "企画展「重源と栄西―東大寺復興に挑んだ岡山ゆかりの人―」",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE44NDJhVEZrcWhLMjZMTC01clkwT3VlTk9wRHQ1LXlUZXdJY2Ztc3VqQVRSSnBndkRrdE5nTGxXTkdUZTQzR3FMaG9R?oc=5",
-   "source": "OHK岡山放送",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-13T06:03:54+09:00",
    "event_date": ""
   }
  ]
