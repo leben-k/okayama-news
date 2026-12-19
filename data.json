@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-20T02:43:42.669087+09:00",
+ "updated": "2026-12-20T05:37:18.825436+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
    "raw": 714,
-   "adopted": 308,
-   "new": 19
+   "adopted": 304,
+   "new": 12
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 751,
-   "adopted": 62,
-   "new": 3
+   "raw": 745,
+   "adopted": 64,
+   "new": 2
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 57,
-   "adopted": 31,
-   "new": 20
+   "raw": 53,
+   "adopted": 28,
+   "new": 19
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -101,6 +101,16 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-19T20:43:52+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "ea322938b66da84b",
+   "title": "【岡山大学】リーダーシップ実践講座（たいようカレッジ連携講座）を開催",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41RlFFc3N4VjUxenI2RUp0RzVPZEw5d0ctN2VsR3J5SGduUi1nQThFNGVXcWNtamtRVzVTU3cwZWVCMVdDdVY0M2hhaFhoUnF6X3R4M1pxbkZsbThIY25HazVaQmdJajlYWnFURE9UYw?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-19T20:37:36+09:00",
    "event_date": ""
   },
   {
@@ -252,6 +262,16 @@
    "region": "高梁市",
    "pub": "2026-12-19T11:58:22+09:00",
    "event_date": "2027-02-14"
+  },
+  {
+   "id": "b6b15848d1de455d",
+   "title": "美咲・柵原学園の児童企画のフェス開催 多彩な出店やゲーム 地域住民ら２００人満喫",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83LWtoWWt5cUdBRjZSQXFjVGZPQi1pQk9iSDJ1TGFXNmZwUHZlMXpraUtqVGY3TGVKZEV0cFVFUGp2eklXRXZfNW00YWNyQjZmNFA5MjNYQV95SG5HbDZCVkhOWk8?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-19T11:19:47+09:00",
+   "event_date": ""
   },
   {
    "id": "969297992d6e19af",
