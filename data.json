@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-21T03:56:16.886462+09:00",
+ "updated": "2026-12-21T07:15:15.593678+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 710,
-   "adopted": 315,
+   "raw": 707,
+   "adopted": 313,
    "new": 13
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 753,
-   "adopted": 73,
-   "new": 2
+   "raw": 755,
+   "adopted": 76,
+   "new": 1
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 54,
-   "adopted": 32,
+   "raw": 60,
+   "adopted": 34,
    "new": 22
   },
   "岡山県(緊急情報)": {
