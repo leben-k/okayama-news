@@ -1,68 +1,74 @@
 {
- "updated": "2026-12-20T17:29:47.545356+09:00",
+ "updated": "2026-12-20T20:37:56.936006+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 689,
-   "adopted": 311,
-   "new": 19
+   "raw": 694,
+   "adopted": 308,
+   "new": 11
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 752,
-   "adopted": 65,
-   "new": 4
+   "raw": 749,
+   "adopted": 70,
+   "new": 3
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 56,
-   "adopted": 33,
-   "new": 23
+   "raw": 50,
+   "adopted": 24,
+   "new": 16
   },
   "岡山県(緊急情報)": {
-   "ok": 1,
-   "ng": 0,
+   "ok": 0,
+   "ng": 1,
    "raw": 0,
+   "error": "ParseError: mismatched tag: line 1, column 234",
    "adopted": 0,
    "new": 0
   },
   "岡山県(新着情報)": {
-   "ok": 1,
-   "ng": 0,
-   "raw": 100,
-   "adopted": 27,
-   "new": 15
+   "ok": 0,
+   "ng": 1,
+   "raw": 0,
+   "error": "ParseError: mismatched tag: line 1, column 234",
+   "adopted": 0,
+   "new": 0
   },
   "岡山県(報道発表)": {
-   "ok": 1,
-   "ng": 0,
-   "raw": 100,
-   "adopted": 34,
-   "new": 15
+   "ok": 0,
+   "ng": 1,
+   "raw": 0,
+   "error": "ParseError: mismatched tag: line 1, column 234",
+   "adopted": 0,
+   "new": 0
   },
   "岡山市(緊急情報)": {
-   "ok": 1,
-   "ng": 0,
+   "ok": 0,
+   "ng": 1,
    "raw": 0,
+   "error": "ParseError: mismatched tag: line 18, column 2",
    "adopted": 0,
    "new": 0
   },
   "岡山市(観光・イベント)": {
-   "ok": 1,
-   "ng": 0,
-   "raw": 30,
-   "adopted": 18,
-   "new": 16
+   "ok": 0,
+   "ng": 1,
+   "raw": 0,
+   "error": "ParseError: mismatched tag: line 18, column 2",
+   "adopted": 0,
+   "new": 0
   },
   "岡山市(くらしの情報)": {
-   "ok": 1,
-   "ng": 0,
-   "raw": 30,
-   "adopted": 8,
-   "new": 6
+   "ok": 0,
+   "ng": 1,
+   "raw": 0,
+   "error": "ParseError: mismatched tag: line 18, column 2",
+   "adopted": 0,
+   "new": 0
   },
   "気象庁": {
    "ok": 1,
@@ -104,6 +110,16 @@
    "event_date": ""
   },
   {
+   "id": "90125e5305bf1bce",
+   "title": "第31回岡山リサーチパーク研究・展示発表会を開催します！",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQnFJaEh4eXYzcTZGS2FoMWpDUjVPNXFvakVrUXdmNlBhMno4dG9USl9iYkxQMzE3V0ZkeHNMeEYzZzFkRVZtYU9TeTdKemNxUzA0dHRWUENKV244T2Y1V2thUFBkeG8wU2lvNU9WNGZzMEF5NkJMcTNUSnJhNl9OT3lfS1k0dFNYSlBVbW9B?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-20T12:08:14+09:00",
+   "event_date": ""
+  },
+  {
    "id": "bea2a6e511a3d137",
    "title": "ヒメノモチなど総社市の特産品をPR 農畜産物直売所で餅つき大会 岡山",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05X2tZc2F5YVpVcXQxLTJ2YmZDdy1RUTBlVTU4LW9GVmtFLUhjY001c212VHdXVlE5RVdISXJMZXRib2dOMVpVZFdERTcwWmRoUERSc2Z6WGJDQ29ZM1p1MDZ0UERULTBOMXd0ZG9SVEbSAXZBVV95cUxPNXFYMUlkZlNsTW81SFQ4VXlzaXdSUXV4enN1WDZTUmpWaWJCRUwtOE5hY3QyUGJ4QVBjUkt4RjNGbTZ0cjhUWEtkOWVhVE93V0hsNXJsT0FiUFYwS1VtZDQ2akowU0VucU05OEE4S1JIeFJRc2tB?oc=5",
@@ -131,6 +147,16 @@
    "cat": "火災",
    "region": "倉敷市",
    "pub": "2026-12-20T11:19:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "79b85e2054df57e6",
+   "title": "高梁で１９日納涼花火 夜空彩る２０００発 若者らイベント盛り上げ",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY0FzRzVjcEFfVXFabGU1RHBIb08zUWhTRW52OHJJUER6endFcmtEQjlxTldtMGlDYUhxY3lXbGEzejhNbHdPVU44eGNyZmhFVFJ0akdZN1loazZ5Q1QtSThyUzFwU0gwV2JrRzQ1cjR5Q20yNG9JaFhydE52R0FFWVlCT2x6dw?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "高梁市",
+   "pub": "2026-12-20T10:26:18+09:00",
    "event_date": ""
   },
   {
@@ -710,6 +736,16 @@
    "source": "山陽新聞",
    "cat": "催し",
    "region": "県内・その他",
+   "pub": "2026-12-18T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "110c04bcc36ca5a9",
+   "title": "公園樹木７３８本 倒木の恐れ 倉敷市、福田公園事故受け緊急点検",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vc0MxR0EzZFRwUkl2c0RmZVFtX2dBa0F1N0NRNFNfY0RhT3A5ZFRuODNGa0J1SHhxTDFURXJWNE5SMlVEWTUySEdJeUFrR3I4b3c?oc=5",
+   "source": "山陽新聞",
+   "cat": "事故",
+   "region": "倉敷市",
    "pub": "2026-12-18T17:00:00+09:00",
    "event_date": ""
   },
@@ -3192,36 +3228,6 @@
    "region": "県内・その他",
    "pub": "2026-12-14T09:40:00+09:00",
    "event_date": ""
-  },
-  {
-   "id": "b30acec1be18e204",
-   "title": "昨年約2,000人が体験、今年は過去最大50事業者が参加！ 津山の歴史、文化、食などを、まちじゅうで楽しむ体験型イベント 津山まち博～津山まちじゅう体験博2026～",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JZlRyY1BkTDhYazNVRGVuSXE0NlRkbkh5RGZLUElDVTZYcGRUeEZFajY0dzlQN2hPbC1nOWJqSm1rSjNkZF9Nb28wc0tZaGpMb0E?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "津山市",
-   "pub": "2026-12-13T20:06:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "5f797b6337082136",
-   "title": "ｅスポーツビジネスの人材育成を 専門学校生が中高生対象のｅスポーツ大会開催【岡山・岡山市】",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45Mm9RbEoyMnhtZnY3cEJoWFYxUWJERnhuUlc0c25YZzc1WlpsQTF0Y1FFemdMV1VvQ3Exbk5zMTFUOUs1V0txSmpmckZvbzFESUhBVDFqejBnSHJf?oc=5",
-   "source": "OHK岡山放送",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2026-12-13T18:16:01+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "ad0894c34781bad9",
-   "title": "【岡山市北区】森の空箱で「もえぎのいち」が12月20日に開催 ...",
-   "url": "https://okayamanakaku-minamiku-higashiku.goguynet.jp/2026/12/14/moeginoichi-9/",
-   "source": "号外NET 岡山市",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2026-12-13T17:56:00+09:00",
-   "event_date": "2026-12-20"
   }
  ]
 }
