@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-20T08:33:06.672417+09:00",
+ "updated": "2026-12-20T11:20:14.936807+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 703,
-   "adopted": 304,
-   "new": 17
+   "raw": 702,
+   "adopted": 310,
+   "new": 16
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
@@ -16,11 +16,11 @@
    "new": 0
   },
   "Bingニュース": {
-   "ok": 22,
-   "ng": 0,
-   "raw": 58,
-   "adopted": 34,
-   "new": 23
+   "ok": 21,
+   "ng": 1,
+   "raw": 48,
+   "adopted": 28,
+   "new": 19
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -55,7 +55,7 @@
    "ng": 0,
    "raw": 30,
    "adopted": 18,
-   "new": 16
+   "new": 17
   },
   "岡山市(くらしの情報)": {
    "ok": 1,
@@ -73,6 +73,16 @@
   }
  },
  "items": [
+  {
+   "id": "4468875c6a2ad11f",
+   "title": "総社市長・片岡聡一氏、保護したシャム猫を「私設秘書官」に任命へ 里親募集から一転した理由と、公務員の秘書との違い",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14bHA5M1FLdmNaMGI3dWI1aWlIZXl0NjRvYW5ya0lfQTVaeFRhM1hOWTJrLVBmWmhhRHlTZjlzME1OcHR3Mk1fME9VSng4THZxMm5rT3V3TVhIa0MyTXV2MzJZSUlWWjZXWTJFUVFNMjdTclE?oc=5",
+   "source": "https://mediadogs.jp/",
+   "cat": "事件",
+   "region": "総社市",
+   "pub": "2026-12-20T08:38:42+09:00",
+   "event_date": ""
+  },
   {
    "id": "7817b4200c74c2aa",
    "title": "【おかやま祭時記】⑧花祭り 阿波八幡神社（津山） 〝大輪の攻防〟山村彩る【動画あり】",
@@ -334,6 +344,16 @@
    "event_date": ""
   },
   {
+   "id": "d570b0c37e2aba28",
+   "title": "捨て猫を保護し、里親を探していた岡山県総社市の市長に心境の変化「自分が引き取るしかないかなと」→市長以外みんな最初からわかってた",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAwZXR0bFVVbGktOGRnZldDOExYQ2xtZVNmNDA0a1BZWURXemVTU2xzMTdQR3E5WXhwVnh6aTV5aXN1cVpRNEE?oc=5",
+   "source": "Togetter",
+   "cat": "事件",
+   "region": "総社市",
+   "pub": "2026-12-19T10:21:54+09:00",
+   "event_date": ""
+  },
+  {
    "id": "5c21e53ffe1782cb",
    "title": "いばらのたからばこ 井原市体験博覧会",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVnJxanBuZ0JOYmNTd0hEa2hybmxNM0ZmVVpNMEtRdVFsWkNMQlFNRVlMWFJCZFhlZTRWVlBFdXJpQ0ppSDlrXzdCTG8tR2RTU0h0eEpRVE12U2dZYndTWm9FNGFtRXNldXB4emdDWTVCVUljNmNwSFFpM0c2SEFzdjhvbkl1eHhTd0NoUWJqM2lCUmJYYURiTXdmd0lzSnFYRlRXck4xbDdsb0VpUEtRV2FQdllQZzEzUkk0WkdrZ19XMGwxWUJENUUybXU3bFZoclBzT2tzRdIBhgFBVV95cUxPamUzaGVsMkhra25idVh3eEljRmFkSkxxOEZTWkt1cTB0OHEyei1ia3NpMmZiclY3d2pIeDdZTTVNWkFLMzFGQjNYSHA3NUFURk9BSDY3TEVCNjhseG9MWVoycXBnNzVteUw2WjQ1YWhvNVBQbElIVUV1dUMyQWJDNWRSVW54dw?oc=5",
@@ -361,6 +381,16 @@
    "cat": "催し",
    "region": "玉野市",
    "pub": "2026-12-19T09:35:40+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "5e74fe111cdf5626",
+   "title": "倉敷署警官をわいせつ容疑で兵庫県警が書類送検 岡山県警は停職１カ月処分、依願退職",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sZk84bWhVSERDU2RzVU1pQi1rWnA0eGlYMU9mYTVaWXE0eXNJQ0xoWkROYVNjcU1JcmhiOG1zeVlxZlg1VDlFc1JtTjl4cTdDT1E?oc=5",
+   "source": "山陽新聞",
+   "cat": "事件",
+   "region": "倉敷市",
+   "pub": "2026-12-19T05:05:00+09:00",
    "event_date": ""
   },
   {
@@ -481,6 +511,16 @@
    "cat": "事故",
    "region": "備前市",
    "pub": "2026-12-18T20:15:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "7a14bcc21bb5dd68",
+   "title": "岡山県笠岡市の交差点で歩行者転倒させけが負わす 容疑で軽乗用車の女逮捕（山陽新聞デジタル）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BQTM3bU1pYzBON3JWTTFRZ29VOG9QNnRqa0N5OFFUdk1rNnAxazk1Qm9GMXo0cXBDMHQxVEt1NERVYnZZVkQ5dF94UXBOR2hldlkzVUpKTXhRb1dHaXlVNEdPNHg0LVZiRXlrZ2hSVjlqUUVzRkExS09oemZtdDQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事件",
+   "region": "笠岡市",
+   "pub": "2026-12-18T20:09:23+09:00",
    "event_date": ""
   },
   {
@@ -731,6 +771,16 @@
    "cat": "催し",
    "region": "美作市",
    "pub": "2026-12-18T14:13:19+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "59fb0d7fb2b9887d",
+   "title": "企画展「重源と栄西―東大寺復興に挑んだ岡山ゆかりの人―」",
+   "url": "https://www.city.okayama.jp/okayama-city-museum/0000085478.html",
+   "source": "岡山市(観光・イベント)",
+   "cat": "催し",
+   "region": "岡山市",
+   "pub": "2026-12-18T14:10:38+09:00",
    "event_date": ""
   },
   {
@@ -3122,36 +3172,6 @@
    "region": "井原市",
    "pub": "2026-12-13T12:15:00+09:00",
    "event_date": "2027-01-10"
-  },
-  {
-   "id": "981e5275686697a4",
-   "title": "秋の夜空彩る５０００発 ７日、浅口市制２０周年記念花火大会",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50clRRT2w5NzJ1TUNwRmxVRXhueGpWYjNjcXJHV3lZOXNDTnZ6bUN3MmstMGVwVmk3UzNKSlZZWnNVdmFSRmp1ajBtMU5SRVBuc3UzZmRad1N1OXlUYm9yUm1oNzdoaUlyNk9CRS1FSGF2WnVVZGJlWUtlNHluS2M?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "浅口市",
-   "pub": "2026-12-13T10:33:47+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "c6fbc65200db1ca0",
-   "title": "打線つながり荘内が連覇 玉野市野球スポ少秋季交流大会",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BS2RUR1pDTDJzN25nQXdlMFJiRVJCaE1saThYTEZiMmRyTXhhdkRPMWVfNXZIS0E3c1l3T2w4aVBYNTJPZEF2d1BHMVZtMndqWWdDSE4yam80Q05EOVprcjdtRVdtSkFfdUI1RkRnR1U?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "玉野市",
-   "pub": "2026-12-13T09:35:44+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "f37349a5c544ff6c",
-   "title": "救急隊員と医療機関で連携確認 笠岡地区消防・事故対応訓練",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXcVRCdU9YMjAxeVY0R3VrMGRTeGRLRVpwa3N5MFpjUk00Mmg0aGU0Ynl5NWFPNy1xZHA0RGUwbER3ZGRHS3ZUNnU2by1maEo5Z0RFQ0pIOWdzU0owa2tBLWtHeGZLbFFkX2RKSjBGTDB0UQ?oc=5",
-   "source": "山陽新聞",
-   "cat": "事故",
-   "region": "笠岡市",
-   "pub": "2026-12-13T09:32:22+09:00",
-   "event_date": ""
   }
  ]
 }
