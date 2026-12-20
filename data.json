@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-20T23:46:56.578192+09:00",
+ "updated": "2026-12-21T03:56:16.886462+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 709,
-   "adopted": 316,
-   "new": 18
+   "raw": 710,
+   "adopted": 315,
+   "new": 13
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 749,
-   "adopted": 72,
-   "new": 3
+   "raw": 753,
+   "adopted": 73,
+   "new": 2
   },
   "Bingニュース": {
-   "ok": 20,
-   "ng": 2,
-   "raw": 40,
-   "adopted": 25,
-   "new": 19
+   "ok": 22,
+   "ng": 0,
+   "raw": 54,
+   "adopted": 32,
+   "new": 22
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -124,16 +124,6 @@
    "event_date": ""
   },
   {
-   "id": "cc98a43dd79b54c0",
-   "title": "ヒメノモチなど総社市の特産品をPR 農畜産物直売所で餅つき大会 岡山 (2026年12月20日掲載)",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04Z1dsdDJFV0ZNYXhUelU5VjN5c21QUkhKbklCVmNQVC1FdTh5dmhDMnc2WkJJcWR6MFBBbzExdHVqa0RIS0t5NllmTmlTQWpoa3pmMWJNSG1aWjNxaGc?oc=5",
-   "source": "ライブドアニュース",
-   "cat": "催し",
-   "region": "総社市",
-   "pub": "2026-12-20T13:32:25+09:00",
-   "event_date": "2026-12-20"
-  },
-  {
    "id": "894e394b4343b26a",
    "title": "【速報】JR赤穂線で列車と人が接触 日生～長船 上下線で運転見合わせ （午前10時25分現在）",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfUEo1WVQ4SkRYb1hpZlRObmNTdkItU3Vob2FOM2JBZ3l0eW5MVEtiOHZYM2NSVUtBMUF3R2sxS2M4X2tGY3pQcjY3MVNrMUlzdTBZb1M4RzRLd1N6NGhJ?oc=5",
@@ -154,6 +144,16 @@
    "event_date": ""
   },
   {
+   "id": "594b987212fc2a64",
+   "title": "井原 白球追って全力プレー 近県少年大会で１６チーム熱戦",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BdjFUOUU3QlA3Xy1md240bXkyU2s4WHpUX2lUT1c5N1JOd3lvc0Q0UWtmV2RzM2JIV19BVWs2SU1kREgxWHVMZ0h3WjNsTlhYajNnbUs4Y2h0dw?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "井原市",
+   "pub": "2026-12-20T12:27:25+09:00",
+   "event_date": ""
+  },
+  {
    "id": "90125e5305bf1bce",
    "title": "第31回岡山リサーチパーク研究・展示発表会を開催します！",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQnFJaEh4eXYzcTZGS2FoMWpDUjVPNXFvakVrUXdmNlBhMno4dG9USl9iYkxQMzE3V0ZkeHNMeEYzZzFkRVZtYU9TeTdKemNxUzA0dHRWUENKV244T2Y1V2thUFBkeG8wU2lvNU9WNGZzMEF5NkJMcTNUSnJhNl9OT3lfS1k0dFNYSlBVbW9B?oc=5",
@@ -161,6 +161,16 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-20T12:08:14+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "e77962105ec27082",
+   "title": "中四国の特産集めた「海山マルシェ」 蒜山高原で家族連れら食べ歩き満喫",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WNV81S0lReVh4SDNWVkF3SHN3d1JMMzZrOVhCVTN5WmxTRG13dDJrcV9RSzMzQUhpdlE4MDJza0dSQjFOTjM1VHNpeUVmWTlnVkxHUDhzZEJ4cFA1bkxxWDVYOVc0WTBKZTl5c2hZZw?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-20T11:37:30+09:00",
    "event_date": ""
   },
   {
@@ -221,6 +231,16 @@
    "cat": "事件",
    "region": "総社市",
    "pub": "2026-12-20T08:38:42+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "c43a38e5f9b40a86",
+   "title": "愛犬と触れ合い 矢掛でイベント ドッグランや野外体験",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ySjNXVTRpLXZ6aXhrTkFES0QyZUR1aDJldXo5SE9hS3B2T2U3RjdQVDlfRF95MWVDak5kYnUwTjJrb1ZhZ3FRZnBuTk9UWmFUSzhoLVhlWEp3Uml3Qy13b3ZZZUQzalJuR0M1aXJ1Z0FKdGc0T1E?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "矢掛町",
+   "pub": "2026-12-20T08:33:38+09:00",
    "event_date": ""
   },
   {
@@ -820,6 +840,16 @@
    "source": "山陽新聞",
    "cat": "催し",
    "region": "岡山市",
+   "pub": "2026-12-18T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "25b2e5539caf7c46",
+   "title": "岡山デニムの魅力伝える「ＢＬＵＥ ＰＥＡＲＬ」 青木被服（井原）が映画製作 ２０日に上映会開催",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsX3kwb25Pa3B5eDJmM1AzNFdMMHBXbGxSdmZCSXhKcWNfdlhjd2NseTFFNnpvLTFncXNzTWRMckdQNHNhZkViRGF1S3BQbmoyaUE?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "井原市",
    "pub": "2026-12-18T17:00:00+09:00",
    "event_date": ""
   },
@@ -3272,16 +3302,6 @@
    "region": "美作市",
    "pub": "2026-12-14T14:18:58+09:00",
    "event_date": ""
-  },
-  {
-   "id": "bec901f9fb0124cd",
-   "title": "ハローキティにパーティー衣装＆着物姿で会える！ 岡山・杜の街グレース「杜の街オモイデ納め」12月20日から初開催",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GUlBIamkwMFoxY3ZpOXFwbTl5bEw5RzVUUlZmZFY0WER5bUszRFpPSHB6V1dHeFdCejNyN0U2R3NBRTlHakFvekF2MHpOMWVwRFFTaTIwUQ?oc=5",
-   "source": "にじめん",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-14T12:37:00+09:00",
-   "event_date": "2026-12-20"
   },
   {
    "id": "f5840f5564234eb3",
