@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-20T11:20:14.936807+09:00",
+ "updated": "2026-12-20T17:29:47.545356+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 702,
-   "adopted": 310,
-   "new": 16
+   "raw": 689,
+   "adopted": 311,
+   "new": 19
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 747,
-   "adopted": 64,
-   "new": 0
+   "raw": 752,
+   "adopted": 65,
+   "new": 4
   },
   "Bingニュース": {
-   "ok": 21,
-   "ng": 1,
-   "raw": 48,
-   "adopted": 28,
-   "new": 19
+   "ok": 22,
+   "ng": 0,
+   "raw": 56,
+   "adopted": 33,
+   "new": 23
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -55,7 +55,7 @@
    "ng": 0,
    "raw": 30,
    "adopted": 18,
-   "new": 17
+   "new": 16
   },
   "岡山市(くらしの情報)": {
    "ok": 1,
@@ -73,6 +73,66 @@
   }
  },
  "items": [
+  {
+   "id": "cc98a43dd79b54c0",
+   "title": "ヒメノモチなど総社市の特産品をPR 農畜産物直売所で餅つき大会 岡山 (2026年12月20日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04Z1dsdDJFV0ZNYXhUelU5VjN5c21QUkhKbklCVmNQVC1FdTh5dmhDMnc2WkJJcWR6MFBBbzExdHVqa0RIS0t5NllmTmlTQWpoa3pmMWJNSG1aWjNxaGc?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "催し",
+   "region": "総社市",
+   "pub": "2026-12-20T13:32:25+09:00",
+   "event_date": "2026-12-20"
+  },
+  {
+   "id": "894e394b4343b26a",
+   "title": "【速報】JR赤穂線で列車と人が接触 日生～長船 上下線で運転見合わせ （午前10時25分現在）",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfUEo1WVQ4SkRYb1hpZlRObmNTdkItU3Vob2FOM2JBZ3l0eW5MVEtiOHZYM2NSVUtBMUF3R2sxS2M4X2tGY3pQcjY3MVNrMUlzdTBZb1M4RzRLd1N6NGhJ?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-20T13:02:23+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "8349b70a4ab55f60",
+   "title": "障害者週間ＰＲへイベント 総社で５００人交流深める",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01Q1lsVnh4RExMc1JGWlVXdWpjR1lLUVAwaFMwWkFWcGtRaTl3TldILVdFZVQ5am9aNHg5eHotS2xkejRISVQtczFObEJ4RzU0UXY1OFFORE1tZFdjY1E?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "総社市",
+   "pub": "2026-12-20T12:56:15+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "bea2a6e511a3d137",
+   "title": "ヒメノモチなど総社市の特産品をPR 農畜産物直売所で餅つき大会 岡山",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05X2tZc2F5YVpVcXQxLTJ2YmZDdy1RUTBlVTU4LW9GVmtFLUhjY001c212VHdXVlE5RVdISXJMZXRib2dOMVpVZFdERTcwWmRoUERSc2Z6WGJDQ29ZM1p1MDZ0UERULTBOMXd0ZG9SVEbSAXZBVV95cUxPNXFYMUlkZlNsTW81SFQ4VXlzaXdSUXV4enN1WDZTUmpWaWJCRUwtOE5hY3QyUGJ4QVBjUkt4RjNGbTZ0cjhUWEtkOWVhVE93V0hsNXJsT0FiUFYwS1VtZDQ2akowU0VucU05OEE4S1JIeFJRc2tB?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "催し",
+   "region": "総社市",
+   "pub": "2026-12-20T11:35:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "f6006eed3695a699",
+   "title": "アパート１室全焼 倉敷 けが人なし【動画あり】",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVRnBycmcxVDBFTFA4RE10a1AyNjFHQkVhdUMyZl9NWjNfQlZIYm1JZnp5dDBlQmVwNGMyY3lkZFdVR2xPU05hemloNV8yLUh3X3c?oc=5",
+   "source": "山陽新聞",
+   "cat": "火災",
+   "region": "倉敷市",
+   "pub": "2026-12-20T11:19:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "3e4e632fc5f637d6",
+   "title": "アパート１室全焼 倉敷 けが人なし",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4eUFIbGViOXBmdUpaWlZTdkVpUDFQZDh4ZE1qbkRveXM3V0cyS2FpWUp6N0ZaeHUxS1VkVS02Z3RtYlJXM1d2cms3OTJBRHd4NmRwUHhUTEU?oc=5",
+   "source": "山陽新聞",
+   "cat": "火災",
+   "region": "倉敷市",
+   "pub": "2026-12-20T11:19:00+09:00",
+   "event_date": ""
+  },
   {
    "id": "4468875c6a2ad11f",
    "title": "総社市長・片岡聡一氏、保護したシャム猫を「私設秘書官」に任命へ 里親募集から一転した理由と、公務員の秘書との違い",
@@ -101,6 +161,16 @@
    "cat": "催し",
    "region": "津山市",
    "pub": "2026-12-20T05:07:20+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "28bd410c23fdfddc",
+   "title": "約16,400人が参加する「おかやまマラソン2026」開催 日本管財が1,000人超の警備員の配置と当日指揮を担う",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZTl9IZlg5NXdFYXVZSDdZM3Bma0QwZVFpT0I5ZHlZdG9UaTdKRlp5amtVd2t6Q1FlbmZVNTNrZ01HOXNYOXRlMEdiNmdxOWd5aE04bWpDVDNQblQ5TDBENHpIa21yeEcybEMwM3JGcw?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-20T01:04:07+09:00",
    "event_date": ""
   },
   {
@@ -151,6 +221,16 @@
    "cat": "催し",
    "region": "津山市",
    "pub": "2026-12-19T20:32:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "ebd280ea07a29381",
+   "title": "入場者３万人目 池田さんに記念品 瀬戸内市の特別展「小松宏誠展」",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JY2xkTVYteERWR0MwWDFjMVJoTDZRczVoZmlRYkpLaHFuZTFCcUlvMDhGWW5mcEZ2RW9weHNxZFRZdER6SXZjUWZ0RDVRTmFmclE?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "瀬戸内市",
+   "pub": "2026-12-19T20:08:59+09:00",
    "event_date": ""
   },
   {
@@ -620,6 +700,16 @@
    "source": "TBS NEWS DIG",
    "cat": "事故",
    "region": "瀬戸内市",
+   "pub": "2026-12-18T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "9f33f6d88cd56e46",
+   "title": "ＧＷに物産展やスポーツ体験 岡山県内商業、レジャー施設催し多彩",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xdW5pcllyTGZJdDREZTRiYkdqaVBTZWlmbmZwRG1lMWdqTmo0N0xRVnNLTm1zZlhMWUlrNDZvTFY3ZUhrajBkWHY3bWEyVTQ0TEE?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
    "pub": "2026-12-18T17:00:00+09:00",
    "event_date": ""
   },
@@ -1261,6 +1351,16 @@
    "cat": "催し",
    "region": "赤磐市",
    "pub": "2026-12-17T10:33:37+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "36e486cfc078d704",
+   "title": "岡山・鏡野町でグレーチング23枚盗まれる 被害総額は約57万5000円相当か",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0SXc1cmpKUThtLTRWamJLazQtd0VQaGpxdU5UTUxJZjVCMGNkUklWLUdfSkxjWDRtdkY0RVZBbGV4Nm1aUmNPejBaaklSNl9E?oc=5",
+   "source": "KSBニュース",
+   "cat": "事件",
+   "region": "鏡野町",
+   "pub": "2026-12-17T10:18:00+09:00",
    "event_date": ""
   },
   {
@@ -2044,6 +2144,16 @@
    "event_date": ""
   },
   {
+   "id": "aec141f797660460",
+   "title": "【画像】男の子(11)が乗る自転車に軽四が衝突… 過失運転致傷の疑いで総社市の会社役員を逮捕",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sS3JYRFp2WFhWemJldW43enNYSTR0NWhFMzdjaUdwQXdkalctYUNlc2NlNUxNVExwWDhzeWVFM2o5VzdJLVdVckZlbmRLQnZRdnRkczd2SW9KS3llNDhiUHVRRDdILXVnTDlPMlowa3Q0Q2l1b3JvTkU5ZU0?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "事故",
+   "region": "総社市",
+   "pub": "2026-12-16T09:05:00+09:00",
+   "event_date": ""
+  },
+  {
    "id": "efcd73b186dd03ae",
    "title": "横断歩道で自転車の男子児童（11）がはねられる 会社役員の男（72）を現行犯逮捕【岡山・総社市】",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kYTBoeVRtS1JHOVpqdHRITTVIUjJoeUczZ2hrTXlLU3RJZVA2QlV1YWxrQXRzcjJEWEhkbGFINno5ZXFjRVljNnlGZ1ZOck13S2l6dkhYRFdzdw?oc=5",
@@ -2614,6 +2724,16 @@
    "event_date": ""
   },
   {
+   "id": "c6d2ef7c320334c7",
+   "title": "救急隊員と医療機関で連携確認 笠岡地区消防・事故対応訓練",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4RE5McFZZdlhpUTJ4NnJwR0huZTBfVzgtRkZSbWM3UHlEX0FfVVhmNWVJTnJfcXhRdnRFMk9GR1E1aGN2RUsyVURVYjBILUN2Y3lwUHJQTTBTTktCd1BNcDZaU1NYVFBIZlpkM1lGbTNYRXZQbWJZSWxB?oc=5",
+   "source": "山陽新聞",
+   "cat": "事故",
+   "region": "笠岡市",
+   "pub": "2026-12-15T11:53:27+09:00",
+   "event_date": ""
+  },
+  {
    "id": "d383cfc2e48f08e2",
    "title": "治山ダム完成、山林火災受け整備 岡山市南区に県、土砂被害低減へ",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrNkh3ZlJNcFE4Qlk2TzhQZVBiOUkxcVV0dFM5UmlxNmd5d3dQbnNPY1ctYkxWS0xEV0R2QTF5aVNTQ3ZjcFM3eDNJWG1rMjBnSG1fYWNGQzdGVXl2dkZHMFlPWnFjNzE5VUY1VV9RSnRaTzZtY0R4b1JVNFo?oc=5",
@@ -3102,76 +3222,6 @@
    "region": "岡山市",
    "pub": "2026-12-13T17:56:00+09:00",
    "event_date": "2026-12-20"
-  },
-  {
-   "id": "fe023ba77b1b883c",
-   "title": "【災害から学ぶ】住民グループ発足 防災・減災の要 高齢化進み共助の維持課題 鳥取県西部地震で被災の新見市千屋地区",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zbTRoWWdNc2xCUjRUMW1vNXMxMVJlOUZJbFFqN255UWNCZlRFaTZFYy1kVC1TODBaei10NHQyLU1nT08xQkNuR0JpY1hqRVd2UVE?oc=5",
-   "source": "山陽新聞",
-   "cat": "災害",
-   "region": "新見市",
-   "pub": "2026-12-13T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "a2f1985564d758ea",
-   "title": "高校生らボランティアで盛り上げ ３０日、倉敷・児島でおうじ夏祭り",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fUkFhR3o5c2tYb3B5X2VhS0Z4V1h3bGVRY2ZFdVlrLTZwVmVzaFdDV2RBZkJYV2RRVDAzRW5QMS1ZWkY1Z3hOWXpCUG82RldUY1E?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "倉敷市",
-   "pub": "2026-12-13T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "2eff0c25270644f4",
-   "title": "安全安心テーマに初イベント 総社署や市など１０月４日 鑑識体験、ダンス公演も",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DSF81bGI1d1pYQmtyc3ZXem9waXJxZXJQTnRBdUR6ZEhSc0xIZS1fbXFtMDhHakNWUHZQUDREMlJldTNvRE5iSVU0cVhaanZvUmc?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "総社市",
-   "pub": "2026-12-13T17:00:00+09:00",
-   "event_date": "2027-10-04"
-  },
-  {
-   "id": "db183d67e73d9d54",
-   "title": "【岡山市東区】歴史好き芸人ユニット「ロクモンジャー」が宇喜多家や岡山城の歴史を紹介 「歴史ライブ in OKAYAMA」が2027年1月10日(日)に開催",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUmF4ZTdhc3hydG5LaWhob1YxZC01NGZ1Sk1Mc2VIRm5Lak1VUVdTZVFMVGw1V1NUMzcyVWFROHN3cHRWZ1pFdHFIUnA2cWtubjZwMHhNa2hCV0J5VThoT1NZUTBPWFNudE1vYktHdHJHdG9JX2xqQlFRWHNVWlJKUngxOTd0Qk5CTk1XUlVkSjc?oc=5",
-   "source": "号外NET 岡山市",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2026-12-13T16:00:20+09:00",
-   "event_date": "2027-01-10"
-  },
-  {
-   "id": "6b1263c1ec40661b",
-   "title": "岡山県庁舎の魅力を職員が案内 前川國男設計の建物を巡る見学ツアー開催 1月20日",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xTjkyZXRnOWQ3T3BqWVZQbnhQZUpGRXp2UzFwLUlVUEdaNHd3ZEhFdzN6SFEyTWRyYlczQ0lFRkdidTNPaGtTbERwTVNhZzk4?oc=5",
-   "source": "KSBニュース",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-13T14:35:00+09:00",
-   "event_date": "2027-01-20"
-  },
-  {
-   "id": "9a333f2ff7a5a0f7",
-   "title": "ＳＯＲＡさん（高梁出身） １０月凱旋公演 マリックさんらとマジック披露",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95VkFOV0ZQV2xDSDRESWZBcmFrcGNlWW15M1hsXzRidnZ1dDR5LU9RM19wMVEyNjJYYTZVUWZtaE04czN5XzJMWGFIMV9rREQzaGM5M3c1WXQ5VDVEUldvdmprYU1rczNocklsLVlVSQ?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "高梁市",
-   "pub": "2026-12-13T13:57:27+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "801f896a50528fa3",
-   "title": "2027年1月10日 「井原線感謝デー 〜1日乗り放題＆わくわくスタンプラリー〜」を開催",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80NFJjZ1pFc3JtQjhwb0FaT0hzb1VHbGs4TnFWb3h1UU1VcXJaT3BMWGowajI1UDcyenAyX2FMaHNBWFNnR1dHTnRDcTVJX3RfcEh3ZEh1QzI?oc=5",
-   "source": "鉄道ファン・railf.jp",
-   "cat": "催し",
-   "region": "井原市",
-   "pub": "2026-12-13T12:15:00+09:00",
-   "event_date": "2027-01-10"
   }
  ]
 }
