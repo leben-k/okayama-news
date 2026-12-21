@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-21T07:15:15.593678+09:00",
+ "updated": "2026-12-21T10:23:34.441959+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 707,
-   "adopted": 313,
-   "new": 13
+   "raw": 695,
+   "adopted": 308,
+   "new": 17
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 755,
-   "adopted": 76,
-   "new": 1
+   "raw": 759,
+   "adopted": 77,
+   "new": 2
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 60,
-   "adopted": 34,
-   "new": 22
+   "raw": 55,
+   "adopted": 31,
+   "new": 20
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -101,6 +101,26 @@
    "cat": "催し",
    "region": "玉野市",
    "pub": "2026-12-20T19:12:22+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "466e962e27154e70",
+   "title": "22事業者が仕事の魅力アピール 玉野で高校生向け産業フェア",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LdzJraFVUcG14QWNWV3FpWGZIZ21VcU44LVVQVkloVVZrX3Y2VEl4RXo4dUNUS1FtN2JqOEdDaU5hUFlxcEJKNmwyS1hxbUNsU3c?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "玉野市",
+   "pub": "2026-12-20T19:10:58+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "db81ab6c6b0e0803",
+   "title": "玉野近海のカブトガニ展示 海洋博物館、網漁にかかり寄贈",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52MGVJUlRwZnFhRzg5c3JpakVjWWExUHBucWZYejVDN0czTV9QeTZsem9hRzltUjhDSGwyZXVNUjNubms0RVlUb3N4OWJ4U3cwR3c?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "玉野市",
+   "pub": "2026-12-20T17:44:48+09:00",
    "event_date": ""
   },
   {
@@ -781,6 +801,16 @@
    "cat": "事故",
    "region": "笠岡市",
    "pub": "2026-12-18T18:20:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "e57cea8c0f7cd240",
+   "title": "【画像】コストコ誘致で揺れた赤磐市の新拠点構想 百条委が報告書提出「民間事業者と前市長の主導のもとに進められた」【岡山】 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VcERFcXk3TjcyMkZaNnBLVnJneHZvdFAyZHdrbUhIR3hHcHB5M3JKWUJGa0RQQnRPQksxemU1Qk5Eb1A1Z2JBQVdGMWtCTUdnXzI3RDE5TmVLdUREZ2FxR2JKWnNVd1o5d3g1M2cxZU1vbmVfWTR0UVg1eFk?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "催し",
+   "region": "赤磐市",
+   "pub": "2026-12-18T18:00:00+09:00",
    "event_date": ""
   },
   {
@@ -1541,6 +1571,16 @@
    "cat": "事件",
    "region": "津山市",
    "pub": "2026-12-17T09:55:15+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "dc3aca9c6fd048f6",
+   "title": "[岡山県瀬戸内市] 令和8年度 瀬戸内タウンミーティングを開催します",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xeFJTM2ZzMkRqN3BmZmpVRkM1cThUTEZ0U0lqQUtOVGxBZlVPOUdtcERHb0pidlRQNFdsOTlBNzdfOEgySUJlRnBOb25LNEp0aWJjMjk0UGZUd2JvQTRxYUppMlJ5WEJOTVNZZ0NlVQ?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "瀬戸内市",
+   "pub": "2026-12-17T09:40:52+09:00",
    "event_date": ""
   },
   {
@@ -3332,26 +3372,6 @@
    "region": "県内・その他",
    "pub": "2026-12-14T11:56:00+09:00",
    "event_date": "2027-01-01"
-  },
-  {
-   "id": "665e44841f951386",
-   "title": "第73回岡山県消防操法大会",
-   "url": "https://www.pref.okayama.lg.jp/page/1070552.html",
-   "source": "岡山県(新着情報)",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-14T10:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "eda2cb9082726b33",
-   "title": "【国道2号】ダンプカーと乗用車が絡む事故 約8キロ渋滞 岡山・南区 ...",
-   "url": "https://news.yahoo.co.jp/articles/58726f3ab90a1798629ac526999d32cc2608d625",
-   "source": "Yahoo!ニュース",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-14T09:40:00+09:00",
-   "event_date": ""
   }
  ]
 }
