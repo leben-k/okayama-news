@@ -13,6 +13,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 import time
 import urllib.parse
@@ -615,10 +616,228 @@ def merge(old, new, now):
     return kept[:MAX_ITEMS]
 
 
-def save_data(items, now, stats=None):
+# ---------------------------------------------------------------------------
+# 記事の「ほんとうの公開日」の確認
+# Googleニュースは、昔の記事に最近の日付をつけることがあります(更新や再取得のため)。
+# そこで、Googleニュースの記事は、元の記事のページを開いて公開日を調べ、
+# 古い記事(STALE_DAYS日より前)は載せないようにします。
+# 調べられなかった記事は、今までどおり載せます(最大3回まで調べなおします)。
+# ---------------------------------------------------------------------------
+STALE_DAYS = 7              # 公開日がこれより古い記事は載せない
+VERIFY_MAX_PER_RUN = 60     # 1回の実行で調べる記事の数(新しい順)
+VERIFY_TIME_LIMIT = 360     # 調べる時間の上限(秒)
+VERIFY_MAX_TRIES = 3        # 調べられなかった記事を、調べなおす回数
+STALE_KEEP_DAYS = 21        # 「古い」と判定した記事の記録を残す日数
+
+_RE_META_KEYS = (
+    r"article:published_time|og:article:published_time|datePublished|pubdate|publishdate|"
+    r"dc\.date\.issued|dc\.date|parsely-pub-date|article:published"
+)
+RE_META_A = re.compile(
+    r"<meta[^>]+?(?:property|name|itemprop)\s*=\s*[\"'](?:%s)[\"'][^>]*?content\s*=\s*[\"']([^\"']+)[\"']" % _RE_META_KEYS,
+    re.I,
+)
+RE_META_B = re.compile(
+    r"<meta[^>]+?content\s*=\s*[\"']([^\"']+)[\"'][^>]*?(?:property|name|itemprop)\s*=\s*[\"'](?:%s)[\"']" % _RE_META_KEYS,
+    re.I,
+)
+RE_JSONLD_PUB = re.compile(r"\"datePublished\"\s*:\s*\"([^\"]+)\"")
+RE_TIME_TAG = re.compile(r"<time[^>]+?datetime\s*=\s*[\"']([^\"']+)[\"']", re.I)
+RE_JP_STAMP = re.compile(r"(20[0-9]{2})\s*年\s*([0-9]{1,2})\s*月\s*([0-9]{1,2})\s*日\s*([0-9]{1,2})\s*[:時]\s*([0-9]{2})")
+
+
+def parse_any_datetime(text):
+    """日付の文字を datetime(日本時間)にする。読めなければ None"""
+    t = (text or "").strip()
+    if not t:
+        return None
+    t = t.replace("/", "-").replace("Z", "+00:00")
+    t = re.sub(r"\s+", " ", t)
+    for cand in (t, t.replace(" ", "T", 1)):
+        try:
+            dt = datetime.fromisoformat(cand)
+            return dt.replace(tzinfo=JST) if dt.tzinfo is None else dt.astimezone(JST)
+        except Exception:  # noqa: BLE001
+            pass
+    try:
+        dt = parsedate_to_datetime(text)
+        return dt.replace(tzinfo=JST) if dt.tzinfo is None else dt.astimezone(JST)
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def extract_publish_date(page, now=None):
+    """記事ページの HTML から公開日を探す。見つからなければ None。
+    まちがって古い日付を拾うと記事を消してしまうため、はっきりした書き方だけを見る"""
+    if not page:
+        return None
+    now = now or datetime.now(JST)
+    cands = []
+    for rx in (RE_META_A, RE_META_B, RE_JSONLD_PUB, RE_TIME_TAG):
+        for m in rx.finditer(page):
+            cands.append(m.group(1))
+            break  # 同じ種類では最初の1つだけ
+    for c in cands:
+        dt = parse_any_datetime(c)
+        if dt and dt <= now + timedelta(days=1):
+            return dt
+    # 「2026年11月16日 21:52」のように、日付と時刻が続く書き方(最初の1つ)
+    body = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", page)
+    body = re.sub(r"(?s)<[^>]+>", " ", body)
+    m = RE_JP_STAMP.search(body)
+    if m:
+        try:
+            dt = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), int(m.group(4)), int(m.group(5)), tzinfo=JST)
+            if dt <= now + timedelta(days=1):
+                return dt
+        except ValueError:
+            pass
+    return None
+
+
+def get_decoder():
+    """Googleニュースの短縮リンクを、元の記事のアドレスに直す道具を用意する(なければ None)"""
+    try:
+        from googlenewsdecoder import gnewsdecoder  # type: ignore
+        return gnewsdecoder
+    except ImportError:
+        pass
+    try:
+        subprocess.run(
+            [sys.executable, "-m", "pip", "install", "--quiet", "googlenewsdecoder"],
+            timeout=180, check=True,
+        )
+        import importlib
+        importlib.invalidate_caches()
+        from googlenewsdecoder import gnewsdecoder  # type: ignore
+        return gnewsdecoder
+    except Exception as e:  # noqa: BLE001
+        print("リンクを直す道具を用意できませんでした:", e)
+        return None
+
+
+def resolve_real_url(decoder, url):
+    try:
+        r = decoder(url, interval=1)
+    except TypeError:
+        r = decoder(url)
+    except Exception:  # noqa: BLE001
+        return None
+    if isinstance(r, dict) and r.get("status") and r.get("decoded_url"):
+        real = r["decoded_url"]
+        if "news.google.com" not in urllib.parse.urlparse(real).netloc:
+            return real
+    return None
+
+
+def fetch_page_text(url):
+    req = urllib.request.Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+        "Accept-Language": "ja,en;q=0.8",
+    })
+    with urllib.request.urlopen(req, timeout=20) as r:
+        raw = r.read(600000)
+        cs = r.headers.get_content_charset() or ""
+    for enc in (cs, "utf-8", "shift_jis", "euc-jp"):
+        if not enc:
+            continue
+        try:
+            return raw.decode(enc)
+        except Exception:  # noqa: BLE001
+            continue
+    return raw.decode("utf-8", errors="replace")
+
+
+def _needs_date_check(it):
+    src = it.get("source", "")
+    if src == "気象庁" or src.startswith(("岡山県", "岡山市")):
+        return False
+    if not str(it.get("url", "")).startswith("https://news.google.com/"):
+        return False
+    chk = it.get("chk")
+    if chk == "ok":
+        return False
+    return it.get("chk_n", 0) < VERIFY_MAX_TRIES
+
+
+def verify_dates(items, now, stale_ids, decoder=None, fetch=None, sleep=time.sleep):
+    """Googleニュースの記事の公開日を確かめ、古い記事は外す。(残す記事, 古い記事の記録) を返す"""
+    if os.environ.get("VERIFY_DATES", "1") == "0":
+        print("公開日の確認: 設定でオフです。")
+        return items, stale_ids
+    todo = sorted((i for i in items if _needs_date_check(i)), key=lambda x: x["pub"], reverse=True)[:VERIFY_MAX_PER_RUN]
+    if not todo:
+        print("公開日の確認: 調べる記事はありません。")
+        return items, stale_ids
+    decoder = decoder or get_decoder()
+    if decoder is None:
+        print("公開日の確認: 道具が使えないため、今回はしません(記事はそのまま載せます)。")
+        return items, stale_ids
+    fetch = fetch or fetch_page_text
+    t0 = time.time()
+    n_ok = n_old = n_ng = n_fix = 0
+    fails_in_row = 0
+    drop = set()
+    today = now.strftime("%Y-%m-%d")
+    for it in todo:
+        if time.time() - t0 > VERIFY_TIME_LIMIT:
+            print("公開日の確認: 時間の上限に達したため、残りは次回にします。")
+            break
+        if n_ok + n_old == 0 and fails_in_row >= 6:
+            print("公開日の確認: 続けて失敗したため、今回は中止します(Googleに止められた可能性があります)。")
+            break
+        real = resolve_real_url(decoder, it["url"])
+        page_dt = None
+        if real:
+            try:
+                page_dt = extract_publish_date(fetch(real), now)
+            except Exception:  # noqa: BLE001
+                page_dt = None
+        sleep(1)
+        if page_dt is None:
+            it["chk"] = "ng"
+            it["chk_n"] = it.get("chk_n", 0) + 1
+            n_ng += 1
+            fails_in_row += 1
+            continue
+        fails_in_row = 0
+        if page_dt < now - timedelta(days=STALE_DAYS):
+            drop.add(it["id"])
+            stale_ids[it["id"]] = today
+            n_old += 1
+            print("  古い記事として外す: %s %s" % (page_dt.strftime("%Y-%m-%d"), it["title"][:40]))
+            continue
+        it["chk"] = "ok"
+        try:
+            if page_dt < datetime.fromisoformat(it["pub"]) - timedelta(days=1):
+                it["pub"] = page_dt.isoformat()  # 画面の日付も、ほんとうの公開日にする
+                n_fix += 1
+        except Exception:  # noqa: BLE001
+            pass
+        n_ok += 1
+    print("公開日の確認: 確認できた %d件(日付を直した %d件) / 古いので外した %d件 / 確認できず %d件" % (n_ok, n_fix, n_old, n_ng))
+    return [i for i in items if i["id"] not in drop], stale_ids
+
+
+def load_stale_ids():
+    try:
+        with open(DATA_FILE, encoding="utf-8") as f:
+            d = json.load(f)
+        raw = d.get("stale_ids", {}) if isinstance(d, dict) else {}
+        return {k: v for k, v in raw.items() if isinstance(k, str) and isinstance(v, str)}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def prune_stale_ids(stale_ids, now):
+    lim = (now - timedelta(days=STALE_KEEP_DAYS)).strftime("%Y-%m-%d")
+    return {k: v for k, v in stale_ids.items() if v >= lim}
+
+
+def save_data(items, now, stats=None, stale_ids=None):
     with open(DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(
-            {"updated": now.isoformat(), "source_stats": stats or {}, "items": items},
+            {"updated": now.isoformat(), "source_stats": stats or {}, "stale_ids": stale_ids or {}, "items": items},
             f, ensure_ascii=False, indent=1,
         )
 
@@ -1139,10 +1358,16 @@ def main():
     for name, s in stats.items():
         print("  %-18s 取得 %s / 採用 %d件 / 新しい見出し %d件" % (name, s.get("raw", 0), s["adopted"], s["new"]))
 
+    # 前に「古い記事」と判定した記事は、また入ってきても載せない
+    stale_ids = prune_stale_ids(load_stale_ids(), now)
+    old = [i for i in old if i["id"] not in stale_ids]
+    new_items = [i for i in new_items if i["id"] not in stale_ids]
     items = merge(old, new_items, now)
+    # Googleニュースの記事は、元の記事の公開日を確かめて、古い記事を外す
+    items, stale_ids = verify_dates(items, now, stale_ids)
     print("保存する見出し: %d件(前回 %d件)" % (len(items), len(old)))
 
-    save_data(items, now, stats)
+    save_data(items, now, stats, stale_ids)
     write_site(items, now)
     print("完了: %s/ にページを作りました。" % SITE_DIR)
 
