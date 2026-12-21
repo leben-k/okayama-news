@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-21T15:40:03.360641+09:00",
+ "updated": "2026-12-21T16:02:47.474872+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 708,
-   "adopted": 313,
-   "new": 21
+   "raw": 712,
+   "adopted": 320,
+   "new": 16
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 760,
-   "adopted": 78,
-   "new": 4
+   "raw": 759,
+   "adopted": 75,
+   "new": 1
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 48,
-   "adopted": 27,
-   "new": 20
+   "raw": 57,
+   "adopted": 33,
+   "new": 23
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -73,6 +73,68 @@
   }
  },
  "stale_ids": {},
+ "verify_report": {
+  "time": "2026-12-21T16:02:47.474872+09:00",
+  "tried": 8,
+  "ok": 0,
+  "old": 0,
+  "ng": 8,
+  "reasons": {
+   "decoder:no-message": 8
+  },
+  "samples": [
+   {
+    "title": "「つきたておいしい」津山高専の留学生が餅つき体験 地元大学生も初参加【岡山】",
+    "source": "au Webポータル",
+    "reason": "decoder:no-message",
+    "detail": ""
+   },
+   {
+    "title": "【1/1～3】岡山城で城下町の新春がテーマ「烏城初夢まつり」開催！元日は天守の無",
+    "source": "ひろしまリード",
+    "reason": "decoder:no-message",
+    "detail": ""
+   },
+   {
+    "title": "井原鉄道、1月10日の乗り放題 開業28周年イベント、スタンプラリーも",
+    "source": "中国新聞デジタル",
+    "reason": "decoder:no-message",
+    "detail": ""
+   },
+   {
+    "title": "【独自】岡山県総社市・片岡聡一市長、話題の保護猫は「引き取る」里親募集を始めたき",
+    "source": "週刊女性PRIME",
+    "reason": "decoder:no-message",
+    "detail": ""
+   },
+   {
+    "title": "【画像・写真】【独自】岡山県総社市・片岡聡一市長、話題の保護猫は「引き取る」里親",
+    "source": "週刊女性PRIME",
+    "reason": "decoder:no-message",
+    "detail": ""
+   },
+   {
+    "title": "岡山城で新年を祝うイベント １月１～３日、昔遊びや伝統芸能",
+    "source": "山陽新聞",
+    "reason": "decoder:no-message",
+    "detail": ""
+   },
+   {
+    "title": "２９日に「東児アートフェス」初開催 休校中の玉野・鉾立小が舞台",
+    "source": "山陽新聞",
+    "reason": "decoder:no-message",
+    "detail": ""
+   },
+   {
+    "title": "優勝目指し頑張って 浅口市 中国大会出場の児童３人に激励金",
+    "source": "山陽新聞",
+    "reason": "decoder:no-message",
+    "detail": ""
+   }
+  ],
+  "note": "aborted-after-8-failures",
+  "fixed": 0
+ },
  "items": [
   {
    "id": "8ae0502b492d9b0d",
@@ -84,7 +146,7 @@
    "pub": "2026-12-21T15:00:25+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "2c29c9d7d6bdd1fa",
@@ -96,7 +158,7 @@
    "pub": "2026-12-21T13:53:34+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "c1cca840578e9856",
@@ -108,12 +170,24 @@
    "pub": "2026-12-21T12:45:52+09:00",
    "event_date": "2027-01-10",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "cec099656150c206",
    "title": "【独自】岡山県総社市・片岡聡一市長、話題の保護猫は「引き取る」里親募集を始めたきっかけは西日本豪雨",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIM1BHR3pxVGlrZlpKYnk4dk1Ob3FTdFg0MTJCOEM5bmRYNjNiajY0UmFOUk02V1didDFtcUxjazhHOEt1TTlYYXdCVjRJeXFFNGNzblNsY1NodlhO?oc=5",
+   "source": "週刊女性PRIME",
+   "cat": "災害",
+   "region": "総社市",
+   "pub": "2026-12-21T11:40:00+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 2
+  },
+  {
+   "id": "45d0d93b5cf20669",
+   "title": "【画像・写真】【独自】岡山県総社市・片岡聡一市長、話題の保護猫は「引き取る」里親募集を始めたきっかけは西日本豪雨",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xc3p6UTR1SVFnRXhUTlNMdm9WTUgyRnV2SXdVTW5HcFJibGRCMHVJRTdudXVUajAzWkYydnFhMHdjU1FiT0pOQnRtSFoyUmNHd05tSQ?oc=5",
    "source": "週刊女性PRIME",
    "cat": "災害",
    "region": "総社市",
@@ -132,7 +206,7 @@
    "pub": "2026-12-21T11:01:58+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "3d89b57460ff70a4",
@@ -144,7 +218,7 @@
    "pub": "2026-12-21T09:02:55+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "e4cef6b6f39f2c6c",
@@ -154,7 +228,9 @@
    "cat": "催し",
    "region": "浅口市",
    "pub": "2026-12-21T09:01:08+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "f461fc338f8f91b2",
@@ -1007,6 +1083,26 @@
    "event_date": ""
   },
   {
+   "id": "957f5ce381f15028",
+   "title": "岡山市、倒木事故防止へ効率管理 街路樹・公園情報クラウドに集約",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iN3ZFb3IxOFhHMmFoQklCT0FzVl93UXpTWHFZU3hISzdHMTY0QXAtaWQ3UnliS0VWcUxjcHRCQV94bkJnUjkxUEZIdkJRVlh5QVE?oc=5",
+   "source": "山陽新聞",
+   "cat": "事故",
+   "region": "岡山市",
+   "pub": "2026-12-18T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "be896a5bd731118e",
+   "title": "倉敷の国道２号 ５年で追突１５件 県警、同種の事故多発８地点公表",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfME5COXl2RDg5bjN0OXE5YkhxdnBVT2pJc2dyLXBRMTVZR1JDLXhDYUt2SFlrQlUyUG1kUXgzakxTV0xJaEZycm1GYnVMUkVVYk54Y2lTM1dGVDhZcFZDUjdxUmN1NzQ?oc=5",
+   "source": "山陽新聞",
+   "cat": "事故",
+   "region": "倉敷市",
+   "pub": "2026-12-18T17:00:00+09:00",
+   "event_date": ""
+  },
+  {
    "id": "10bd1344e8b3db5c",
    "title": "電動ケーブルカッターを隠し持った疑い 広島市の建築業の男（26）を現行犯逮捕 岡山県警",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85SlZUVGJhWUd6M3cxeHdienZPODBwNHh6WWx1bndnREJIai1fSDExX0RSY3U5aFBsUDA4RERNTXRHQ3N5UFBfZEkxVU5mTTNf?oc=5",
@@ -1204,6 +1300,16 @@
    "cat": "催し",
    "region": "玉野市",
    "pub": "2026-12-18T11:57:57+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "4dc3b7081f6d4084",
+   "title": "大会で集まった浄財 美作市に寄付 市ゴルフ協会",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvSkVfSTdpdUlBNzBIWFR3YXFXN1lTcDl4amZtaDZERzNCN010T3F3QXNzcWZKUkpfZWJXQ0VRWXpKTDlubzFKOXlRVVJscHR4WEE?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "美作市",
+   "pub": "2026-12-18T11:29:38+09:00",
    "event_date": ""
   },
   {
@@ -3414,36 +3520,6 @@
    "cat": "催し",
    "region": "高梁市",
    "pub": "2026-12-14T17:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "f0b494096043551f",
-   "title": "「岡山県高校生議会」を開催します！",
-   "url": "https://www.pref.okayama.lg.jp/site/presssystem/1069461.html",
-   "source": "岡山県(新着情報)",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-14T16:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "61bf1859374c6196",
-   "title": "岡山後楽園「初春祭」（1月1日～1月3日）を開催します～1月1日（元日）は入園無料～",
-   "url": "https://www.pref.okayama.lg.jp/site/presssystem/891337.html",
-   "source": "岡山県(新着情報)",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-14T16:00:00+09:00",
-   "event_date": "2027-01-01"
-  },
-  {
-   "id": "58dead989eb64667",
-   "title": "令和８年度岡山県国民保護共同訓練（検討会方式）を実施します",
-   "url": "https://www.pref.okayama.lg.jp/site/presssystem/1067945.html",
-   "source": "岡山県(報道発表)",
-   "cat": "事件",
-   "region": "県内・その他",
-   "pub": "2026-12-14T16:00:00+09:00",
    "event_date": ""
   }
  ]
