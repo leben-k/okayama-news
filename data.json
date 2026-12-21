@@ -1,26 +1,27 @@
 {
- "updated": "2026-12-21T21:32:52.126757+09:00",
+ "updated": "2026-12-21T23:11:50.452636+09:00",
  "source_stats": {
   "Googleニュース": {
-   "ok": 22,
-   "ng": 0,
-   "raw": 711,
-   "adopted": 324,
-   "new": 31
+   "ok": 0,
+   "ng": 22,
+   "raw": 0,
+   "adopted": 0,
+   "new": 0
   },
   "Googleニュース(媒体別)": {
-   "ok": 16,
-   "ng": 0,
-   "raw": 753,
-   "adopted": 69,
-   "new": 9
+   "ok": 0,
+   "ng": 4,
+   "raw": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
+   "adopted": 0,
+   "new": 0
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 56,
-   "adopted": 33,
-   "new": 23
+   "raw": 59,
+   "adopted": 29,
+   "new": 17
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -124,29 +125,26 @@
   "be896a5bd731118e": "2026-12-21"
  },
  "verify_report": {
-  "time": "2026-12-21T21:32:52.126757+09:00",
-  "tried": 60,
-  "ok": 34,
-  "old": 18,
+  "time": "2026-12-21T23:11:50.452636+09:00",
+  "tried": 8,
+  "ok": 0,
+  "old": 0,
   "ng": 8,
   "reasons": {
-   "fetch:<HTTPError 403: 'Forbidden'>": 4,
-   "fetch:<HTTPError 404: 'Not Found'>": 1,
-   "decoder:Failed to fetch data attributes from Google News.": 2,
-   "nodate": 1
+   "decoder:Failed to fetch data attributes from Google News.": 8
   },
   "samples": [
    {
     "title": "総社市長・片岡聡一氏、保護したシャム猫を「私設秘書官」に任命へ 里親募集から一転",
     "source": "https://mediadogs.jp/",
-    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
-    "detail": "mediadogs.jp"
+    "reason": "decoder:Failed to fetch data attributes from Google News.",
+    "detail": ""
    },
    {
     "title": "岡山県古代吉備文化財センター講演会 縄文から弥生へ－食とアクセサリーから探る－",
     "source": "OHK岡山放送",
-    "reason": "fetch:<HTTPError 404: 'Not Found'>",
-    "detail": "www.ohk.co.jp"
+    "reason": "decoder:Failed to fetch data attributes from Google News.",
+    "detail": ""
    },
    {
     "title": "捨て猫を保護し、里親を探していた岡山県総社市の市長に心境の変化「自分が引き取るし",
@@ -157,26 +155,26 @@
    {
     "title": "総社市長・片岡聡一氏が保護したシャム猫に「市長さんに飼ってほしい」の声 今年は約",
     "source": "https://mediadogs.jp/",
-    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
-    "detail": "mediadogs.jp"
+    "reason": "decoder:Failed to fetch data attributes from Google News.",
+    "detail": ""
    },
    {
     "title": "【岡山】パトカーに生卵投げ、３人逮捕 容疑で津山署",
     "source": "Howl.link",
-    "reason": "nodate",
-    "detail": "t.co len=251"
+    "reason": "decoder:Failed to fetch data attributes from Google News.",
+    "detail": ""
    },
    {
     "title": "観音マルシェが20日に開催10周年 井原・大江地区の住民が運営",
     "source": "Excite エキサイト",
-    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
-    "detail": "www.excite.co.jp"
+    "reason": "decoder:Failed to fetch data attributes from Google News.",
+    "detail": ""
    },
    {
     "title": "【岡山市北区】お仕事全14種！「Out of KidZania in おかやま」",
     "source": "岡山おにさんぽ",
-    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
-    "detail": "onisanpo.com"
+    "reason": "decoder:Failed to fetch data attributes from Google News.",
+    "detail": ""
    },
    {
     "title": "岡山・笠岡市で高齢の男性がはねられ重体か（KSB瀬戸内海放送）",
@@ -185,6 +183,7 @@
     "detail": ""
    }
   ],
+  "note": "aborted-after-8-failures",
   "fixed": 0
  },
  "items": [
@@ -463,7 +462,7 @@
    "pub": "2026-12-20T08:38:42+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "7817b4200c74c2aa",
@@ -541,7 +540,7 @@
    "pub": "2026-12-19T18:31:32+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "607adf14f63b06eb",
@@ -630,7 +629,7 @@
    "pub": "2026-12-19T10:21:54+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "5c21e53ffe1782cb",
@@ -675,7 +674,7 @@
    "pub": "2026-12-18T23:38:33+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "98575a0dc692ca28",
@@ -687,7 +686,7 @@
    "pub": "2026-12-18T22:36:43+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "c172263469a62886",
@@ -710,7 +709,7 @@
    "pub": "2026-12-18T21:00:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "992b77e1fd76bdff",
@@ -810,7 +809,7 @@
    "pub": "2026-12-18T19:23:09+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "ae4090cf42b51083",
@@ -932,7 +931,7 @@
    "pub": "2026-12-18T16:12:11+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "ac584dfec95bf825",
