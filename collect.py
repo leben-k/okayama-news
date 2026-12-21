@@ -746,12 +746,13 @@ def resolve_real_url(decoder, url):
             return None, "decoder:" + repr(e)[:160]
     except Exception as e:  # noqa: BLE001
         return None, "decoder:" + repr(e)[:160]
-    if isinstance(r, dict) and r.get("status") and r.get("decoded_url"):
+    # 道具の版によって、成功を示す名前が「success」か「status」で違う
+    if isinstance(r, dict) and (r.get("success") or r.get("status")) and r.get("decoded_url"):
         real = r["decoded_url"]
         if "news.google.com" not in urllib.parse.urlparse(real).netloc:
             return real, ""
         return None, "decoder:google-url-returned"
-    msg = (r.get("message") if isinstance(r, dict) else str(r)) or "no-message"
+    msg = (r.get("message") if isinstance(r, dict) else str(r)) or ("no-message:" + json.dumps(r, ensure_ascii=False)[:120] if isinstance(r, dict) else "no-message")
     return None, "decoder:" + str(msg)[:160]
 
 
