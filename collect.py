@@ -7,6 +7,7 @@
   - site/ フォルダに公開用ページ(index.html など)を作る
 外部ライブラリは使いません(Python標準のみ)。
 """
+import base64
 import hashlib
 import html
 import json
@@ -716,18 +717,42 @@ def get_decoder():
         return None
 
 
+def url_from_gnews_id(link):
+    """Googleニュースの古い形式のリンクは、通信しなくても元のアドレスが読める"""
+    try:
+        seg = urllib.parse.urlparse(link).path.rsplit("/", 1)[-1]
+        raw = base64.urlsafe_b64decode(seg + "=" * (-len(seg) % 4))
+        m = re.search(rb"https?://[\x21-\x7e]+", raw)
+        if m:
+            u = m.group(0).decode("ascii", "ignore")
+            if "news.google.com" not in urllib.parse.urlparse(u).netloc:
+                return u
+    except Exception:  # noqa: BLE001
+        pass
+    return None
+
+
 def resolve_real_url(decoder, url):
+    """(元のアドレス, 失敗の理由) を返す。うまくいけば理由は空"""
+    direct = url_from_gnews_id(url)
+    if direct:
+        return direct, ""
     try:
         r = decoder(url, interval=1)
     except TypeError:
-        r = decoder(url)
-    except Exception:  # noqa: BLE001
-        return None
+        try:
+            r = decoder(url)
+        except Exception as e:  # noqa: BLE001
+            return None, "decoder:" + repr(e)[:160]
+    except Exception as e:  # noqa: BLE001
+        return None, "decoder:" + repr(e)[:160]
     if isinstance(r, dict) and r.get("status") and r.get("decoded_url"):
         real = r["decoded_url"]
         if "news.google.com" not in urllib.parse.urlparse(real).netloc:
-            return real
-    return None
+            return real, ""
+        return None, "decoder:google-url-returned"
+    msg = (r.get("message") if isinstance(r, dict) else str(r)) or "no-message"
+    return None, "decoder:" + str(msg)[:160]
 
 
 def fetch_page_text(url):
@@ -760,18 +785,27 @@ def _needs_date_check(it):
     return it.get("chk_n", 0) < VERIFY_MAX_TRIES
 
 
+# 直近の「公開日の確認」の結果(data.json の verify_report に保存。うまくいかないときの原因調べに使う)
+VERIFY_REPORT = {}
+
+
 def verify_dates(items, now, stale_ids, decoder=None, fetch=None, sleep=time.sleep):
     """Googleニュースの記事の公開日を確かめ、古い記事は外す。(残す記事, 古い記事の記録) を返す"""
+    VERIFY_REPORT.clear()
+    VERIFY_REPORT.update({"time": now.isoformat(), "tried": 0, "ok": 0, "old": 0, "ng": 0, "reasons": {}, "samples": []})
     if os.environ.get("VERIFY_DATES", "1") == "0":
         print("公開日の確認: 設定でオフです。")
+        VERIFY_REPORT["note"] = "off"
         return items, stale_ids
     todo = sorted((i for i in items if _needs_date_check(i)), key=lambda x: x["pub"], reverse=True)[:VERIFY_MAX_PER_RUN]
     if not todo:
         print("公開日の確認: 調べる記事はありません。")
+        VERIFY_REPORT["note"] = "nothing-to-check"
         return items, stale_ids
     decoder = decoder or get_decoder()
     if decoder is None:
         print("公開日の確認: 道具が使えないため、今回はしません(記事はそのまま載せます)。")
+        VERIFY_REPORT["note"] = "no-decoder(pip install failed)"
         return items, stale_ids
     fetch = fetch or fetch_page_text
     t0 = time.time()
@@ -779,26 +813,42 @@ def verify_dates(items, now, stale_ids, decoder=None, fetch=None, sleep=time.sle
     fails_in_row = 0
     drop = set()
     today = now.strftime("%Y-%m-%d")
+
+    def note_fail(it, reason, detail=""):
+        key = reason.split(":")[0] + (":" + reason.split(":", 1)[1][:60] if ":" in reason else "")
+        VERIFY_REPORT["reasons"][key] = VERIFY_REPORT["reasons"].get(key, 0) + 1
+        if len(VERIFY_REPORT["samples"]) < 8:
+            VERIFY_REPORT["samples"].append({"title": it["title"][:40], "source": it.get("source", ""), "reason": reason[:200], "detail": detail[:200]})
+
     for it in todo:
         if time.time() - t0 > VERIFY_TIME_LIMIT:
             print("公開日の確認: 時間の上限に達したため、残りは次回にします。")
             break
-        if n_ok + n_old == 0 and fails_in_row >= 6:
+        if n_ok + n_old == 0 and fails_in_row >= 8:
             print("公開日の確認: 続けて失敗したため、今回は中止します(Googleに止められた可能性があります)。")
+            VERIFY_REPORT["note"] = "aborted-after-8-failures"
             break
-        real = resolve_real_url(decoder, it["url"])
+        VERIFY_REPORT["tried"] += 1
+        real, why = resolve_real_url(decoder, it["url"])
         page_dt = None
+        detail = ""
         if real:
             try:
-                page_dt = extract_publish_date(fetch(real), now)
-            except Exception:  # noqa: BLE001
-                page_dt = None
+                page = fetch(real)
+                page_dt = extract_publish_date(page, now)
+                if page_dt is None:
+                    why = "nodate"
+                    detail = urllib.parse.urlparse(real).netloc + " len=%d" % len(page or "")
+            except Exception as e:  # noqa: BLE001
+                why = "fetch:" + repr(e)[:160]
+                detail = urllib.parse.urlparse(real).netloc
         sleep(1)
         if page_dt is None:
             it["chk"] = "ng"
             it["chk_n"] = it.get("chk_n", 0) + 1
             n_ng += 1
             fails_in_row += 1
+            note_fail(it, why or "unknown", detail)
             continue
         fails_in_row = 0
         if page_dt < now - timedelta(days=STALE_DAYS):
@@ -815,7 +865,10 @@ def verify_dates(items, now, stale_ids, decoder=None, fetch=None, sleep=time.sle
         except Exception:  # noqa: BLE001
             pass
         n_ok += 1
+    VERIFY_REPORT.update({"ok": n_ok, "old": n_old, "ng": n_ng, "fixed": n_fix})
     print("公開日の確認: 確認できた %d件(日付を直した %d件) / 古いので外した %d件 / 確認できず %d件" % (n_ok, n_fix, n_old, n_ng))
+    if VERIFY_REPORT["reasons"]:
+        print("  確認できなかった理由:", json.dumps(VERIFY_REPORT["reasons"], ensure_ascii=False))
     return [i for i in items if i["id"] not in drop], stale_ids
 
 
@@ -837,7 +890,7 @@ def prune_stale_ids(stale_ids, now):
 def save_data(items, now, stats=None, stale_ids=None):
     with open(DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(
-            {"updated": now.isoformat(), "source_stats": stats or {}, "stale_ids": stale_ids or {}, "items": items},
+            {"updated": now.isoformat(), "source_stats": stats or {}, "stale_ids": stale_ids or {}, "verify_report": VERIFY_REPORT, "items": items},
             f, ensure_ascii=False, indent=1,
         )
 
