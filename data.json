@@ -1,27 +1,26 @@
 {
- "updated": "2026-12-21T23:11:50.452636+09:00",
+ "updated": "2026-12-22T07:29:13.665137+09:00",
  "source_stats": {
   "Googleニュース": {
-   "ok": 0,
-   "ng": 22,
-   "raw": 0,
-   "adopted": 0,
-   "new": 0
+   "ok": 22,
+   "ng": 0,
+   "raw": 729,
+   "adopted": 330,
+   "new": 37
   },
   "Googleニュース(媒体別)": {
-   "ok": 0,
-   "ng": 4,
-   "raw": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable",
-   "adopted": 0,
-   "new": 0
+   "ok": 16,
+   "ng": 0,
+   "raw": 762,
+   "adopted": 66,
+   "new": 7
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
    "raw": 59,
-   "adopted": 29,
-   "new": 17
+   "adopted": 31,
+   "new": 22
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -68,8 +67,8 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 3,
-   "adopted": 3,
+   "raw": 2,
+   "adopted": 2,
    "new": 0
   }
  },
@@ -122,47 +121,51 @@
   "9c57f09fec01ecbf": "2026-12-21",
   "25b2e5539caf7c46": "2026-12-21",
   "957f5ce381f15028": "2026-12-21",
-  "be896a5bd731118e": "2026-12-21"
+  "be896a5bd731118e": "2026-12-21",
+  "24a381229b248286": "2026-12-22",
+  "be7a70bfd9365d47": "2026-12-22",
+  "13c06806410d6f67": "2026-12-22",
+  "771d21b2c12d0c2e": "2026-12-22",
+  "0c7d6f6ca30ecf9c": "2026-12-22",
+  "066fd62c6945d3df": "2026-12-22",
+  "42b7c0302b6c5b91": "2026-12-22",
+  "d64df1ad2341b66f": "2026-12-22",
+  "9a7800826d157b64": "2026-12-22",
+  "4dc3b7081f6d4084": "2026-12-22",
+  "9da58bc5e32d47f3": "2026-12-22",
+  "33a40d1398b8ee1b": "2026-12-22",
+  "0e8625c4506c4079": "2026-12-22",
+  "1b63d296d8cfa6d0": "2026-12-22",
+  "0c783fabec5b4d2f": "2026-12-22",
+  "fdc3d00c1ad7806b": "2026-12-22",
+  "769c4b512d29254a": "2026-12-22",
+  "2a84b30becf404b9": "2026-12-22"
  },
  "verify_report": {
-  "time": "2026-12-21T23:11:50.452636+09:00",
-  "tried": 8,
-  "ok": 0,
-  "old": 0,
-  "ng": 8,
+  "time": "2026-12-22T07:29:13.665137+09:00",
+  "tried": 60,
+  "ok": 26,
+  "old": 18,
+  "ng": 16,
   "reasons": {
-   "decoder:Failed to fetch data attributes from Google News.": 8
+   "fetch:<HTTPError 403: 'Forbidden'>": 5,
+   "nodate": 4,
+   "decoder:Failed to fetch data attributes from Google News.": 4,
+   "fetch:<HTTPError 404: 'Not Found'>": 2,
+   "fetch:TimeoutError('The read operation timed out')": 1
   },
   "samples": [
    {
-    "title": "総社市長・片岡聡一氏、保護したシャム猫を「私設秘書官」に任命へ 里親募集から一転",
-    "source": "https://mediadogs.jp/",
-    "reason": "decoder:Failed to fetch data attributes from Google News.",
-    "detail": ""
-   },
-   {
-    "title": "岡山県古代吉備文化財センター講演会 縄文から弥生へ－食とアクセサリーから探る－",
-    "source": "OHK岡山放送",
-    "reason": "decoder:Failed to fetch data attributes from Google News.",
-    "detail": ""
-   },
-   {
-    "title": "捨て猫を保護し、里親を探していた岡山県総社市の市長に心境の変化「自分が引き取るし",
-    "source": "Togetter",
-    "reason": "decoder:Failed to fetch data attributes from Google News.",
-    "detail": ""
-   },
-   {
     "title": "総社市長・片岡聡一氏が保護したシャム猫に「市長さんに飼ってほしい」の声 今年は約",
     "source": "https://mediadogs.jp/",
-    "reason": "decoder:Failed to fetch data attributes from Google News.",
-    "detail": ""
+    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
+    "detail": "mediadogs.jp"
    },
    {
     "title": "【岡山】パトカーに生卵投げ、３人逮捕 容疑で津山署",
     "source": "Howl.link",
-    "reason": "decoder:Failed to fetch data attributes from Google News.",
-    "detail": ""
+    "reason": "nodate",
+    "detail": "t.co len=251"
    },
    {
     "title": "観音マルシェが20日に開催10周年 井原・大江地区の住民が運営",
@@ -171,8 +174,20 @@
     "detail": ""
    },
    {
+    "title": "矢掛 マルシェでにぎわいを 20日に井原線小田駅 干し柿や野菜販売",
+    "source": "au Webポータル",
+    "reason": "decoder:Failed to fetch data attributes from Google News.",
+    "detail": ""
+   },
+   {
     "title": "【岡山市北区】お仕事全14種！「Out of KidZania in おかやま」",
     "source": "岡山おにさんぽ",
+    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
+    "detail": "onisanpo.com"
+   },
+   {
+    "title": "事故で夫亡くし、長男を殺害された西川さん 「社会で遺族支えて」岡山大生に苦しみ語",
+    "source": "山陽新聞",
     "reason": "decoder:Failed to fetch data attributes from Google News.",
     "detail": ""
    },
@@ -181,12 +196,28 @@
     "source": "Yahoo!ニュース",
     "reason": "decoder:Failed to fetch data attributes from Google News.",
     "detail": ""
+   },
+   {
+    "title": "創作オリジナルラーメン対決…玉野市で４つの高校が優勝を競うイベント １９日に開催",
+    "source": "FNNプライムオンライン",
+    "reason": "fetch:<HTTPError 404: 'Not Found'>",
+    "detail": "www.fnn.jp"
    }
   ],
-  "note": "aborted-after-8-failures",
   "fixed": 0
  },
  "items": [
+  {
+   "id": "891d77a0b46ea008",
+   "title": "和歌山城で古着マーケットイベント「どんぶらこ」 岡山発イベント初開催へ（みんなの経済新聞ネットワーク）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ITzNrX29PTjJqLUVTY3kyMk91Z3ZmdVJBV1lwb3FqRGFZNUlMZkJPYmtIYWVUVTZScTZyX2JEc3NkVGMta0dZM2xfNEJrYnB6ZTh0bjdxRGFBWVZ0LXliaDk0ZGxSQ0dnZjBROXF1eW9vY1Q0SXBqOGttYm1nUHc?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-21T23:00:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
   {
    "id": "8c7569503f164703",
    "title": "岡山県矢掛でマルシェ、児童が特産干し柿のスイーツ振る舞う",
@@ -195,6 +226,17 @@
    "cat": "催し",
    "region": "矢掛町",
    "pub": "2026-12-21T19:51:08+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "49af1e937dcccfe3",
+   "title": "【画像】里親募集の投稿で世界中が注目の総社市長 保護したシャム猫を引き取る",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94YW5SeVQ0MGNWWmMtVEp5VENTMHAwZG9fN004Vkp4cXpHLUlFbmZfbWdTRU1tLV9ockx1ck4wU3NxdlUyaHFpUEE1dk5IOU1Ea3BxWWtOTUVDbUViS0YzT0x3Q1ZSdmlselZXV1VrTlRhUDU5Rjl4V3VBUVY?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "事件",
+   "region": "総社市",
+   "pub": "2026-12-21T19:25:15+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -364,6 +406,17 @@
    "region": "岡山市",
    "pub": "2026-12-21T10:46:00+09:00",
    "event_date": ""
+  },
+  {
+   "id": "9b6fb09fec10eb0d",
+   "title": "シフトレバーをパーキングに入れ忘て車が鉄柱に衝突か…軽ワゴン車のドアに間に挟まれた男性（89）が意識不明の重体【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UYUh3R1dOU2F1eTdXZEJOMGN5MEpBZUc5T3BQR2lvTWNjcnFwTld1TEJOZ1VzSmlvbFcwZElWTWtmeFJjbjNFMG12TzRuYTFiODc5MGhQU3FIMUNNZTQ5R3NYZw?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-21T10:42:00+09:00",
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "b831ab947e531052",
@@ -565,6 +618,17 @@
    "chk": "ok"
   },
   {
+   "id": "6114088070821ea9",
+   "title": "不同意わいせつ事件 倉敷署巡査部長を懲戒処分 岡山県警",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10bjVoUTZnNV9vZEpla0lBRTNtWUpGTGRpLU9GX0tqRHU1RjVxZ1BYUVFoX2MwYVdSZUpxVjNVNWtDdEl1Y1BESzZzTXFxWk82aFVZdlBITDhUc2xNWXhJ?oc=5",
+   "source": "NHKニュース",
+   "cat": "事件",
+   "region": "倉敷市",
+   "pub": "2026-12-19T16:55:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "62cce9fc6c93d054",
    "title": "岡山 井原 子どもたちが鉄道の運転を体験する催し",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sODgtenhCUkplZGMtRGhmUU9GV2toX1NTMDhiN2kwaFF6STRvdklNeHNpZUppczlHRUhTbmdqRWFlNERnMVJPQVpoS01nTHpnMnF6cEh1SEZTLXNhaFpv?oc=5",
@@ -594,6 +658,17 @@
    "cat": "事件",
    "region": "県内・その他",
    "pub": "2026-12-19T16:30:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "a1e110865535f7ec",
+   "title": "岡山県内の工芸作家らの力作ずらり チャリティー展「こいしてるかい」 岡山市で２６日まで",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sTXFkNEZ4OGE5RGR1VUpjVUpidEdNTzJXYTBuZHgtM0Fvc3RpeUEwWmdlZ0xTb0pqc2FIcHpXNnNTeURIelh1MjNtXzBVd1o5MEgzR1dqSlZFbHRWVWhpSVE4QWJVV202SzQ3Uk5BdWJuOTlocnZwekFwQkVKQdIBgwFBVV95cUxNeGRST0VCLXpiSzA1aVdSbm5WbVF3Y1lJeGpheUVwaTc3R3ZjVV9XWC1RalUtaXRkQkRodXB6YnNzaElYZm1VNDYzcU9UX3VzQkhRZWRqSmJkVDVIUWZuYS1oek1aZnJ2Qzdfcnl6QXByTl9CNThheGxvMlloZjBWSTdhUQ?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "催し",
+   "region": "岡山市",
+   "pub": "2026-12-19T13:23:00+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -628,7 +703,7 @@
    "region": "総社市",
    "pub": "2026-12-19T10:21:54+09:00",
    "event_date": "",
-   "chk": "ng",
+   "chk": "ok",
    "chk_n": 2
   },
   {
@@ -674,7 +749,7 @@
    "pub": "2026-12-18T23:38:33+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "98575a0dc692ca28",
@@ -686,7 +761,7 @@
    "pub": "2026-12-18T22:36:43+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "c172263469a62886",
@@ -709,7 +784,19 @@
    "pub": "2026-12-18T21:00:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
+  },
+  {
+   "id": "0f46bd55da3d7997",
+   "title": "矢掛 マルシェでにぎわいを 20日に井原線小田駅 干し柿や野菜販売",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00dnZtQVl5YTZJRmE2bk1GSXhTTUtOUlNQcUR5aW5fNHJpM0RBUHhLSzJzWTNYYWVENUViYVItX3JlTGllRnNfd0JQN2JnYzlqSGVSZnd2YnZrSFhJMk1iMWdNSXhRTUJFWEhWSUJ3?oc=5",
+   "source": "au Webポータル",
+   "cat": "催し",
+   "region": "井原市",
+   "pub": "2026-12-18T20:48:31+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "992b77e1fd76bdff",
@@ -809,7 +896,7 @@
    "pub": "2026-12-18T19:23:09+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "ae4090cf42b51083",
@@ -900,6 +987,18 @@
    "chk": "ok"
   },
   {
+   "id": "f141d852dc8e752a",
+   "title": "事故で夫亡くし、長男を殺害された西川さん 「社会で遺族支えて」岡山大生に苦しみ語る",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zUDBGSy1jRW9FNzdpb1JISGFvZThiZzZyWFFMbHgySXJyODVEbVRrdHhuMFhVNmgzRFdkXzFTUmtzcDhRNExWZURuRnJMT0s3LV9VdG1fQmxXR2NXa0FKQ1Z0REREek9yLXRJU3VLVXBnbmhkVkJB?oc=5",
+   "source": "山陽新聞",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-18T17:00:00+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
+  },
+  {
    "id": "10bd1344e8b3db5c",
    "title": "電動ケーブルカッターを隠し持った疑い 広島市の建築業の男（26）を現行犯逮捕 岡山県警",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85SlZUVGJhWUd6M3cxeHdienZPODBwNHh6WWx1bndnREJIai1fSDExX0RSY3U5aFBsUDA4RERNTXRHQ3N5UFBfZEkxVU5mTTNf?oc=5",
@@ -931,7 +1030,7 @@
    "pub": "2026-12-18T16:12:11+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "ac584dfec95bf825",
@@ -999,16 +1098,6 @@
    "chk": "ok"
   },
   {
-   "id": "066fd62c6945d3df",
-   "title": "火災発生時の適切な行動学ぶ 岡山・東疇小で対応訓練",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0c0NoazNaMXd1QkxOTVlYOExYN053UTVudld4MXlBLTVrWXlyWWRBZnNqOUNaeXhySTFvbVpKSW1TbnJpTnhoMXRzOVc5QUtWc0E?oc=5",
-   "source": "山陽新聞",
-   "cat": "火災",
-   "region": "県内・その他",
-   "pub": "2026-12-18T15:33:53+09:00",
-   "event_date": ""
-  },
-  {
    "id": "f9fd8d873189960d",
    "title": "創作オリジナルラーメン対決…玉野市で４つの高校が優勝を競うイベント １９日に開催【岡山】",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NUURaSkZNTGI3R1R4MW5qVGpPbDFyZkRBX3dxd1p1ZjVjeGpYTFVXM09FT2NLUlI0Y0ZfeVpZdWJhbWQyLWNUYzNsMGIxdw?oc=5",
@@ -1016,7 +1105,9 @@
    "cat": "催し",
    "region": "玉野市",
    "pub": "2026-12-18T15:26:11+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "be4ad32ccc45b35f",
@@ -1036,27 +1127,8 @@
    "cat": "催し",
    "region": "岡山市",
    "pub": "2026-12-18T14:31:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "42b7c0302b6c5b91",
-   "title": "江戸期に空を飛んだ鳥人幸吉を顕彰 出身地・玉野でまちづくりフェア",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJd1R6aWtRMTJiVGVjNjIyLV8xSlhVR3N6VkhRQjB4cW01bzZXQy1DQ0lnbjRNS2Jid0hBcUZMSXNzQ3lJazE3VjM2S2pSczJvWTdiWGlrMWZLTVNXcUhZREhmenNud0FpLXJ4NWUzcw?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "玉野市",
-   "pub": "2026-12-18T14:16:44+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "d64df1ad2341b66f",
-   "title": "土居宿マラソン、マルシェＰＲ 美作・土居小児童がのぼり旗設置",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KM1lRMVJJZUJ0Q3UwTXA1VUVrekdkWnhsS0tSaVZXMVhfR0xDU3FPUktkV0JqWWlJUXlQT3dkRGt3cE5xWnp4elY3M0Y2SURxVFdibURvQVR2REwwcFRJaUxsYjMzWUVrRy0tX2RPTQ?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "美作市",
-   "pub": "2026-12-18T14:13:19+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "59fb0d7fb2b9887d",
@@ -1076,7 +1148,9 @@
    "cat": "事故",
    "region": "岡山市",
    "pub": "2026-12-18T14:05:00+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "d84da1f4441ef0db",
@@ -1086,47 +1160,8 @@
    "cat": "催し",
    "region": "岡山市",
    "pub": "2026-12-18T12:31:00+09:00",
-   "event_date": "2027-01-25"
-  },
-  {
-   "id": "1178c3ce9766e369",
-   "title": "備中松山城 猫城主さんじゅーろーの福袋を発売するニャー 12月21日から予約受付 岡山・高梁市",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45cFFMRmM1WWpWc3FhUUkzN0V0SVNLN1c4VFhKYjdPMFBHd2VvSGN4OUlsYTV4UUMxWS1ERXE0OUpnckM0dTNUV1Y0UzV6MDZ2?oc=5",
-   "source": "KSBニュース",
-   "cat": "催し",
-   "region": "高梁市",
-   "pub": "2026-12-18T12:23:00+09:00",
-   "event_date": "2026-12-21"
-  },
-  {
-   "id": "9a7800826d157b64",
-   "title": "玉野市の作家の秀作ずらり 公募展入選の洋画、日本画、書",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43cGJ3RGs0S0Y3SkZTVGhxU25iOElKZUpwTy12ck1mR2V6aExYMDJvOU1qNVZyTkhKUkNacTlCSUlzMDRRRjdNSFN1a1JfdlBSb3pPYWtfazFEZmRybGRqenR4TzBLSXZsM01KcjNlZw?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "玉野市",
-   "pub": "2026-12-18T11:57:57+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "4dc3b7081f6d4084",
-   "title": "大会で集まった浄財 美作市に寄付 市ゴルフ協会",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvSkVfSTdpdUlBNzBIWFR3YXFXN1lTcDl4amZtaDZERzNCN010T3F3QXNzcWZKUkpfZWJXQ0VRWXpKTDlubzFKOXlRVVJscHR4WEE?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "美作市",
-   "pub": "2026-12-18T11:29:38+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "9da58bc5e32d47f3",
-   "title": "２３日から赤磐で井上忠さん遺作展 農村風景など油彩、水彩画１０点",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01RXh6NzJ1RG5weWltODgtMlhMc3VneHlkSy1MZUdUR05xX3Z1ZzI2Yzc2eWJXd2MtYXdJX2FsemVKY2gxZTdEeGJuQ0lIWS0xdWJiMVFtLU9rS1U2TDZzY2dWMmdXN2hodTl3ZjlRT0JUU3lEV1NxbHBlVQ?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "赤磐市",
-   "pub": "2026-12-18T11:16:26+09:00",
-   "event_date": ""
+   "event_date": "2027-01-25",
+   "chk": "ok"
   },
   {
    "id": "f614b65dea3172ee",
@@ -1136,7 +1171,9 @@
    "cat": "催し",
    "region": "岡山市",
    "pub": "2026-12-18T10:37:00+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "f2eda7f37a2a5b65",
@@ -1146,26 +1183,6 @@
    "cat": "災害",
    "region": "県内・その他",
    "pub": "2026-12-18T10:21:38+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "33a40d1398b8ee1b",
-   "title": "マリン大使が事故防止呼びかけ 玉野海保、一日保安官委嘱",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuWldyRnFDZ2xuVGhDeWVaZUtjanZMeVJ5V1ZJRWhKVkJOZmVDUldTakNiMUNreVIyMUduek9MN1A1eGppWG43WFV3ZUZ4RlpWOEpWRU1mSnZEcHJBd0M5ZTFoRQ?oc=5",
-   "source": "山陽新聞",
-   "cat": "事故",
-   "region": "玉野市",
-   "pub": "2026-12-18T06:24:53+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "0e8625c4506c4079",
-   "title": "「当子」３人身清める 浅口の八幡神社 おわけ祭り前に献上式",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMzJiZllxZF9YTVFfY1FPWVNmT1BNS3U3NmNmVGpUSGVDNVAzQTQzTVM1dVM3SzcyNUkxQ3E1MnVHWnBWVl9MeXBDMlNsdjFKeVZYQjdvNU11TW53TlU2Q2xIN3pUSDZ1X2hDRDRENU13NGNlU19DYzdWS2FpTlVOZ1JGLTdCUQ?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "浅口市",
-   "pub": "2026-12-18T06:14:15+09:00",
    "event_date": ""
   },
   {
@@ -1209,16 +1226,6 @@
    "event_date": ""
   },
   {
-   "id": "1b63d296d8cfa6d0",
-   "title": "高梁市が県内初の「手話言語条例」制定し１０周年 手話劇祭で芽生える言語の意識【手話が語る福祉 岡山】",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMMEEwNlJfWnQ3Y3ZoX3hRU2I3em5FRUVzdzktSTdyMjVUT3JGN0JmcTlCM0k5RkRfdTZYZkpmRF9MbG1FMEJjbi1iT0NCRzRHNzZVbnk3ODFhTHFFdnpiR29xdlVIRTJmcWQwY1B2ODg4bVVpb2fSAXJBVV95cUxQYzQ2MzlLb2hXUnlKbXg0SThpLVdldHFOdjBXem81MlA1ek9FOFRfMFJIVzVqeEl0OFNVbTZ1R1d6UjNTVGRTZUlwUjJXY1hFS3M5WGl5X3lvOFJ3M0Q2MUtLbzNxODkwWHByS1UyN3ZiZnc?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "催し",
-   "region": "高梁市",
-   "pub": "2026-12-18T02:26:09+09:00",
-   "event_date": ""
-  },
-  {
    "id": "c9b090e98eb443df",
    "title": "岡山市で今年も開催！「Out of KidZania in おかやま」 ～小・中学生 ...",
    "url": "https://okayama.keizai.biz/release/705898/",
@@ -1236,7 +1243,9 @@
    "cat": "事件",
    "region": "総社市",
    "pub": "2026-12-17T22:23:47+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "f0c0fe67a9c691c6",
@@ -1246,7 +1255,8 @@
    "cat": "事故",
    "region": "県内・その他",
    "pub": "2026-12-17T20:31:00+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "d88c7b5d5bb79dcb",
@@ -1256,27 +1266,9 @@
    "cat": "催し",
    "region": "浅口市",
    "pub": "2026-12-17T19:20:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "0c783fabec5b4d2f",
-   "title": "全日本アマ将棋名人戦備中地区大会 Ａ級 高山さん（倉敷）優勝、一般戦Ｂ級は坪井さん（総社）",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JNlByOWxzZU16LWNOdjV6MlItRF9fR2xnazFYQ1laUS1TR0Zuc3pKWC0tSWJ2TElDYW53el91MTB5OTYxM0lXLURCQUE4eFZUcGNUdW5TWWZMT3l1NFk3dm0zM1lGd0VzbkM3SmNB?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "倉敷市",
-   "pub": "2026-12-17T18:48:02+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "fdc3d00c1ad7806b",
-   "title": "旭川・吉井川・高梁川流域２５年水質事故２６件 ５年ぶり増、種別「油類」１５件で最多",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sMW1CUGpvdTctRUNhVEU4aFpicUcyTzd3MWdjZG9HZGxoUDJpSnhzOHlyeVFwemhNbDRNbjZ2eVFOUy1wNEdkY0lqZ19ZOTlmZWc?oc=5",
-   "source": "山陽新聞",
-   "cat": "事故",
-   "region": "高梁市",
-   "pub": "2026-12-17T18:08:24+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "052736808c5b6035",
@@ -1286,7 +1278,8 @@
    "cat": "災害",
    "region": "浅口市",
    "pub": "2026-12-17T18:02:25+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "82a967ea0b1b1c52",
@@ -1296,7 +1289,9 @@
    "cat": "災害",
    "region": "浅口市",
    "pub": "2026-12-17T18:00:00+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "8c08c521cd3c1bfe",
@@ -1306,7 +1301,8 @@
    "cat": "災害",
    "region": "浅口市",
    "pub": "2026-12-17T17:45:01+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "755ca42b4d481101",
@@ -1316,7 +1312,8 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-17T17:22:37+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "cde5028c9800f5e9",
@@ -1326,7 +1323,8 @@
    "cat": "災害",
    "region": "浅口市",
    "pub": "2026-12-17T16:18:00+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "0a576e9bb381a8ad",
@@ -1336,7 +1334,8 @@
    "cat": "災害",
    "region": "浅口市",
    "pub": "2026-12-17T16:18:00+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "ceb25597962a49ef",
@@ -1426,7 +1425,8 @@
    "cat": "事件",
    "region": "岡山市",
    "pub": "2026-12-17T15:53:36+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "83b005ad4f671f05",
@@ -1436,17 +1436,8 @@
    "cat": "事件",
    "region": "岡山市",
    "pub": "2026-12-17T15:32:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "769c4b512d29254a",
-   "title": "火災被害の岡山・奉還町商店街 アーケード復旧へ地域の支援広がる",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zQ1FaRHpqUkFMbklTTkU2RWJMTU9BVW9TMUl6aS1NSTJfUjloSGotUWloY3hVU0h2TFJpVVJvTEdFQWNvWHpPa3psSi1wX0tNSHhpUjlNVXplVWotT0s5aGxnVkQ1ZWpz?oc=5",
-   "source": "山陽新聞",
-   "cat": "火災",
-   "region": "県内・その他",
-   "pub": "2026-12-17T15:19:34+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "202f2b715beb8cee",
@@ -1456,7 +1447,8 @@
    "cat": "催し",
    "region": "備前市",
    "pub": "2026-12-17T15:13:00+09:00",
-   "event_date": "2027-01-18"
+   "event_date": "2027-01-18",
+   "chk": "ok"
   },
   {
    "id": "26549a85fd8b9467",
@@ -1466,7 +1458,9 @@
    "cat": "催し",
    "region": "備前市",
    "pub": "2026-12-17T14:01:39+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "49aa991ab707f6e7",
@@ -1476,7 +1470,8 @@
    "cat": "事故",
    "region": "県内・その他",
    "pub": "2026-12-17T13:27:00+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "0ef22943c8734a95",
@@ -1486,7 +1481,9 @@
    "cat": "事故",
    "region": "赤磐市",
    "pub": "2026-12-17T12:22:58+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "b61119cb55af5b63",
@@ -1496,7 +1493,8 @@
    "cat": "災害",
    "region": "県内・その他",
    "pub": "2026-12-17T12:15:00+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "3fe95039b3e4686c",
@@ -1506,7 +1504,8 @@
    "cat": "催し",
    "region": "津山市",
    "pub": "2026-12-17T11:58:00+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "b9cca3a4b17f87b6",
@@ -1516,7 +1515,8 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-17T11:55:00+09:00",
-   "event_date": "2027-10-06"
+   "event_date": "2027-10-06",
+   "chk": "ok"
   },
   {
    "id": "22d8872740c07050",
@@ -1536,7 +1536,8 @@
    "cat": "災害",
    "region": "県内・その他",
    "pub": "2026-12-17T10:50:01+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "150a73bd98134885",
@@ -1546,7 +1547,9 @@
    "cat": "催し",
    "region": "総社市",
    "pub": "2026-12-17T10:50:00+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "01068c25b00a2b9d",
@@ -1556,7 +1559,8 @@
    "cat": "災害",
    "region": "倉敷市",
    "pub": "2026-12-17T10:36:32+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "01c52c5f60a2b8e2",
@@ -1566,7 +1570,8 @@
    "cat": "災害",
    "region": "倉敷市",
    "pub": "2026-12-17T10:36:00+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "c0709e6a78ee42e1",
@@ -1576,17 +1581,8 @@
    "cat": "催し",
    "region": "備前市",
    "pub": "2026-12-17T10:34:00+09:00",
-   "event_date": "2027-01-05"
-  },
-  {
-   "id": "2a84b30becf404b9",
-   "title": "赤磐・カフェドグラスギャラリー２０周年展 オーナー末藤さん「自己表現追う作家を後押し」",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qVzlwZF9ydXhZVUdLeEVORXJmVnFQZmsydEw2eW1hM05QRlphcUR5N1hHWk5odXhBR1lIYWNibHl1SW1iVTd2cmdyaUU1WnVRdWc?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "赤磐市",
-   "pub": "2026-12-17T10:33:37+09:00",
-   "event_date": ""
+   "event_date": "2027-01-05",
+   "chk": "ok"
   },
   {
    "id": "36e486cfc078d704",
@@ -1596,7 +1592,8 @@
    "cat": "事件",
    "region": "鏡野町",
    "pub": "2026-12-17T10:18:00+09:00",
-   "event_date": ""
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "d70f23b8cfadcc91",
@@ -3116,56 +3113,6 @@
    "cat": "催し",
    "region": "美作市",
    "pub": "2026-12-15T08:15:30+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "2a9a3b233edb7f39",
-   "title": "音楽ステージや人気グルメ 玉野・セトウチコンテンポラリー開幕",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Sb2ozRUg1ckVhQ2ZDazZ3OHVkbHd2SUVCYk4yWFdOWWFGMm5icW0xX3lFNFBTOTZURUFUQnlPSUNZblRqNFNXU2tzUi1VcV9OVmI4a25qal9IMkVKdVFwR2U5QnlEN3h6c2dIbF94NA?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "玉野市",
-   "pub": "2026-12-15T05:40:04+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "445327b5eef5db8d",
-   "title": "岡山県内で分電盤「点検商法」横行 相談急増１３６件 「火災になる」と不安あおり高額契約",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rM1hJR2FNSlpuWTZhVmU0M2FsYmpCNWF3N3kyUFFjb0ZGczBHNGxta091Rk5QXzRnazJlR3pQNEZkWXliY2RCLUhvRVNtU3RySVE?oc=5",
-   "source": "山陽新聞",
-   "cat": "火災",
-   "region": "県内・その他",
-   "pub": "2026-12-15T05:01:22+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "96a44f9f1e0f43a9",
-   "title": "岡山初開催！サンリオ公式アプリ「Omoide Badge（オモイデバッジ ...",
-   "url": "https://prtimes.jp/main/html/rd/p/000000656.000052428.html",
-   "source": "PR TIMES",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-15T01:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "e428486e8feffc6c",
-   "title": "タンチョウが正月の後楽園散策 1月1日から3日まで「初春祭」開催 ...",
-   "url": "https://www.fnn.jp/articles/-/1171769",
-   "source": "FNNプライムオンライン",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-15T01:00:00+09:00",
-   "event_date": "2027-01-01"
-  },
-  {
-   "id": "235d07c08b8d3c8f",
-   "title": "[ハレノワで開催]第9回 岡山子ども未来ミュージカル「ハロルド ...",
-   "url": "https://mainichi.jp/articles/20261215/pr2/00m/020/670000c",
-   "source": "毎日新聞デジタル",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-15T01:00:00+09:00",
    "event_date": ""
   }
  ]
