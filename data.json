@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-22T20:50:47.267601+09:00",
+ "updated": "2026-12-23T03:30:30.437195+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 693,
-   "adopted": 298,
-   "new": 61
+   "raw": 686,
+   "adopted": 299,
+   "new": 63
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 781,
-   "adopted": 62,
-   "new": 11
+   "raw": 785,
+   "adopted": 64,
+   "new": 9
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 52,
-   "adopted": 32,
-   "new": 22
+   "raw": 57,
+   "adopted": 34,
+   "new": 25
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -34,14 +34,14 @@
    "ng": 0,
    "raw": 100,
    "adopted": 26,
-   "new": 17
+   "new": 19
   },
   "岡山県(報道発表)": {
    "ok": 1,
    "ng": 0,
    "raw": 100,
    "adopted": 37,
-   "new": 17
+   "new": 16
   },
   "岡山市(緊急情報)": {
    "ok": 1,
@@ -176,19 +176,34 @@
   "ec0c09a2c7728c89": "2026-12-22",
   "511ed0d62ab440f1": "2026-12-22",
   "8057bc0d361e1a45": "2026-12-22",
-  "1ee3034d17868d29": "2026-12-22"
+  "1ee3034d17868d29": "2026-12-22",
+  "57989dca51a44e33": "2026-12-23",
+  "b531472c90ed2dc3": "2026-12-23",
+  "107f266aab56ebc7": "2026-12-23",
+  "a0131a46584672f1": "2026-12-23",
+  "eade65a2e838260c": "2026-12-23",
+  "c5f5093c95df3a2e": "2026-12-23",
+  "d93fbc9c54144e18": "2026-12-23",
+  "286aed10a0553ba9": "2026-12-23",
+  "3a64dadd61233a34": "2026-12-23",
+  "6f42936634b80df1": "2026-12-23",
+  "fa76a53235d71680": "2026-12-23",
+  "69dc53ba9273b8ce": "2026-12-23",
+  "d1885bc3a7ac21c3": "2026-12-23",
+  "a62470d82d903005": "2026-12-23",
+  "48f20709251eccb2": "2026-12-23"
  },
  "verify_report": {
-  "time": "2026-12-22T20:50:47.267601+09:00",
-  "tried": 33,
-  "ok": 10,
-  "old": 13,
-  "ng": 10,
+  "time": "2026-12-23T03:30:30.437195+09:00",
+  "tried": 28,
+  "ok": 5,
+  "old": 15,
+  "ng": 8,
   "reasons": {
-   "fetch:<HTTPError 403: 'Forbidden'>": 3,
+   "fetch:<HTTPError 403: 'Forbidden'>": 2,
+   "decoder:Failed to fetch data attributes from Google News.": 1,
    "nodate": 2,
-   "fetch:<HTTPError 404: 'Not Found'>": 4,
-   "decoder:Failed to fetch data attributes from Google News.": 1
+   "fetch:<HTTPError 404: 'Not Found'>": 3
   },
   "samples": [
    {
@@ -200,8 +215,8 @@
    {
     "title": "【岡山県最大級の移住イベント】県内22市町など31ブースが大阪に集結！「おかやま",
     "source": "岡山経済新聞",
-    "reason": "nodate",
-    "detail": "okayama.keizai.biz len=75932"
+    "reason": "decoder:Failed to fetch data attributes from Google News.",
+    "detail": ""
    },
    {
     "title": "岡山空港で着陸時の事故想定し大規模訓練 負傷者の救助など初動対応を確認",
@@ -210,34 +225,34 @@
     "detail": "newsdig.tbs.co.jp len=10039"
    },
    {
-    "title": "ハローキティ、日替わりイベント…杜の街で「オモイデ納め」初開催【岡山】",
+    "title": "真庭で事務所兼倉庫全焼【動画あり】",
+    "source": "山陽新聞",
+    "reason": "fetch:<HTTPError 404: 'Not Found'>",
+    "detail": "www.sanyonews.jp"
+   },
+   {
+    "title": "プリン大好き…岡山初開催「みんなが食べたいプリン総選挙」が１９日・２０日に開催【",
+    "source": "OHK岡山放送",
+    "reason": "fetch:<HTTPError 404: 'Not Found'>",
+    "detail": "www.ohk.co.jp"
+   },
+   {
+    "title": "プリン大好き…岡山初開催「みんなが食べたいプリン総選挙」が１９日・２０日に開催【",
+    "source": "Yahoo!ニュース",
+    "reason": "fetch:<HTTPError 404: 'Not Found'>",
+    "detail": "news.yahoo.co.jp"
+   },
+   {
+    "title": "SUPER GT 2026年 第1戦（開幕戦）岡山 イベント情報",
+    "source": "GAZOO Racing",
+    "reason": "nodate",
+    "detail": "toyotagazooracing.com len=25227"
+   },
+   {
+    "title": "男の子(11)が乗る自転車に軽四が衝突… 過失運転致傷の疑いで総社市の会社役員を",
     "source": "Excite エキサイト",
     "reason": "fetch:<HTTPError 403: 'Forbidden'>",
     "detail": "www.excite.co.jp"
-   },
-   {
-    "title": "女子野球選手と交流イベント…県内初「女子野球タウンマルシェ」が２０日開催【岡山】",
-    "source": "OHK岡山放送",
-    "reason": "fetch:<HTTPError 404: 'Not Found'>",
-    "detail": "www.ohk.co.jp"
-   },
-   {
-    "title": "女子野球選手と交流イベント…県内初「女子野球タウンマルシェ」が２０日開催【岡山】",
-    "source": "Yahoo!ニュース",
-    "reason": "fetch:<HTTPError 404: 'Not Found'>",
-    "detail": "news.yahoo.co.jp"
-   },
-   {
-    "title": "プリン大好き…岡山初開催「みんなが食べたいプリン総選挙」が１９日・２０日に開催【",
-    "source": "OHK岡山放送",
-    "reason": "fetch:<HTTPError 404: 'Not Found'>",
-    "detail": "www.ohk.co.jp"
-   },
-   {
-    "title": "プリン大好き…岡山初開催「みんなが食べたいプリン総選挙」が１９日・２０日に開催【",
-    "source": "Yahoo!ニュース",
-    "reason": "fetch:<HTTPError 404: 'Not Found'>",
-    "detail": "news.yahoo.co.jp"
    }
   ],
   "fixed": 0
@@ -286,7 +301,17 @@
    "pub": "2026-12-22T18:56:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
+  },
+  {
+   "id": "a13eb659c1ab5a6c",
+   "title": "岡山大学、AIエージェント実践セミナーを開催",
+   "url": "https://news.dellows.jp/1803201/",
+   "source": "news.dellows.jp",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-22T18:46:00+09:00",
+   "event_date": ""
   },
   {
    "id": "bd20f523fb63fa88",
@@ -373,7 +398,7 @@
    "pub": "2026-12-22T14:55:45+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "3064a2a4472dd42c",
@@ -434,6 +459,17 @@
    "title": "保護したシャム猫を“私設秘書官”に任命へ！岡山・総社市の片岡聡一市長、飼い主宣言に続き新たな役割→顔にスリスリ懐く姿にSNSほっこり「尊い」「ネコも市長もかわいい」",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JWjBMNkpxMXBGcG02ei1jRW1DM21nMkswYW9wdXdRd2tUVzE4eV9yR2hVaC1Gb3dPMDgxRjVDTW56Nkt6VF9halRJVDNLYnZBVWJLMm5Ma3FDRFA3ME1qTkJWMXlvRHplUTgxQXJn?oc=5",
    "source": "au Webポータル",
+   "cat": "事件",
+   "region": "総社市",
+   "pub": "2026-12-22T08:30:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "19fb3291b10959e9",
+   "title": "【画像】保護したシャム猫を“私設秘書官”に任命へ！岡山・総社市の片岡聡一市長、飼い主宣言に続き新たな役割→顔にスリスリ懐く姿にSNSほっこり「尊い」「ネコも市長もかわいい」",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mSWVOMzhjbnhkRXdXazNQV09vUk9JQkY5VGpLT0swRFlNWFM5OFlCemdXc1Q5SGR6U0RUWUIwbFVYT01IcXZzeWV6Y3JRVW9mQW1vYmVBUXhfZjNpdlYxSU5JQVlIYTRKdlppYXhPTzZTSFRqTE1SdnIwNF8?oc=5",
+   "source": "ライブドアニュース",
    "cat": "事件",
    "region": "総社市",
    "pub": "2026-12-22T08:30:00+09:00",
@@ -598,6 +634,17 @@
    "event_date": ""
   },
   {
+   "id": "1e7f523cd5bde0dc",
+   "title": "「つきたておいしい」津山高専の留学生が餅つき体験 地元大学生も初参加【岡山】（RSK山陽放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YR2VFVkxpaFFfRmxjdUdGS010ajN6Rlowbk5YQ2RzaWxtVFhGWFE4RlYwMkwzcDZHTG4zWS1rZUlVa3NTc3JnemMweUg4ZlUyeGhfc3lnaGFBeFRNcmVFbjduaDhjZDB4QUVyckE3aVd0c2hrb2F2T0lqOTFCbWs?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "催し",
+   "region": "津山市",
+   "pub": "2026-12-21T15:00:34+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "8ae0502b492d9b0d",
    "title": "「つきたておいしい」津山高専の留学生が餅つき体験 地元大学生も初参加【岡山】",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xLUpqWmVSTlZvOXkwaHR3dDE2QmpzZjlQY1EwUmcwYjNjdVRWZE4yMnFTOE1wdlV0Wm9pV1ozTTJhODNzTGJ6NFh1Ykp0WXlXcktLU1VvUVFwODVaU2QyQWNmTlZqNGhoRzhpX0pn?oc=5",
@@ -620,6 +667,17 @@
    "event_date": "",
    "chk": "ng",
    "chk_n": 3
+  },
+  {
+   "id": "e79f4bb0da94a7d7",
+   "title": "柔道の世界大会で団体戦優勝 環太平洋大学・前田凛選手に岡山県スポーツ特別顕賞授与",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLSFM1akVlUE85QlJ2cEl0QlVOcm9YU2d0TzI4UFlvN20yVzNKcTNBNGVGT3ZpTXBzeWJZYmJYTEZibU9vQlVhS3RsaFJTSkxyMG05dWpEdGpXNGkzNVRtTExMOF95MmFkaGxCSGhR?oc=5",
+   "source": "au Webポータル",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-21T13:30:00+09:00",
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "c1cca840578e9856",
@@ -751,6 +809,17 @@
    "cat": "催し",
    "region": "岡山市",
    "pub": "2026-12-20T18:29:01+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "46fcefefed29ccbf",
+   "title": "山陽女子ロードレース大会 天満屋グループの西村美月選手が３位入賞 自己ベスト更新【岡山・岡山市】",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tUXVIM1otdWhiU3pYNmo0b0Jrb29JQlhyNUpfRlQxdzluQ2pIQVVuNzM3aW02UVJjaThVTU10SFBSVnJJTndmbnE3OUV4WDMxNDNRRUtxN2U0dWU4?oc=5",
+   "source": "OHK岡山放送",
+   "cat": "催し",
+   "region": "岡山市",
+   "pub": "2026-12-20T18:21:01+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -1269,6 +1338,17 @@
    "chk": "ok"
   },
   {
+   "id": "2148d526dc5b2919",
+   "title": "側溝の蓋「グレーチング」の盗難 鏡野町で相次ぐ 「転売目的か」紅葉の名所でも被害【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tUFozLWxaY1UwdTM2V2ljUk5xRkJESFZMS2dxM1pfRTBNX3N6ZnJVQ3U1S2pSRDhkR213eHBJc0plVE5DZC1kUk9iYkRvb1VUbGx2SWpoQXNtSDdrZFpORERDMA?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "事件",
+   "region": "鏡野町",
+   "pub": "2026-12-18T18:00:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "96e5dab07d94155b",
    "title": "【速報】笠岡市で横断歩道横断中の男性が軽自動車と接触し意識不明の重体 車運転の女を現行犯逮捕【岡山】",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10MTBXUXB0bXp4aHF5WHRraExTaHdOWnU2TjBzSlFuRXR6cUFZRDF4OW1HV25MdnhRdjF0Ym5mV3BlSjdyamJuM3N4REV4U0JmMmpwWGI4QkdyZGRBcEx5S29XN0k2N1QwczNIYtIBckFVX3lxTE1ONEx3cGw3Nlg1ZXBmOGRVdnlrMHUxazZGRHBhcmhXZ3pyd3pRcUE1dWJjRVY3WjB1NEFxdGFEMzUwcXl6QWE4MzRCZ2JuMWJ0WXJycjV5dllRc1hvZUlKTGRuRWN2b0NSUVlTZW9FcU9pZw?oc=5",
@@ -1752,7 +1832,7 @@
    "pub": "2026-12-17T15:34:37+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "83b005ad4f671f05",
@@ -2390,6 +2470,18 @@
    "chk": "ok"
   },
   {
+   "id": "8f2243899c61bbca",
+   "title": "真庭で事務所兼倉庫全焼【動画あり】",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuckg2a1E0Q3pROTAtaEEwYXo5eWlNdDNFREk5bmZzS2xUVXhtd0hVdUZyaTd6bHU1NjkwNVViZzREcUFzUFItMEtnU3UxVC1fN0pwZUpxQ3VqcGNweWQyOFpzLU1rLVE?oc=5",
+   "source": "山陽新聞",
+   "cat": "火災",
+   "region": "真庭市",
+   "pub": "2026-12-16T17:00:00+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
+  },
+  {
    "id": "060c4fee06166dcb",
    "title": "12月23～27日まで「サン宝石フェア」イオンモール倉敷で期間限定開催！",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUb3Q1a185WXg1Mmp0enc0TVAta1F5Q1FyaG5HdTNmd0NzYUlmbU0xZzhHdVJ6VS02NHI3cER1MkdoXzJlSG83aS1SeDIzOG1ZaFR5S2ZPc05tT05LcHdGQ202SFlNZGs?oc=5",
@@ -2543,7 +2635,7 @@
    "pub": "2026-12-16T12:55:01+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "ae8293fe602293d1",
@@ -2555,7 +2647,7 @@
    "pub": "2026-12-16T12:54:01+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "3270ab755a005b20",
@@ -2567,7 +2659,7 @@
    "pub": "2026-12-16T12:38:53+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "3b6d484eb78d18be",
@@ -2665,7 +2757,7 @@
    "pub": "2026-12-16T09:12:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "573520b51f255eae",
@@ -2753,49 +2845,6 @@
    "region": "県内・その他",
    "pub": "2026-12-16T04:56:00+09:00",
    "event_date": ""
-  },
-  {
-   "id": "a0d4a0e1c873f4b7",
-   "title": "積雪期待「スキー無事故を」 蒜山高原で安全祈願祭 ／岡山",
-   "url": "https://mainichi.jp/articles/20261216/ddl/k33/040/249000c",
-   "source": "毎日新聞デジタル",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-16T01:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "78f8dfa082c77442",
-   "title": "車いすの夫婦が乗用車にはねられる 夫（77）の車いすを押す妻（72）が死亡 運転手の男を現行犯逮捕 岡山市の市道",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yZ0xITFd0ckdzajY5aVdtRG16endQemZlZUo4bUpQWGl3TWtJT1VTdkpRTGN3YUZJWVdGV0k0U05GLWFhVDBFX2stbUNLdXU3S3Q5SWxmS0gxZm1heWZOYVUyNzh5N1RHMk9VNEVUd9IBdEFVX3lxTE5DbTNJZnVFNmVyRTlIWXY5VVlaWFluYkl5djY3ZmRIWXZTLTA4dU9QX2NWMktuZVY0RHhfdjk1c0FyUXNHUDRtRHZTUkZ3bHZqUjdGZ0RteXhLaHFPXy1RaTVjVElWVk1iX2xyN1cyaVdITHBM?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "事故",
-   "region": "岡山市",
-   "pub": "2026-12-15T23:48:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "35e9b56e24a46000",
-   "title": "夫婦はねられ死傷、岡山南署 容疑で車の男性逮捕 事故直前に別の事故起こし「気が動転」（山陽新聞デジタル）",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2pEb3J4aENSNFdqLVVzX1Q2N3p5QjRLUGdYa1ktdFlNeG9ueFJXTWNzX09BT3VUdXFTTHB4VmRrMWJjY3d0d1dBSUxHYU5QSzQ1LTZNSlcyZFIteXRJUXF1VFpMOWVlTm93VHRhQkFaNWoyZEJ4TGRVT0c3X3VnS1BzTFNzMUlMZXNKWEt3?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-15T21:15:22+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "a61ccc2166a62ec7",
-   "title": "車いすを押していた女性はねられ死亡 岡山南署",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ObVI4YVpGc1VJT282S1hNSUVTWUFHT0c1UkhlVkVQLXFQX2x1UE83cjMtZTJ5SG1YcnBOY3dUaXN2UlRaZ09KV1Y1WmphWjdqS19BamRiTkg2M2JTMWJwMzJBNjFlRHZi?oc=5",
-   "source": "山陽新聞",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-15T21:07:00+09:00",
-   "event_date": "",
-   "chk": "ok"
   }
  ]
 }
