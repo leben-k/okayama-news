@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-24T03:07:32.357167+09:00",
+ "updated": "2026-12-24T07:24:10.142583+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 698,
-   "adopted": 282,
-   "new": 63
+   "raw": 711,
+   "adopted": 285,
+   "new": 61
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 784,
-   "adopted": 63,
+   "raw": 789,
+   "adopted": 65,
    "new": 8
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 53,
+   "raw": 57,
    "adopted": 33,
-   "new": 21
+   "new": 23
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -67,8 +67,8 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 3,
-   "adopted": 3,
+   "raw": 5,
+   "adopted": 5,
    "new": 0
   }
  },
@@ -222,13 +222,19 @@
   "50870cb1398a4846": "2026-12-24",
   "f70b1cc8413baa13": "2026-12-24",
   "3401ae94bad86230": "2026-12-24",
-  "c191af9c66506561": "2026-12-24"
+  "c191af9c66506561": "2026-12-24",
+  "8871d83884ac9c7d": "2026-12-24",
+  "e3dce52e6e6ce509": "2026-12-24",
+  "9d1044fa1007f2e2": "2026-12-24",
+  "a8a47f823fef23b5": "2026-12-24",
+  "c598e2a5510ea701": "2026-12-24",
+  "394831682a530bc4": "2026-12-24"
  },
  "verify_report": {
-  "time": "2026-12-24T03:07:32.357167+09:00",
-  "tried": 16,
-  "ok": 5,
-  "old": 9,
+  "time": "2026-12-24T07:24:10.142583+09:00",
+  "tried": 12,
+  "ok": 4,
+  "old": 6,
   "ng": 2,
   "reasons": {
    "fetch:<HTTPError 403: 'Forbidden'>": 1,
@@ -248,7 +254,7 @@
     "detail": "www.sanyonews.jp"
    }
   ],
-  "fixed": 1
+  "fixed": 0
  },
  "items": [
   {
@@ -272,7 +278,7 @@
    "pub": "2026-12-23T22:24:09+09:00",
    "event_date": "2026-12-26",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "f0f7c167947ce86d",
@@ -326,6 +332,17 @@
    "cat": "火災",
    "region": "岡山市",
    "pub": "2026-12-23T18:00:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "ea029a6aef625505",
+   "title": "旧遷喬尋常小学校で年越しカウントダウンイベント 岡山・真庭市（KSB瀬戸内海放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XcE9RSkpwZ3NhNFBJRFJvOF81aUUwR0M4OWg5ZWNNUy1uVjVPSzdZTVZMb0xkR01IXzZVMEtGYmtjS24tY0J5VzZzeFk4M29mUF9kMlRrSUhmcmZFODVjdExyRnptMVZqZjlGU3pzTGswSll1WGlTZmVhWjdqeWc?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "催し",
+   "region": "真庭市",
+   "pub": "2026-12-23T17:58:29+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -443,6 +460,17 @@
    "region": "倉敷市",
    "pub": "2026-12-23T16:00:00+09:00",
    "event_date": "2026-12-27",
+   "chk": "ok"
+  },
+  {
+   "id": "0e4241d4baf82563",
+   "title": "【画像】バレンタインデーに岡山県が婚活イベント開催 参加者募集",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QclIxbWJvZTBHcWU3Nk5CLXA0VXVNa19wZkRpeXJWbDlLaEpVQkh2TjlVOEI5cFR2dU9ucU01dDVabkgwWW9ob2dIaVZXM3NIY1k1ZC1TOTFkWDVXVXE3NDFGbENrQV9nVEsyVXMxZlJ6TFpIQ3R2MTVlQ0U?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-23T15:42:24+09:00",
+   "event_date": "",
    "chk": "ok"
   },
   {
@@ -966,6 +994,17 @@
    "chk": "ok"
   },
   {
+   "id": "3e20264f2c0b776d",
+   "title": "「真庭書道展」創設 地元書家ら ユネスコ無形文化遺産登録記念 2月末まで自由課題、手紙作品公募",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLTEJZT0tteGZmRUdybjdvQjRUdkoyVDVvT0hxbkRNYzZSMkhDOHFzZkZjN25hX1o3SGhSN2c4a3JKV3JNNzg2NTRyT3NXNUNscm01NS04bEppVG9NSDRGU0Y3OGtJUGV1YUgyNVpB?oc=5",
+   "source": "au Webポータル",
+   "cat": "催し",
+   "region": "真庭市",
+   "pub": "2026-12-22T06:01:31+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "84685e2193737462",
    "title": "岡山県主催の移住イベント、大阪で1月16日開催",
    "url": "https://news.dellows.jp/1792200/",
@@ -1401,17 +1440,6 @@
    "chk": "ok"
   },
   {
-   "id": "3daf442474ef383e",
-   "title": "歩行者転倒させ、けが負わす 笠岡 容疑で軽乗用車の女逮捕",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96eXhYRkJVNG5JYjBuVUhhZXVEb010T1BuT0twLTk1OXhIZEFBTEtScENVWF9NZFVKU1h4VGprejI1X0RiUW4yVTZ2X203QmNOS0RWNnhzb0YzWDJiaC1EX2NXeFVPQ1E?oc=5",
-   "source": "山陽新聞",
-   "cat": "事件",
-   "region": "笠岡市",
-   "pub": "2026-12-18T19:56:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
    "id": "4468875c6a2ad11f",
    "title": "総社市長・片岡聡一氏、保護したシャム猫を「私設秘書官」に任命へ 里親募集から一転した理由と、公務員の秘書との違い",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14bHA5M1FLdmNaMGI3dWI1aWlIZXl0NjRvYW5ya0lfQTVaeFRhM1hOWTJrLVBmWmhhRHlTZjlzME1OcHR3Mk1fME9VSng4THZxMm5rT3V3TVhIa0MyTXV2MzJZSUlWWjZXWTJFUVFNMjdTclE?oc=5",
@@ -1644,7 +1672,7 @@
    "pub": "2026-12-19T08:23:35+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "5e74fe111cdf5626",
@@ -1794,6 +1822,17 @@
    "chk": "ok"
   },
   {
+   "id": "3daf442474ef383e",
+   "title": "歩行者転倒させ、けが負わす 笠岡 容疑で軽乗用車の女逮捕",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96eXhYRkJVNG5JYjBuVUhhZXVEb010T1BuT0twLTk1OXhIZEFBTEtScENVWF9NZFVKU1h4VGprejI1X0RiUW4yVTZ2X203QmNOS0RWNnhzb0YzWDJiaC1EX2NXeFVPQ1E?oc=5",
+   "source": "山陽新聞",
+   "cat": "事件",
+   "region": "笠岡市",
+   "pub": "2026-12-18T19:56:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "9f75e2448c12151b",
    "title": "警察署の建物やパトカーに生卵を投げつけ…敷地内や周辺には10個入りの卵パックが6つ 無職の女（46）と中学生2人を逮捕 【岡山・津山市】（RSK山陽放送）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zem9aNkJKLXYwb2R0dm5CNkpkdHdzQVAxNGNIWThoX1ppMllIME9JUklIQVNYSVdSZVRPM09qTi1PcDk1TnVNd1lYbW5xOTk5c1IyYk93aVZ4a2FyLUFFa3g4SmRSM21kdEFxRVVqcFpnSXR1VWNacWhEcE5CRGs?oc=5",
@@ -1846,6 +1885,17 @@
    "cat": "事件",
    "region": "津山市",
    "pub": "2026-12-18T18:35:53+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "531a577be53c7d7e",
+   "title": "「市長が一番マッチングしてて草」保護したシャム猫の里親を募集する岡山・総社市長がメロメロ→顔にスリスリ懐く姿に世界中からツッコミ殺到",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iak91THZNc190T2J0cGcxRUJLdjR5OUoxYmYtaDFoMUJNbTRaMjRWNzFoS2trODZMRTNxa1A0c0xPME8tdXk1aFI2dmRLWGR5YkFyemJRWXI2b29oMG5odERxeUlHM3A4eDVwY29B?oc=5",
+   "source": "au Webポータル",
+   "cat": "事件",
+   "region": "総社市",
+   "pub": "2026-12-18T18:29:00+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -2609,46 +2659,6 @@
    "cat": "事故",
    "region": "県内・その他",
    "pub": "2026-12-17T07:31:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "351ad2125ef365c0",
-   "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】南部では、強風に注意してください。岡山県では、高波に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-17T04:58:16+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "61962a1948b27506",
-   "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】南部では、強風に注意してください。岡山県では、高波に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-17T04:58:16+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "d3952c83587bc119",
-   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（暴風）「【岡山県暴風（雪）警報・注意報】南部では、強風に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-17T04:13:23+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "e7efc9fdceba8855",
-   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（波浪）「【岡山県波浪警報・注意報】南部では、高波に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-17T04:13:23+09:00",
    "event_date": ""
   }
  ]
