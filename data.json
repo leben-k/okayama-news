@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-23T19:56:10.853306+09:00",
+ "updated": "2026-12-24T03:07:32.357167+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 678,
-   "adopted": 278,
-   "new": 71
+   "raw": 698,
+   "adopted": 282,
+   "new": 63
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 777,
-   "adopted": 66,
-   "new": 11
+   "raw": 784,
+   "adopted": 63,
+   "new": 8
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 56,
-   "adopted": 34,
-   "new": 24
+   "raw": 53,
+   "adopted": 33,
+   "new": 21
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -41,7 +41,7 @@
    "ng": 0,
    "raw": 100,
    "adopted": 39,
-   "new": 17
+   "new": 15
   },
   "岡山市(緊急情報)": {
    "ok": 1,
@@ -213,19 +213,78 @@
   "6198130ce2957654": "2026-12-23",
   "f5c9a94ffffa527c": "2026-12-23",
   "bc8ba25d1a97b67c": "2026-12-23",
-  "a4f472fd18d119fa": "2026-12-23"
+  "a4f472fd18d119fa": "2026-12-23",
+  "603b53a8e6fc9d09": "2026-12-24",
+  "9f112a5a975bfb40": "2026-12-24",
+  "73b63f964a420978": "2026-12-24",
+  "9b59ae881853cbfa": "2026-12-24",
+  "ebb31727e5f9933a": "2026-12-24",
+  "50870cb1398a4846": "2026-12-24",
+  "f70b1cc8413baa13": "2026-12-24",
+  "3401ae94bad86230": "2026-12-24",
+  "c191af9c66506561": "2026-12-24"
  },
  "verify_report": {
-  "time": "2026-12-23T19:56:10.853306+09:00",
-  "tried": 33,
-  "ok": 18,
-  "old": 15,
-  "ng": 0,
-  "reasons": {},
-  "samples": [],
-  "fixed": 0
+  "time": "2026-12-24T03:07:32.357167+09:00",
+  "tried": 16,
+  "ok": 5,
+  "old": 9,
+  "ng": 2,
+  "reasons": {
+   "fetch:<HTTPError 403: 'Forbidden'>": 1,
+   "fetch:<HTTPError 404: 'Not Found'>": 1
+  },
+  "samples": [
+   {
+    "title": "2026年12月26日(土)～12月27日（日）岡山週末イベントスケジュール",
+    "source": "岡山おにさんぽ",
+    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
+    "detail": "onisanpo.com"
+   },
+   {
+    "title": "真庭で事務所兼倉庫全焼【動画あり】",
+    "source": "山陽新聞",
+    "reason": "fetch:<HTTPError 404: 'Not Found'>",
+    "detail": "www.sanyonews.jp"
+   }
+  ],
+  "fixed": 1
  },
  "items": [
+  {
+   "id": "24755be2760bbf53",
+   "title": "【画像】女性のスカートの中を盗撮しようとした岡山市の男性職員(20代)を停職6カ月 11月に逮捕",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53R2JSWllnWm9VTDNiaFZHRDVqX0huRFltOEVVbUR4TG9hLUhzaktpSlRpMVpoekdZb0VsSHNmUmFHUUlaSWFXNmdfOTIxTkQ2dDlMeFlNNnJSVnNXZmFqUFozQ05TMlkwQ3YyOEhkanV6NEstMDRXcUpaU0w?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "事件",
+   "region": "岡山市",
+   "pub": "2026-12-23T22:32:22+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "a3338768dd3cb0cb",
+   "title": "2026年12月26日(土)～12月27日（日）岡山週末イベントスケジュール",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4zLXBNQnNuZ1EwMXRlUDRLOXZ1WE9HeF9UN2prc3J0QWhCUlNVZVBxZlJDTjBPRjV0ck1qVGZVN3hZVjVoMlpldGdB?oc=5",
+   "source": "岡山おにさんぽ",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-23T22:24:09+09:00",
+   "event_date": "2026-12-26",
+   "chk": "ng",
+   "chk_n": 1
+  },
+  {
+   "id": "f0f7c167947ce86d",
+   "title": "岡山市南区泉田で「煙が出ている」と通報 消防車13台が出動もその後「非火災」と判明（23日午後8時6分）【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTRVl6b2ZUam9WSWx1Rlc1LURoMm9ya1ZRemF3UnJuMElPVF9HRW5FSFpnTnZvN2MyTkhHUElyNklJNmM5UjlmbzVEOFNsRzBrZ2g4c3k0V3BfTC11MGx1c2NuS2pyUElwOEN4OFFjWV9SU3JGTFlhTHRYeE5IODQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "火災",
+   "region": "岡山市",
+   "pub": "2026-12-23T19:32:12+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
   {
    "id": "a244a9997964da70",
    "title": "１１月に盗撮未遂容疑で現行犯逮捕…岡山市職員を停職6か月の懲戒処分（2026年12月23日掲載）｜RNC NEWS NNN",
@@ -280,6 +339,16 @@
    "pub": "2026-12-23T17:58:00+09:00",
    "event_date": "",
    "chk": "ok"
+  },
+  {
+   "id": "41df9ef8142d2ac9",
+   "title": "岡山大学のOLIVE、中高生の研究交流イベントに参加",
+   "url": "https://news.dellows.jp/1825696/",
+   "source": "news.dellows.jp",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-23T17:00:00+09:00",
+   "event_date": ""
   },
   {
    "id": "5d60157949875341",
@@ -366,14 +435,14 @@
    "event_date": ""
   },
   {
-   "id": "4344750ff60db878",
-   "title": "バレンタインデーに岡山県が婚活イベント開催 参加者募集 (2026年12月23日掲載)",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uNnB0S3pYdjBuWnRHQi1XQmdnNU5NWUczelRjbDA5ZlBLM0RwOVh1WE4tVTNvVERobDh6XzlKUzFsbDRyY1N0VVVFX2JBWWxXTElqYUNzZWJmY3VWdXc?oc=5",
-   "source": "ライブドアニュース",
+   "id": "c6085e2d675d7847",
+   "title": "「平和のために描く」四國五郎さんの絵画展 倉敷市立美術館で12月27日まで【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EM3pFZFdaclpMaC1EMzhwNjRuZ0owZDRwZmZ3NldTTkFjODdveXNPb1RfdFZFVDdXZkdadmhVZVBsSUZ6NUlEcmsxUzRJV2JIQTdYbWF0dDJILWVZdmpqX244ZG9lWmM?oc=5",
+   "source": "TBS NEWS DIG",
    "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-23T15:02:24+09:00",
-   "event_date": "2026-12-23",
+   "region": "倉敷市",
+   "pub": "2026-12-23T16:00:00+09:00",
+   "event_date": "2026-12-27",
    "chk": "ok"
   },
   {
@@ -416,6 +485,17 @@
    "cat": "事件",
    "region": "岡山市",
    "pub": "2026-12-23T14:11:14+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "83e906131144ffc2",
+   "title": "女性のスカートの中を盗撮しようとした岡山市の男性職員(20代)を停職6カ月 11月に逮捕",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85UmRJaE5CeGZ6S1lsVVRkeTltNkZLd2U5U2RtQks5Slk3aFhlYkN1TTJvMFlvR3Zmb0F6M0gwZ1VTX2hVeFNxdnVLQU5vTHFl?oc=5",
+   "source": "KSBニュース",
+   "cat": "事件",
+   "region": "岡山市",
+   "pub": "2026-12-23T14:11:00+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -1321,6 +1401,17 @@
    "chk": "ok"
   },
   {
+   "id": "3daf442474ef383e",
+   "title": "歩行者転倒させ、けが負わす 笠岡 容疑で軽乗用車の女逮捕",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96eXhYRkJVNG5JYjBuVUhhZXVEb010T1BuT0twLTk1OXhIZEFBTEtScENVWF9NZFVKU1h4VGprejI1X0RiUW4yVTZ2X203QmNOS0RWNnhzb0YzWDJiaC1EX2NXeFVPQ1E?oc=5",
+   "source": "山陽新聞",
+   "cat": "事件",
+   "region": "笠岡市",
+   "pub": "2026-12-18T19:56:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "4468875c6a2ad11f",
    "title": "総社市長・片岡聡一氏、保護したシャム猫を「私設秘書官」に任命へ 里親募集から一転した理由と、公務員の秘書との違い",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14bHA5M1FLdmNaMGI3dWI1aWlIZXl0NjRvYW5ya0lfQTVaeFRhM1hOWTJrLVBmWmhhRHlTZjlzME1OcHR3Mk1fME9VSng4THZxMm5rT3V3TVhIa0MyTXV2MzJZSUlWWjZXWTJFUVFNMjdTclE?oc=5",
@@ -1542,6 +1633,18 @@
    "pub": "2026-12-19T09:35:40+09:00",
    "event_date": "",
    "chk": "ok"
+  },
+  {
+   "id": "34d102348159d49f",
+   "title": "真庭で事務所兼倉庫全焼【動画あり】",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9COHNYN05pMmY3Nll0VGlNQXJPYzlwSlRuOGl5REoxbzJ6MXBkQ0NSODRaSGIyMmp1VHprd1JYR0NramxYdVh1ZklvaXJENlFhbUR1M0dlc21KRjhoeDZhWDhFcm5wcE5kZmFFUTB2T0VxQ2dnZGdz?oc=5",
+   "source": "山陽新聞",
+   "cat": "火災",
+   "region": "真庭市",
+   "pub": "2026-12-19T08:23:35+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "5e74fe111cdf5626",
@@ -2547,61 +2650,6 @@
    "region": "県内・その他",
    "pub": "2026-12-17T04:13:23+09:00",
    "event_date": ""
-  },
-  {
-   "id": "27d493f1de63892a",
-   "title": "岡山理科大学今治キャンパスで女子中高生向けSTEM体験プログラムを ...",
-   "url": "https://www.j-cast.com/news/provider/atPress_news/659896",
-   "source": "J-CAST ニュース",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-17T01:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "16726e9e53f33ba0",
-   "title": "倉敷センター街商店街広場でコンサート19日 学生やアイドルグループ クリスマスメドレー",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10RF9mY29RUWdvTlBNaEJSQTQ0ZTQtRUh2aXpwMzlmQkNRT1M4NDFEaVI0c0ZLcHBwSTF1QnlTOERJcEh4TTBqaXgxWlNDRk1XWVJxbEhIaHpGdjBMRTFGVEpySGhGc2Y4UTNmQ1U4U29TdzdSUWc?oc=5",
-   "source": "Excite エキサイト",
-   "cat": "催し",
-   "region": "倉敷市",
-   "pub": "2026-12-16T22:40:00+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "2280c15589950246",
-   "title": "岡山県赤磐市の用水路に男性転落、死亡（山陽新聞デジタル）",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc1VPX3Y0TmlhTHVZR0Z5b3psWXMyMmR6ckZ6SkxNY0ZsNmhwa05udkhiaEl4RW9UekJyZ1NCUW9LSDV1SG5ndW1LaW55bGVPbkRMbzlYU1lfUUxpam9XQWt0VXN2TWZSM29Obk45T3dNcll0Y2RvMU1janZzeXJyTzk0ZHE2OFBRRHFqR1JB?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "事故",
-   "region": "赤磐市",
-   "pub": "2026-12-16T22:37:52+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "5f757c23311664bf",
-   "title": "用水路に男性転落、死亡 赤磐署",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCbE40WDc2YUl6czBVNlNPYkVCTkxZZFdmQnlZdTBzdzNGU3hQY0NhTjhCYXE5SWx2RFhHQkxKTVczVUt3Ty1VQUhhLVNFc3gtUXhWZkZycWpRd2h0Q2FYNVBlbm0?oc=5",
-   "source": "山陽新聞",
-   "cat": "事故",
-   "region": "赤磐市",
-   "pub": "2026-12-16T22:35:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "d00d1cb2667def7a",
-   "title": "倉敷センター街商店街広場で19日にコンサート 学生やアイドルグループがクリスマスメドレー",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqaDQzQUNXeUdwNnRCbm9sWGczMTVXWW1yYmNCaUtEcGVZZXFKZ3RrUHZXTlBISUNaVVVVODhNNlBrUkl0c0FycTdYZ20xbU8tM0hLbEFsMVNKanFWbmRUNG1XSjRkNF9McDI5ckVn?oc=5",
-   "source": "au Webポータル",
-   "cat": "催し",
-   "region": "倉敷市",
-   "pub": "2026-12-16T22:27:25+09:00",
-   "event_date": "",
-   "chk": "ok"
   }
  ]
 }
