@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-23T08:29:55.252836+09:00",
+ "updated": "2026-12-23T12:36:47.737199+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 704,
-   "adopted": 298,
-   "new": 57
+   "raw": 682,
+   "adopted": 281,
+   "new": 63
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 787,
-   "adopted": 64,
-   "new": 9
+   "raw": 784,
+   "adopted": 65,
+   "new": 10
   },
   "Bingニュース": {
-   "ok": 20,
-   "ng": 2,
-   "raw": 58,
-   "adopted": 32,
-   "new": 22
+   "ok": 22,
+   "ng": 0,
+   "raw": 54,
+   "adopted": 27,
+   "new": 21
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -33,7 +33,7 @@
    "ok": 1,
    "ng": 0,
    "raw": 100,
-   "adopted": 26,
+   "adopted": 27,
    "new": 19
   },
   "岡山県(報道発表)": {
@@ -67,8 +67,8 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 2,
-   "adopted": 2,
+   "raw": 5,
+   "adopted": 5,
    "new": 0
   }
  },
@@ -194,45 +194,22 @@
   "48f20709251eccb2": "2026-12-23",
   "712c518e5d51b9dc": "2026-12-23",
   "93b6773036d1df68": "2026-12-23",
-  "f986dea2a465eb96": "2026-12-23"
+  "f986dea2a465eb96": "2026-12-23",
+  "d27e010ae051b30b": "2026-12-23",
+  "05e9eccf48787652": "2026-12-23",
+  "fd3e02e815272c47": "2026-12-23",
+  "45cc8516440d94c0": "2026-12-23"
  },
  "verify_report": {
-  "time": "2026-12-23T08:29:55.252836+09:00",
-  "tried": 10,
-  "ok": 2,
-  "old": 3,
-  "ng": 5,
+  "time": "2026-12-23T12:36:47.737199+09:00",
+  "tried": 18,
+  "ok": 13,
+  "old": 4,
+  "ng": 1,
   "reasons": {
-   "decoder:Failed to fetch data attributes from Google News.": 1,
-   "fetch:<HTTPError 403: 'Forbidden'>": 1,
-   "nodate": 2,
    "fetch:<HTTPError 404: 'Not Found'>": 1
   },
   "samples": [
-   {
-    "title": "【画像】火災で休業のスーパーが一時的に営業再開 応急復旧して20日ぶりの開店 岡",
-    "source": "ライブドアニュース",
-    "reason": "decoder:Failed to fetch data attributes from Google News.",
-    "detail": ""
-   },
-   {
-    "title": "火災で休業のスーパーが一時的に営業再開 応急復旧して20日ぶりの開店 岡山市",
-    "source": "Excite エキサイト",
-    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
-    "detail": "www.excite.co.jp"
-   },
-   {
-    "title": "【岡山県最大級の移住イベント】県内22市町など31ブースが大阪に集結！「おかやま",
-    "source": "岡山経済新聞",
-    "reason": "nodate",
-    "detail": "okayama.keizai.biz len=75898"
-   },
-   {
-    "title": "岡山空港で着陸時の事故想定し大規模訓練 負傷者の救助など初動対応を確認",
-    "source": "TBS NEWS DIG",
-    "reason": "nodate",
-    "detail": "newsdig.tbs.co.jp len=10039"
-   },
    {
     "title": "真庭で事務所兼倉庫全焼【動画あり】",
     "source": "山陽新聞",
@@ -244,6 +221,125 @@
  },
  "items": [
   {
+   "id": "ac785017bb4c5268",
+   "title": "岡山県警が「被害者手帳」作成 2027年1月から運用へ 事件や事故の被害者や家族らが被害状況など記録",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4S3B6Ni0tVVVFa2ZSNzVLNmJMVDNUeGRUbm1pVmlXU21GM01IMVlZV25XbVFEdkh3Ukg5RjBhZ2l5Y3JMUUNOSWlNQm4zbVhu?oc=5",
+   "source": "KSBニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-23T12:10:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "a1f634bb27e4cadf",
+   "title": "酒気帯び運転で交通事故を起こした疑い パート従業員の男（70）を現行犯逮捕 岡山 (2026年12月23日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLOXlONENaT2d3UnRRUlIwb2dPaVlyamJiNzY0RFlZakNWLVFwWWlXMWNwM21MR0tvMmw0VzE3RkhTWTAxSUJkeUhsSlZDZTBGa29vWTRJd1hJdm03c3c?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-23T12:02:23+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "f63e7619d2511de9",
+   "title": "【岡山】地元金融機関の支援事例と現場改善・IT活用に学ぶ「生産性向上セミナー」を1月21日に開催",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fdHNRejNOalEzRjJDZTRJeVhGWFczTzVwbWNBS1RtLTVKMEdJTnhpOVNua2toVy1vZXdKdHRLaHRld0tNeDA3d1pWYnh1TmZZT2c?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-23T11:32:00+09:00",
+   "event_date": "2027-01-21",
+   "chk": "ok"
+  },
+  {
+   "id": "8b8723ee8b2f391a",
+   "title": "みどり技術ネット会議とスマート農業フォーラム ２７年１月２０日開催 岡山国際交流センター",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94MDN6YWJaVHROMXppTDM2d0M1SEdKQUotNk5NcHVULXl6am9JZXlhR1lXMmUzcVdNZFdBckJVQXNGUjMxUXNjT0hKN2tvMlltc3c?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-23T11:00:00+09:00",
+   "event_date": "2027-01-20",
+   "chk": "ok"
+  },
+  {
+   "id": "03a46a07943cc1bf",
+   "title": "酒気帯び運転で交通事故を起こした疑い パート従業員の男（70）を現行犯逮捕 岡山（KSB瀬戸内海放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBWTYyQU40eFZiY1BZQmNSdTZqdzZzUmM1cHFwWEpUQ09ZbTZLVTFiRzlDLTZqZUNfSzlra3RyWHIwSkJlNFZKN19wOGtvYjlneGNodl83SGQ5VnJEMGdvTzM3a0ZxNDdkbnJyS19qbVZBU2wzdG1WRjJSTExRZTA?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-23T10:28:29+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "a767b432109bfcbe",
+   "title": "酒気帯び運転で交通事故を起こした疑い パート従業員の男（70）を現行犯逮捕 岡山",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DU1otRjJkQUVIclhyT0xVUDB0TWYyeVJzcUdNR0x1RmdwR211Ykx2ZDJLUHRoc0VRaWJKdTY2VEY4cDBRLW01VWNuVXd1WXFmSGJRY3dzMzRJX0FzMTM0Q1lJQmNtbjZyc2xyNFhBVXTSAXZBVV95cUxPS0FSTzB6XzI4akdVbkktV0RTVklsN1V2MWNpUGMzX2pGc0E1OU9mbGtUVV81eFl1eGpMN3hVN2VnV25RVDhqWGNqLTNRelhIZ2xZb2FSb0t2SW5pS0ZuZFB3b1ZUeTNUeDB0M1Y5WDR6c0ZiVVln?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-23T10:28:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "81b36550d63e1cc1",
+   "title": "カプセル玩具発売 水島臨鉄作製 キーホルダーとチャーム 倉敷市駅に販売機",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45YWJWUkNkYnJJZmdlTFc1ZUQ3YnY0ODNxTnNQY1U3VW4zOUc2YThBWExRR0FSb1g4NHdjN0FnNEtweFBIb3pPMXhyeEQwQ1cwU0RvRHVjUkNoREFDNjdYeGZxc0NiMFUyQUFkYjBPa0k0R1ZDU0lCRmtGZU9RZ9IBgwFBVV95cUxQbEU4MUFHR1BGeVFlSXB0TjZhZHUzYjFCM1BmREJMcHJyb2Y4cUFlaDVMd3ZtOWpXbjhUa0FzNXpGMlFvcUQzOGRRcmg4Sm5BaGFxN1UzNzNCM0huYUQ1REswcV9nTmtlUkczMlRrVExZeEVheERWdmFFeGE0dVJROTEzNA?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "催し",
+   "region": "倉敷市",
+   "pub": "2026-12-23T09:02:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "bf9ec65a7e0930ff",
+   "title": "現地の専門家と話せる！『タイビジネスオンライン相談会』を開催します！",
+   "url": "https://www.pref.okayama.lg.jp/page/1072325.html",
+   "source": "岡山県(新着情報)",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-23T09:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "ea0077d2ad7fd8e7",
+   "title": "岡山県警が「被害者手帳」作成 2027年1月から運用へ 事件や事故の ...",
+   "url": "https://news.yahoo.co.jp/articles/1a78dc92f2681ababea1ece86faa32b87e1e18bf",
+   "source": "Yahoo!ニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-23T04:37:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "34646232492eb4c7",
+   "title": "【岡山大学】「AIエージェント実践セミナー」を開催～自社の「AI新入社員」を育て、企業の業務効率化・課題解決へ～",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XRi1XclZ4UUhja0dfeHRHMjRqRjZHcHd0dS1sZFFnYkNsRXM1eFRmZ04yWDhFeWRucjl3X0xWODFDajhOWXZlSGNBZUc2X2VELUE?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-23T02:39:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "94c53e1c9216ea62",
+   "title": "【岡山大学】那須保友学長がムンバイで開催された「第5回日印大学等フォーラム」に参加",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ENDNUNC1FWFVJcFRjVGhwVlVCU0tXUEZrYTdiNjJiWWdLeG5NU0JRLWxXb3JieFNibXItSkpJcHJVYzVnZEVQaXNuOVZHUDAtNG1kTjE4T015blNsNTNPV2lLNk9keXJtUTlVOHdMdXk?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-23T02:27:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "8669cbaa31a45b8b",
    "title": "【画像】火災で休業のスーパーが一時的に営業再開 応急復旧して20日ぶりの開店 岡山市",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3YXZrZl9vazUxUnRwaWR1TUFTR2lveXdTbzg1a01RMlY3LVQzUHcyaG9MU1JhQ0g1U1ZoSC1PSVFTQVBYZ1lEaWo1UUZ5T2taclVDU0gtOXV6S1ZDaFhTMGRmakdDQVlEOWRwc0kzcWRxeHFnUGdUYmV3RG4?oc=5",
@@ -252,7 +348,7 @@
    "region": "岡山市",
    "pub": "2026-12-22T20:42:24+09:00",
    "event_date": "",
-   "chk": "ng",
+   "chk": "ok",
    "chk_n": 1
   },
   {
@@ -329,6 +425,17 @@
    "cat": "事件",
    "region": "高梁市",
    "pub": "2026-12-22T18:12:23+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "0822cc885b13437f",
+   "title": "岡山リベッツ 総社市で初の公式戦開催へ 岡山武道館の床の陥没で 2027年2月（KSB瀬戸内海放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UemtIVGxKdkdhTlNJcVZmV25kTUhkQURYOUpSVlpwRFNSRl9jSDdub0d0bFhEdERBN3pMNERSamEwbXdjYUhoVTNfWC1xRGx3aWIwNTE0dnhueWtvS2ltVXVwTlpsREFHVGU4QXdnemJQNUZRTlBmWmRsR0t6Ujg?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "催し",
+   "region": "総社市",
+   "pub": "2026-12-22T18:08:33+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -586,6 +693,17 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-21T18:06:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "d8330b4a6aae1c2a",
+   "title": "昭和南海地震から80年…岡山県では約50人が死亡、約1200棟が全壊 次の南海トラフへ備え呼びかけ「耐震固定や避難先の確認を」【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84ak1MNDU0WEtHRlRFbXF3aFJuakdwczg2eUtyUmhEeE54VDhaV042OXpMLUJKS1U2QVQwQ0Vmd05MRTZ2RTI3dFNpS3llZVdrQWtRYTZydmhzUQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-21T18:00:00+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -1461,6 +1579,17 @@
    "title": "【速報】岡山・笠岡市で高齢の男性がはねられ重体か",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51WjFNSU9VMVFyd1cydEZHMzAzTmVtVGtJNFExUEh5Skx2RWliRTJueXlLMmRWUXpmWmxfcU4xOHBOOThVVDN2NXNKMDcwUFlXRHJwTHNWdWc5Z25wcE80?oc=5",
    "source": "ライブドアニュース",
+   "cat": "事故",
+   "region": "笠岡市",
+   "pub": "2026-12-18T16:12:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "f344c9983ba140aa",
+   "title": "担いでいた「竹ざお」に車が接触し転倒…高齢男性が重体か 運転していた女を現行犯逮捕 岡山・笠岡市",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmOFJodzR4TDVvTGM1dDZzZ1M5YURpXzZkVjFEeS14VEFEdVE4TVg5SEx6amVlTlRnU2JGTjdOUGJPZ0RPUmpDY1lOYTVaVDg0SWlCNS03a1BMV1pjUGfSAWNBVV95cUxNYlBXdmx4a0tOQVJGb0tROW81eEpBZV9IcjAwYlE3VzRla2Yza09Zb1hKTXlIcEVfXzduVTdJWEJ4b3NVVlNYV3JWMHBYa3VkeHdCNVY0SmxheC1zYkdGMmF2MjQ?oc=5",
+   "source": "Infoseek",
    "cat": "事故",
    "region": "笠岡市",
    "pub": "2026-12-18T16:12:00+09:00",
@@ -2498,7 +2627,7 @@
    "pub": "2026-12-16T17:00:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "060c4fee06166dcb",
@@ -2679,126 +2808,6 @@
    "event_date": "",
    "chk": "ng",
    "chk_n": 3
-  },
-  {
-   "id": "3b6d484eb78d18be",
-   "title": "クリスマス飾りや雑貨など3,500点以上を集めたマーケット マスキングテープのイベントも同時開催【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hUHJmVE1wU2xRT0tZTE1wODB4NWo4OFpyZVRWbGY4Vy0xWkhxSjgyalRiUW1YRHdfekgydWYzWUdTMm1Vb2dsNmlYQUpBU0dlUFBFOE4zRXRqZw?oc=5",
-   "source": "TBS NEWS DIG",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-16T12:00:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "6042cc167e1efd03",
-   "title": "【年末回顧】“伝統”と“安全”の間で揺れた天下の奇祭「西大寺 ...",
-   "url": "https://www.ohk.co.jp/ohknews/20261216-00000014/",
-   "source": "OHK 岡山放送",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-16T11:05:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "7006ed5d55e3c117",
-   "title": "事故多発「車いす」特有の危険性、半数以上が横断中 岡山で70代 ...",
-   "url": "https://www.msn.com/ja-jp/news/other/%E4%BA%8B%E6%95%85%E5%A4%9A%E7%99%BA-%E8%BB%8A%E3%81%84%E3%81%99-%E7%89%B9%E6%9C%89%E3%81%AE%E5%8D%B1%E9%99%BA%E6%80%A7-%E5%8D%8A%E6%95%B0%E4%BB%A5%E4%B8%8A%E3%81%8C%E6%A8%AA%E6%96%AD%E4%B8%AD-%E5%B2%A1%E5%B1%B1%E3%81%A770%E4%BB%A3%E5%A4%AB%E5%A9%A6%E3%81%8C%E6%AD%BB%E5%82%B7-%E5%9F%BC%E7%8E%89%E3%81%A7%E9%9B%BB%E5%8B%95%E8%BB%8A%E3%81%84%E3%81%99%E3%81%AE%E7%94%B7%E6%80%A7-84-%E6%AD%BB%E4%BA%A1/ar-AA2jG3U9",
-   "source": "FNNプライムオンライン on MSN",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-16T10:47:38+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "981036cc663444a1",
-   "title": "【国道180号】総社市で車2台が絡む事故 片側交互通行【16日・午前10時現在】（RSK山陽放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtamNieUZrZkpjSkZIZEtzSWl5M2NKaTJ0d2ZjbG9kaHNZNG9OUVk5ZGFmQlI0M09FR01fQjExQjdBalNQLW5WcnZTbWIwc2gyM2JsbUJtUGswb3N4ZlVuckdrSXhrWkxEdklubjVSUTdNQ2NpU21wekxVQTlvTlE?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "事故",
-   "region": "総社市",
-   "pub": "2026-12-16T10:29:13+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "9231bb8f27657a0f",
-   "title": "【国道180号】総社市で車2台が絡む事故 片側交互通行【16日・午前10時現在】",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ULUZHeE12cGs1aGJVWC1UTXZKYjdIb2tGamtlOFFvNlBYUjdmR3l4a3A2Y0lqZ3lVUm9sYjdGYlBtdlBFS0VaZ21teHR1OWlqVFVWOTNDVGZ2LXdWblI4Tl9BOXRILUE?oc=5",
-   "source": "TBS NEWS DIG",
-   "cat": "事故",
-   "region": "総社市",
-   "pub": "2026-12-16T10:28:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "258c3bc7c9eee296",
-   "title": "警察署の傘立てを壊した疑い 警備員の男（72）を現行犯逮捕 「たまたま足があたっただけ」容疑を否認【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZR2s0c3h2cVhydldOcDFlMUZnNFdNY21rVGxEbE5FcUJvTEEzM3U4R3ltZzd3elNiMjdOSmFrZEE0aW85OV9fOXMzZDUzX2JzTTQ0QVBZWVRoZw?oc=5",
-   "source": "TBS NEWS DIG",
-   "cat": "事件",
-   "region": "県内・その他",
-   "pub": "2026-12-16T10:14:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "6d66eab30c13ce3f",
-   "title": "警察署に設置の傘立てを壊した疑い 岡山・矢掛町の警備員の男(72)を逮捕 男は「たまたま足当たった」と容疑否認",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5icFU2Zi1BdTQzZndDRmVHMmRlVWE1bEpSbV81c3ZCNmx4VXBLd2FiU0Q2N2l3WTNMaXp2Z19DWU9RM1Y3Rjd5VThzOXJfNlZJZnA4dlp2Rzg5QnpNeXBNc2JUNFpFWU8wc1hBYnN3?oc=5",
-   "source": "au Webポータル",
-   "cat": "事件",
-   "region": "矢掛町",
-   "pub": "2026-12-16T09:35:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "5d98e232a3fa4b1f",
-   "title": "警察署に設置の傘立てを壊した疑い 岡山・矢掛町の警備員の男(72)を逮捕",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Hd1gxRXV4cDF1Qy1YamJENktma0g4WUxVb3JqWk1pX2VTelJueHcxOThJckNMOGdCaTRaeGhxUTNXc2hxUXlwLTB6U0lRTmV0?oc=5",
-   "source": "KSBニュース",
-   "cat": "事件",
-   "region": "矢掛町",
-   "pub": "2026-12-16T09:35:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "873c17ae7bb53472",
-   "title": "男の子(11)が乗る自転車に軽四が衝突… 過失運転致傷の疑いで総社市の会社役員を逮捕",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiUGUtR01rbFEzY0RUb2s3QjF5akc3elU0RmNZM1hGekJSUDdFOHk0Q2dIenc2M1RtcGMzSWlHUWpYSjY2T2JPMUNQdUlHUktvYVVyWnc4RkVYS2traklLN19ZN0hEN2k4SnIxcmVB?oc=5",
-   "source": "Excite エキサイト",
-   "cat": "事故",
-   "region": "総社市",
-   "pub": "2026-12-16T09:12:00+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "573520b51f255eae",
-   "title": "男の子(11)が乗る自転車に軽四が衝突… 過失運転致傷の疑いで総社市の会社役員を逮捕（KSB瀬戸内海放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BZVlTU19OUDhTRk9MU29JY2VEWC1QckpUSW5YbEZRRjk5LXM0QVNYYU1qYmxwbUtiSk92SG1RdHE4SkNQRHkyd3VqUHBBVnRRYU43YTM1OHlET1BMWWxPVjZjNmZqaUYyS19HdjdhRGNZaS1PY214cGxYOTdWMFE?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "事故",
-   "region": "総社市",
-   "pub": "2026-12-16T09:05:44+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "aec141f797660460",
-   "title": "【画像】男の子(11)が乗る自転車に軽四が衝突… 過失運転致傷の疑いで総社市の会社役員を逮捕",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sS3JYRFp2WFhWemJldW43enNYSTR0NWhFMzdjaUdwQXdkalctYUNlc2NlNUxNVExwWDhzeWVFM2o5VzdJLVdVckZlbmRLQnZRdnRkczd2SW9KS3llNDhiUHVRRDdILXVnTDlPMlowa3Q0Q2l1b3JvTkU5ZU0?oc=5",
-   "source": "ライブドアニュース",
-   "cat": "事故",
-   "region": "総社市",
-   "pub": "2026-12-16T09:05:00+09:00",
-   "event_date": "",
-   "chk": "ok"
   }
  ]
 }
