@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-24T19:04:59.246452+09:00",
+ "updated": "2026-12-25T02:15:25.371039+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 690,
-   "adopted": 294,
-   "new": 71
+   "raw": 676,
+   "adopted": 284,
+   "new": 60
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 783,
-   "adopted": 67,
-   "new": 10
+   "raw": 782,
+   "adopted": 68,
+   "new": 11
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 60,
-   "adopted": 36,
-   "new": 25
+   "raw": 52,
+   "adopted": 30,
+   "new": 17
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -41,7 +41,7 @@
    "ng": 0,
    "raw": 100,
    "adopted": 40,
-   "new": 17
+   "new": 18
   },
   "岡山市(緊急情報)": {
    "ok": 1,
@@ -67,8 +67,8 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 5,
-   "adopted": 5,
+   "raw": 0,
+   "adopted": 0,
    "new": 0
   }
  },
@@ -232,17 +232,21 @@
   "3b644065f9064bd7": "2026-12-24",
   "6b4caee9cd717cb5": "2026-12-24",
   "3571cfc3352cc410": "2026-12-24",
-  "76f66bddeeeba8a8": "2026-12-24"
+  "76f66bddeeeba8a8": "2026-12-24",
+  "c01a16161612b1ef": "2026-12-25",
+  "7fdb3c2c04e9213a": "2026-12-25",
+  "11c157775d0cf660": "2026-12-25"
  },
  "verify_report": {
-  "time": "2026-12-24T19:04:59.246452+09:00",
-  "tried": 22,
-  "ok": 14,
+  "time": "2026-12-25T02:15:25.371039+09:00",
+  "tried": 17,
+  "ok": 7,
   "old": 3,
-  "ng": 5,
+  "ng": 7,
   "reasons": {
    "fetch:<HTTPError 403: 'Forbidden'>": 3,
-   "nodate": 2
+   "nodate": 3,
+   "fetch:<HTTPError 404: 'Not Found'>": 1
   },
   "samples": [
    {
@@ -252,10 +256,16 @@
     "detail": "www.excite.co.jp"
    },
    {
+    "title": "岡山・総社市の保護シャム猫・総くんが市長と生放送出演“初公務”後のリラックス姿公",
+    "source": "ABEMA",
+    "reason": "nodate",
+    "detail": "abema.tv len=31457"
+   },
+   {
     "title": "《気軽に楽しく乗り比べ！EV試乗体験フェスタ》岡山国際サーキットで3台を乗り比べ",
     "source": "Webタウン情報おかやま",
     "reason": "nodate",
-    "detail": "tjokayama.jp len=31979"
+    "detail": "tjokayama.jp len=31986"
    },
    {
     "title": "真庭旧9町村の魅力アートに 廣山さん制作、ギフトボックス展示",
@@ -270,15 +280,43 @@
     "detail": "onisanpo.com"
    },
    {
+    "title": "【速報】岡山市南区泉田で煙が出ていると通報 情報カメラで黒煙を確認 延焼中か 消",
+    "source": "ｄメニューニュース",
+    "reason": "fetch:<HTTPError 404: 'Not Found'>",
+    "detail": "topics.smt.docomo.ne.jp"
+   },
+   {
     "title": "《勝央町》新春に箏の音色を楽しむコンサートを開催",
     "source": "Webタウン情報おかやま",
     "reason": "nodate",
-    "detail": "tjokayama.jp len=28050"
+    "detail": "tjokayama.jp len=27997"
    }
   ],
   "fixed": 0
  },
  "items": [
+  {
+   "id": "e3bc5d9b628a100f",
+   "title": "岡山 死亡事故起きた裸祭り 有識者が伝統継承と安全確保へ提言",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nenpVbm9KMDVWWjUxajBxRUd0YjFlQ2IzWmdwTDlZa0kycXhtdUlxY0p0TnZnMWRMNTJkaXc3Qmw2OURTLWkwVmY1MVNRVXpPWUwxVDBNbG5Mb2dJU3hz?oc=5",
+   "source": "NHKニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-24T21:49:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "82caf535531eb5fc",
+   "title": "冬の夜空を彩る花火５００発 ２６日に新見・哲多",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZRG5FSG9WOXl6ZVhkNDhXOFdEMUhDQjVQbFdxSVJZMzBYbG1YU0w4bzRXSTIxeTJNWU0wbExqTmpVNHBxZnI2NEtYXzBHUmplaEE?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "新見市",
+   "pub": "2026-12-24T19:34:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
   {
    "id": "42e1162a011da810",
    "title": "無免許運転の疑い 岡山県美作市の男(59)を逮捕 (2026年12月24日掲載)",
@@ -302,6 +340,17 @@
    "chk": "ok"
   },
   {
+   "id": "17d88c337c011eed",
+   "title": "【画像】岡山県赤磐市出身の詩人・永瀬清子の企画展「熊山橋のあたりー永瀬清子が愛したふるさと赤磐」 2027年1月15日から",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzUm5rbktRX2ZYemNGa0pEem1Qc0FFVEYzSDNGU09Lb3diMThIdlF0clU0dlRZa0MxMXU4ZWpvc2R4dGo5QjU4aE9XVWo1TmwyUkFuSjNlM2ZzN0xoeHBUWEJBVjM5OWFwWGhXU3RBSjZ4LXBHRHh1ZEpIUy0?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "事件",
+   "region": "赤磐市",
+   "pub": "2026-12-24T17:32:22+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "46608b76fb2b3a7e",
    "title": "岡山県備前市の飲食店や観光地を巡るスタンプラリー 「備前ぐるっとラリー」開催 2027年1月4日から",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WaERVU2lYQ3ZzOWtCcnd5eXJYWVl5eEsyUGVmalk4QTl3NjVjSUNwT1F0ZEJuN2kwZ1phNS1wSEhRajZ0ZzBva1Q0WG1JcG83dUFva2l1Y2xtQTc2NFRwNG9JZ21QOURBZW92OEZPNA?oc=5",
@@ -311,7 +360,7 @@
    "pub": "2026-12-24T17:26:00+09:00",
    "event_date": "2027-01-04",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "8f30e0cadd0f3813",
@@ -321,6 +370,17 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-24T17:15:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "f0711bdeecf3e414",
+   "title": "【岡山大学】岡山大学ビジネスクール創立20周年記念シンポジウムを開催",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UeF9KcUtQeW9nT1BWcTlubUxrMEl4aU5FMGY3VjVhZ2dBbjFUVEI3TDQ4Z3I0SFFnTzcyUEk4eEtkcUszaVJ6djZwYXhMT3kyUmc?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-24T17:02:00+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -347,6 +407,17 @@
    "chk": "ok"
   },
   {
+   "id": "b45c932203aa8728",
+   "title": "2人死亡裸祭り、安全対策答申へ 事故受け20項目、岡山 (共同通信)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZl9VbHR6bHhZVVgtUkNHbmVrWjZwSWJPNmhHaGNqMWlXS2tnRnVfLWJWVndxUjZBYXBKdUhmOGNJb29OM1ItS1hpekJpVGxyUDRXcGFleVVUV0xlYkhmcmstZDBLYXp6WUs4S1dianR5djRWQS1tQkluNklSc1hYZWJTRHdkZk43NUZaeFNR?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-24T16:53:11+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "d8b0c05da73ff98c",
    "title": "2人死亡裸祭り、安全対策答申へ 事故受け20項目、岡山",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2JOOGtZZzI3ZXJ3MFM2dWVNcFQ0M2p1Q3FFaVdQYklNbGprZnZBQXRmM2NPSjhNX1lhMHYxUmFhSEptVGY2cEZ0YzRHNGZpS1p3aHR6dzEtaUhtM1pOVm1BY2hnN3d6d1hOTEtfcC1EckI0Zks0UEZYSXNTajRkcksyT0M0UUg5VXVZ0gGQAUFVX3lxTE54dHhrUXJ1aFlBMXoycUJJUjJKQ0NOdGlPRzJ4NUFLY3oxZ2lFcWRjcGc1U1Yxc1hTM3NTQy1rQ3RYdUhvY2t3MzVIbU5NLVBIampxeGpoV3doMlVKakwySVM2WURDNkFqNlpRYnJqZDRpTUYzZ2hwYlB6anV5eDBHcTZrRjNKUUtCZ0p2ZWlkRA?oc=5",
@@ -354,6 +425,28 @@
    "cat": "事故",
    "region": "県内・その他",
    "pub": "2026-12-24T16:53:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "3165e31cfc910050",
+   "title": "【岡山大学】岡山大学総合技術部 TCカレッジ「令和8年度TC論文発表会（鹿田キャンパス）」を開催",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EUTJyNllXc0lEVW9SLU1uUFg5dTkzODJvVTBJSlhia01vdE9CLWNJVzJNMFNzVldvWG1SQ0R4blJmc2ozQXd6V1ZsU2E1RnBjRFE?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-24T16:51:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "562685756afc0bf2",
+   "title": "無免許運転の疑い 岡山県美作市の男(59)を逮捕（KSB瀬戸内海放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1X2MzSGd6MXdDcnZJOE5pNGF5VXh2UFUtM19UNW1NUlM1S2t2WmY5WHZlUUMyajBoNVg2TlFnTjhINmxodXZCLWlKaW1YOU9ZVDNZOUhqbDI0b2tXZk84NFpxTFlhSVNFZEJaOWpQSXpwYWRxb2lQa2dYRXhMazQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事件",
+   "region": "美作市",
+   "pub": "2026-12-24T16:44:10+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -367,6 +460,18 @@
    "pub": "2026-12-24T16:44:00+09:00",
    "event_date": "",
    "chk": "ok"
+  },
+  {
+   "id": "8b6f48033a5b4bab",
+   "title": "岡山・総社市の保護シャム猫・総くんが市長と生放送出演“初公務”後のリラックス姿公開!...来年は「二十歳の集い」出席やモチーフにしたパン開発も... - わたしとニュース【(火)-(金)ひる12時~生放送】 - 最新ニュース (ニュース)",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pSDR6TlAwVkJBQU1RU3JVX3YxbjJEcEhXMEJzUS1iMU1kbVVnZHBuX3pwMDJlbVhsTlFRODBpSWhXdlZyVkNORlJPeXNwVnlpRjJOeXFmTTQ?oc=5",
+   "source": "ABEMA",
+   "cat": "事件",
+   "region": "総社市",
+   "pub": "2026-12-24T16:40:29+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "6d34351d9c3d0619",
@@ -421,7 +526,7 @@
    "pub": "2026-12-24T12:42:44+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "6d7b3698ce327ecf",
@@ -506,7 +611,7 @@
    "pub": "2026-12-24T08:20:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "24755be2760bbf53",
@@ -541,7 +646,7 @@
    "pub": "2026-12-23T22:24:09+09:00",
    "event_date": "2026-12-26",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "f0f7c167947ce86d",
@@ -553,6 +658,18 @@
    "pub": "2026-12-23T19:32:12+09:00",
    "event_date": "",
    "chk": "ok"
+  },
+  {
+   "id": "de82d68bd4999ecb",
+   "title": "【速報】岡山市南区泉田で煙が出ていると通報 情報カメラで黒煙を確認 延焼中か 消防車13台が出動（23日午後7時20分現在）【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03aTRna2dGZlp0MlhhRXNydVR6aGx4dXUwRWxqZmlTQXhWbDA5RHNUdEFFQkhKaUlXa0ZYcm5vSHg2X3V5SmM4MXJiSWF1dUhONWc2Y3ExQ011QWZ6bXBuVEZ6QUNWSzBpcnBOVWJ1TTNJeWxZ0gF0QVVfeXFMTTdpNGdrZ0ZmWnQyWGFFc3J1VHpobHh1dTBFbGpmaVNBeFZsMDlEc1R0QUVCSEppSVdrRlhybm9IeDZfdXlKYzgxcmJJYXV1SE41ZzZjcTFDTXVBZnptcG5URnpBQ1ZLMGlycE5VYnVNM0l5bFk?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "火災",
+   "region": "岡山市",
+   "pub": "2026-12-23T19:21:00+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "a244a9997964da70",
@@ -1158,7 +1275,7 @@
    "pub": "2026-12-22T17:15:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "50cb5c3feed930b7",
@@ -2564,61 +2681,6 @@
    "region": "岡山市",
    "pub": "2026-12-18T02:39:00+09:00",
    "event_date": ""
-  },
-  {
-   "id": "c9b090e98eb443df",
-   "title": "岡山市で今年も開催！「Out of KidZania in おかやま」 ～小・中学生 ...",
-   "url": "https://okayama.keizai.biz/release/705898/",
-   "source": "岡山経済新聞",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2026-12-18T01:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "15de1bbd1b45f131",
-   "title": "総社市長の捨て猫保護動画が心温まる話題に",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGQ295OG1CTkxDOVZRTzhveEV4b0YteWJJVmVKcE93NEp6VkMxUlhkZEFtbmI2Skp6THphM3kybFpVTmRiWXg3al9GOWd0dUlaUVNfM2xrVQ?oc=5",
-   "source": "X",
-   "cat": "事件",
-   "region": "総社市",
-   "pub": "2026-12-17T22:23:47+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "c69ecb127723f0aa",
-   "title": "福島原発事故岡山訴訟 控訴審結審 来年6月判決へ",
-   "url": "https://www.sanyonews.jp/article/2040089",
-   "source": "山陽新聞デジタル",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-17T21:31:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "f0c0fe67a9c691c6",
-   "title": "福島原発事故岡山訴訟 控訴審結審 来年６月判決へ",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEQU5RT2hJcXZJRjhXbUw3bmVzVXcyX2dzdkM5WnZwb2lWUHhJS0tGTVREY29xZzYyMGRhSUJ4YmlvUzVkR0kyR1F6cGN6RzJPNVE?oc=5",
-   "source": "山陽新聞",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-17T20:31:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "d88c7b5d5bb79dcb",
-   "title": "浅口拠点の「座・ベストフレンズ」 来年1月旗揚げ 終活テーマ初公演",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84UmZTTWJHT2UwREc1V3hDWE1VSmZfdWhyNlR2MDFiVGlvNm4wbnl3UGtvSWpmc0FLYnp5MkFpVl9kenA1SGRzNVR4NGZ4am95dUVqOUJJR3l1Qk1tWnJyRXpBV3oxSHFscXZibWNKVTdXRHZqd2c?oc=5",
-   "source": "Excite エキサイト",
-   "cat": "催し",
-   "region": "浅口市",
-   "pub": "2026-12-17T19:20:00+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
   }
  ]
 }
