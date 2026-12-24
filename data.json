@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-24T07:24:10.142583+09:00",
+ "updated": "2026-12-24T11:53:35.019738+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 711,
-   "adopted": 285,
-   "new": 61
+   "raw": 693,
+   "adopted": 286,
+   "new": 63
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 789,
+   "raw": 791,
    "adopted": 65,
-   "new": 8
+   "new": 10
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
    "raw": 57,
    "adopted": 33,
-   "new": 23
+   "new": 22
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -33,15 +33,15 @@
    "ok": 1,
    "ng": 0,
    "raw": 100,
-   "adopted": 28,
-   "new": 19
+   "adopted": 30,
+   "new": 21
   },
   "岡山県(報道発表)": {
    "ok": 1,
    "ng": 0,
    "raw": 100,
-   "adopted": 39,
-   "new": 15
+   "adopted": 40,
+   "new": 16
   },
   "岡山市(緊急情報)": {
    "ok": 1,
@@ -67,8 +67,8 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 5,
-   "adopted": 5,
+   "raw": 10,
+   "adopted": 10,
    "new": 0
   }
  },
@@ -228,24 +228,38 @@
   "9d1044fa1007f2e2": "2026-12-24",
   "a8a47f823fef23b5": "2026-12-24",
   "c598e2a5510ea701": "2026-12-24",
-  "394831682a530bc4": "2026-12-24"
+  "394831682a530bc4": "2026-12-24",
+  "3b644065f9064bd7": "2026-12-24"
  },
  "verify_report": {
-  "time": "2026-12-24T07:24:10.142583+09:00",
-  "tried": 12,
-  "ok": 4,
-  "old": 6,
-  "ng": 2,
+  "time": "2026-12-24T11:53:35.019738+09:00",
+  "tried": 10,
+  "ok": 5,
+  "old": 1,
+  "ng": 4,
   "reasons": {
-   "fetch:<HTTPError 403: 'Forbidden'>": 1,
+   "fetch:<HTTPError 403: 'Forbidden'>": 2,
+   "decoder:Failed to fetch data attributes from Google News.": 1,
    "fetch:<HTTPError 404: 'Not Found'>": 1
   },
   "samples": [
+   {
+    "title": "真庭旧9町村の魅力アートに 廣山さん制作、ギフトボックス展示",
+    "source": "Excite エキサイト",
+    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
+    "detail": "www.excite.co.jp"
+   },
    {
     "title": "2026年12月26日(土)～12月27日（日）岡山週末イベントスケジュール",
     "source": "岡山おにさんぽ",
     "reason": "fetch:<HTTPError 403: 'Forbidden'>",
     "detail": "onisanpo.com"
+   },
+   {
+    "title": "2026年12月26日(土)～12月27日（日）岡山週末イベントスケジュール -",
+    "source": "岡山おにさんぽ",
+    "reason": "decoder:Failed to fetch data attributes from Google News.",
+    "detail": ""
    },
    {
     "title": "真庭で事務所兼倉庫全焼【動画あり】",
@@ -257,6 +271,70 @@
   "fixed": 0
  },
  "items": [
+  {
+   "id": "6d7b3698ce327ecf",
+   "title": "岡山、倉敷などで震度１",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85ajZFTkY5NGNsRE43aVVSRmN3bWN4azZDNGZNbHZGS2JYN0tSdUVhbFhmMzJuZ1hTUFBKRU02UHlwYjE0TDNGV0EyVTdzUk9lbG9HcHFPZEFZY0xNcFU2Vm00RF9TQlVq?oc=5",
+   "source": "山陽新聞",
+   "cat": "災害",
+   "region": "倉敷市",
+   "pub": "2026-12-24T11:35:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "9e9df26d0ba7c008",
+   "title": "全国障害者技能競技大会（アビリンピック）について",
+   "url": "https://www.pref.okayama.lg.jp/page/886529.html",
+   "source": "岡山県(新着情報)",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-24T10:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "38257d9f7df311f1",
+   "title": "岡山後楽園可搬消防ポンプ更新等自主防災組織強化業務に係る技術提案について",
+   "url": "https://www.pref.okayama.lg.jp/page/1072800.html",
+   "source": "岡山県(新着情報)",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-24T09:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "6ecff26779b016e2",
+   "title": "特別講演会 2027年1月",
+   "url": "https://www.city.okayama.jp/orientmuseum/0000087845.html",
+   "source": "岡山市(観光・イベント)",
+   "cat": "催し",
+   "region": "岡山市",
+   "pub": "2026-12-24T08:50:11+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "a951df24d51bcd1b",
+   "title": "2027年1月の岡山県内イベント情報＆おでかけガイド",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrNllYQUV4bzV6RVlkWW4wSWd5dTMxalU4bmtIY3dmYmJHeUphNTFjUlpDVThvbDN0WGRmbnRkX3d1eWg3d3MtYjFTQkhQelZrTk9xd1loZDdtZw?oc=5",
+   "source": "中国新聞デジタル",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-24T08:49:36+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "c93f6a74dd426f32",
+   "title": "真庭旧9町村の魅力アートに 廣山さん制作、ギフトボックス展示",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RX3Z2X2gzM2w1WjFBbWdCR20zeUtHMURfekt5SnFublRLVlVqRVMxRXhLTEhGV216ZVBrUV9XeTJ0UDRmOFh3RXk0QWNYay1zLTU1emZlOGt1SDlKZmJhdlhhaVhVUW5rMGFGSTNtSUdTVWViRnhn?oc=5",
+   "source": "Excite エキサイト",
+   "cat": "催し",
+   "region": "真庭市",
+   "pub": "2026-12-24T08:20:00+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
+  },
   {
    "id": "24755be2760bbf53",
    "title": "【画像】女性のスカートの中を盗撮しようとした岡山市の男性職員(20代)を停職6カ月 11月に逮捕",
@@ -278,7 +356,19 @@
    "pub": "2026-12-23T22:24:09+09:00",
    "event_date": "2026-12-26",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
+  },
+  {
+   "id": "385b5ea47cdc985b",
+   "title": "2026年12月26日(土)～12月27日（日）岡山週末イベントスケジュール - パート 5",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tRi12QkdPWngzYThZeTR4NEI3SXFQMExacWdrdTlCeUhZRC1nQ01zd29lbnlEOE4yV2xjOWRoeDVHQVBOOXowbkhzUFo?oc=5",
+   "source": "岡山おにさんぽ",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-23T22:24:09+09:00",
+   "event_date": "2026-12-26",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "f0f7c167947ce86d",
@@ -568,6 +658,17 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-23T13:32:49+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "04be3dc73469c79c",
+   "title": "【画像】「日本のエーゲ海」を走ろう！第23回日本のエーゲ海マラソンが開催されます！【岡山県瀬戸内市】 1/2",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYcHpxelJGZXZGYktRTVR1YTlKcjFaYXBscGJUM2RRakZKcTVHMXFBMVJqU3hYVktCSmgxUFl5M1EyNGQwTEptMHdhOFBqWDV0dkIyMjY4Qldxa3NxRll1WWZjQ3dSYzYwNjhVb3JLS1pncXMyX2Uw?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "催し",
+   "region": "瀬戸内市",
+   "pub": "2026-12-23T13:30:00+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -1385,6 +1486,17 @@
    "chk": "ok"
   },
   {
+   "id": "568e06f0026f7907",
+   "title": "縫考房 2 1/2 ニトニブンノイチ 布の小物と服 ～「保護布」からあらたに服と小物を生み出す工房／笠岡市",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTSmg3QjBYSnB3ZjV3bU9hWE1xWDhSWXZjbFlJUjQ5eE4xY09GQjE3ejFnSFQ3clB0MnNLSU44NWtwXzRRaGV5TnFZWHJBMm5odVpQTU5MVlJzZEJXVUlHaDk3S1ZVZGdXYTVfdkZR?oc=5",
+   "source": "au Webポータル",
+   "cat": "事件",
+   "region": "笠岡市",
+   "pub": "2026-12-20T12:14:39+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "bea2a6e511a3d137",
    "title": "ヒメノモチなど総社市の特産品をPR 農畜産物直売所で餅つき大会 岡山",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05X2tZc2F5YVpVcXQxLTJ2YmZDdy1RUTBlVTU4LW9GVmtFLUhjY001c212VHdXVlE5RVdISXJMZXRib2dOMVpVZFdERTcwWmRoUERSc2Z6WGJDQ29ZM1p1MDZ0UERULTBOMXd0ZG9SVEbSAXZBVV95cUxPNXFYMUlkZlNsTW81SFQ4VXlzaXdSUXV4enN1WDZTUmpWaWJCRUwtOE5hY3QyUGJ4QVBjUkt4RjNGbTZ0cjhUWEtkOWVhVE93V0hsNXJsT0FiUFYwS1VtZDQ2akowU0VucU05OEE4S1JIeFJRc2tB?oc=5",
@@ -1481,6 +1593,17 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-19T20:52:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "af55dbf30bc0dad0",
+   "title": "岡山城、津山城、高越城、備中松山城 岡山の城の魅力を発信 横浜で「お城EXPO」開幕",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6NVhPSy1mU1Q5OHQzc2V5R2JTd0ZzbUw2NDREcS13OVNCMWZqYlVEWjZXc21VT0IxdVZ3VTZDQUh5TUdFcFYtbzM4TlI3VHgzQkRDX0Q3Y3lic2Z3dG12bmpobld1bDdzbmkzazBR?oc=5",
+   "source": "au Webポータル",
+   "cat": "催し",
+   "region": "津山市",
+   "pub": "2026-12-19T20:32:47+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -1672,7 +1795,7 @@
    "pub": "2026-12-19T08:23:35+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "5e74fe111cdf5626",
@@ -2518,148 +2641,6 @@
    "pub": "2026-12-17T11:55:00+09:00",
    "event_date": "2027-10-06",
    "chk": "ok"
-  },
-  {
-   "id": "22d8872740c07050",
-   "title": "ノロウイルス食中毒注意報発令中！",
-   "url": "https://www.city.okayama.jp/kurashi/0000044858.html",
-   "source": "岡山市(くらしの情報)",
-   "cat": "災害",
-   "region": "岡山市",
-   "pub": "2026-12-17T11:03:56+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "eafac497897604e2",
-   "title": "ノロウイルス食中毒注意報発令 定点患者数が2週連続で対前週比1.1以上に 岡山県",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzWnRiakduQTZlZmo1d2ptU1hPNi0tZFFLUVpnZWtkUjBGVk01MDJiUFFKVGxQMmNRZ2Z6ampQUzJWY0pGdUpwXy1YM1h0QjRnd2s1R2V0Q2o5amFYaTFBUjhBUVVlb2tqZ3d3aTNR?oc=5",
-   "source": "au Webポータル",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-17T10:50:25+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "b507c59d9c944ba2",
-   "title": "岡山県が「ノロウイルス食中毒注意報」発令…感染性胃腸炎患者が増加傾向【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MbDBtS1NpZnVMUmlBcjFRT3QwczlyM3dOSU9ibWh0ZllBTXVMUjY0bzlZVmp2bHlPOVpVbkZaakhWLU1oOXkwZWg5VVJQbHRIallkLXl0SjBaZll3?oc=5",
-   "source": "OHK岡山放送",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-17T10:50:01+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "150a73bd98134885",
-   "title": "墨彩画、水墨画、書 表現の奥深さ味わって 総社吉備路文化館で企画展",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TR1lsd1RBQ1pibGh2aEtXa3lHakJrT2swV21rWGJZODBOc3RsRU1NZDN3YkM2ek5zME8yRy0yVkFFUlpONjYyNjZKMUJnRlN5dG9KaWhYZENMU3A2X2pUR1Z3UVhYN3ZrQmZaS05HMjk2bXNsUXc?oc=5",
-   "source": "Excite エキサイト",
-   "cat": "催し",
-   "region": "総社市",
-   "pub": "2026-12-17T10:50:00+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "01068c25b00a2b9d",
-   "title": "消防服から作った「防災お守り」 倉敷市の神社で配布 香川大学（KSB瀬戸内海放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sZWVqRDZENGhXNEotRFNTUG5oMGlrbmx3UVJWNmJ0LWc1LUJyNERiWTlCQzF6UmRyZzdScmZoT3p4OHlmQTM5a3dWeUI1VWd3RHhseVlFMmQ4TFJNUXdLWmg4VXpPZGdERUJMb2FSdWZxMHNyM293MWRmT3JSSlU?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "災害",
-   "region": "倉敷市",
-   "pub": "2026-12-17T10:36:32+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "01c52c5f60a2b8e2",
-   "title": "消防服から作った「防災お守り」 倉敷市の神社で配布 香川大学",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uYzRsTDY0MFhmT0FVam0tNWkyZ2xaZk16aVhTdmxpOGRwcGN5XzZYUGVJVS1GN21mb2VXQUplN3ZiNTFfRWlZYlhKbS1yS0V4dEFFRTlSYXF6TkRKdmRuSHdfcTh1R3FQSkxmZDdTdWzSAXZBVV95cUxNcTV4VmRNNUhFZk1XZzBCS0t3MEpBeE1BN3VkQ0VMU0NGc0ZLZ1FCWEJYNG01Slk0RWxPSTU1ZERidm9RdXdwVFl0OVVESTZLVTJLbDdYN3hhTVk3SzJFdUM1OHk4SzlZY1M3dTJtWk5wWVRtUDF3?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "災害",
-   "region": "倉敷市",
-   "pub": "2026-12-17T10:36:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "c0709e6a78ee42e1",
-   "title": "1月5日開幕！備前焼初の人間国宝・金重陶陽の業績を辿る「金重陶陽展 生誕130年・没後60年記念」を備前市美術館にて開催",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IaVpsaDc0RnQ1djNZTlhseUNPZEVmX0lFSlRMLVFoVldOWFl1cUdKTElSNFJfTEtCanc0ak02cFU2a2Y0bmZ2QkNYVmdWeWIyUTBUdXZlRFl6X1dyMXJOTHFvZ0x5cXRUcVdPajJySXE?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "備前市",
-   "pub": "2026-12-17T10:34:00+09:00",
-   "event_date": "2027-01-05",
-   "chk": "ok"
-  },
-  {
-   "id": "36e486cfc078d704",
-   "title": "岡山・鏡野町でグレーチング23枚盗まれる 被害総額は約57万5000円相当か",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0SXc1cmpKUThtLTRWamJLazQtd0VQaGpxdU5UTUxJZjVCMGNkUklWLUdfSkxjWDRtdkY0RVZBbGV4Nm1aUmNPejBaaklSNl9E?oc=5",
-   "source": "KSBニュース",
-   "cat": "事件",
-   "region": "鏡野町",
-   "pub": "2026-12-17T10:18:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "35ee46ff1945337a",
-   "title": "「第14次鳥獣保護管理事業計画（素案）」及び「第７期第二種特定鳥獣（ツキノワグマ）管理計画（素案）」へのパブリック・コメントの実施について",
-   "url": "https://www.pref.okayama.lg.jp/site/presssystem/1068301.html",
-   "source": "岡山県(報道発表)",
-   "cat": "事件",
-   "region": "県内・その他",
-   "pub": "2026-12-17T10:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "bd31e7f1d48be0d6",
-   "title": "食中毒（ノロウイルス）注意報を発令しました！",
-   "url": "https://www.pref.okayama.lg.jp/site/presssystem/940048.html",
-   "source": "岡山県(報道発表)",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-17T10:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "63b1b9b96cbf3085",
-   "title": "津山市の主婦が行方不明になった事件から24年…新たな情報をもとに延べ約140人態勢で山林捜索【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvRnVqWTZ5VjRoWkRyTG1uMWRHaXFVNnNCdXhnanl5R0ppeDNKQzQ4YmMxbnlqaWNXWk5ZVnlndDNjM0h3T3ljcUR5dXR6WC1WQXJfSE1rVm41aEd2?oc=5",
-   "source": "TBS NEWS DIG",
-   "cat": "事件",
-   "region": "津山市",
-   "pub": "2026-12-17T09:55:15+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "4d71b17beb1cab92",
-   "title": "【交通情報】山陽本線で動物と列車が衝突 普通列車に運休や遅れのほか「ＷＥＳＴ ＥＸＰＲＥＳＳ 銀河」にも遅れの影響【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HeHBPRzZtdDdvVWV0c2k0TWZ5MmpOTmFpM2FiaTVyZWNLemI2aFRQRm1LdElmQmtSd2JJUzVVY0dTeGZ0MnNtRFh0ZmF6ZHZLTHNRNmZKU3FkcGtWTkdWVWNQTmQ4TTA?oc=5",
-   "source": "TBS NEWS DIG",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-17T08:11:00+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "c69ecb127723f0aa",
-   "title": "福島原発事故岡山訴訟 控訴審結審 来年6月判決へ",
-   "url": "https://www.sanyonews.jp/article/2040089",
-   "source": "山陽新聞デジタル",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-17T07:31:00+09:00",
-   "event_date": ""
   }
  ]
 }
