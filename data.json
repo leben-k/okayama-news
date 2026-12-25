@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-25T09:49:40.269009+09:00",
+ "updated": "2026-12-25T11:33:37.952333+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 658,
-   "adopted": 291,
-   "new": 66
+   "raw": 663,
+   "adopted": 287,
+   "new": 54
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 787,
-   "adopted": 62,
-   "new": 8
+   "raw": 788,
+   "adopted": 59,
+   "new": 5
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 59,
-   "adopted": 37,
-   "new": 24
+   "raw": 57,
+   "adopted": 34,
+   "new": 22
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -67,9 +67,9 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 0,
-   "adopted": 0,
-   "new": 0
+   "raw": 6,
+   "adopted": 6,
+   "new": 4
   }
  },
  "stale_ids": {
@@ -243,28 +243,25 @@
   "b4e63d194bae0405": "2026-12-25",
   "6a06b9f866caf867": "2026-12-25",
   "5a076713e7d6118e": "2026-12-25",
-  "7819b3054a421070": "2026-12-25"
+  "7819b3054a421070": "2026-12-25",
+  "3ae13d7d9b724db0": "2026-12-25",
+  "f4d72a419fbf81d5": "2026-12-25",
+  "60ad73141c91a9e8": "2026-12-25"
  },
  "verify_report": {
-  "time": "2026-12-25T09:49:40.269009+09:00",
-  "tried": 24,
-  "ok": 9,
-  "old": 8,
-  "ng": 7,
+  "time": "2026-12-25T11:33:37.952333+09:00",
+  "tried": 7,
+  "ok": 0,
+  "old": 3,
+  "ng": 4,
   "reasons": {
-   "fetch:<HTTPError 403: 'Forbidden'>": 2,
-   "nodate": 4,
+   "fetch:<HTTPError 403: 'Forbidden'>": 1,
+   "nodate": 2,
    "fetch:<HTTPError 404: 'Not Found'>": 1
   },
   "samples": [
    {
     "title": "2年連続の全国舞台「一戦必勝」目指す 津山の女子バスケチーム「KIZUNA」 2",
-    "source": "Excite エキサイト",
-    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
-    "detail": "www.excite.co.jp"
-   },
-   {
-    "title": "岡山県備前市の飲食店や観光地を巡るスタンプラリー 「備前ぐるっとラリー」開催 2",
     "source": "Excite エキサイト",
     "reason": "fetch:<HTTPError 403: 'Forbidden'>",
     "detail": "www.excite.co.jp"
@@ -276,22 +273,10 @@
     "detail": "abema.tv len=31457"
    },
    {
-    "title": "《気軽に楽しく乗り比べ！EV試乗体験フェスタ》岡山国際サーキットで3台を乗り比べ",
-    "source": "Webタウン情報おかやま",
-    "reason": "nodate",
-    "detail": "tjokayama.jp len=31958"
-   },
-   {
     "title": "【速報】岡山市南区泉田で煙が出ていると通報 情報カメラで黒煙を確認 延焼中か 消",
     "source": "ｄメニューニュース",
     "reason": "fetch:<HTTPError 404: 'Not Found'>",
     "detail": "topics.smt.docomo.ne.jp"
-   },
-   {
-    "title": "《勝央町》新春に箏の音色を楽しむコンサートを開催",
-    "source": "Webタウン情報おかやま",
-    "reason": "nodate",
-    "detail": "tjokayama.jp len=28083"
    },
    {
     "title": "総社市長の捨て猫保護動画に猫の愛情あふれる11秒",
@@ -304,6 +289,46 @@
  },
  "items": [
   {
+   "id": "8af752f21158ebe8",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】南部では、強風に注意してください。岡山県では、高波に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-25T10:58:18+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "3119bbabba31a6fb",
+   "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】南部では、強風に注意してください。岡山県では、高波に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-25T10:58:18+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "066c0e8a9dc19085",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（波浪）「【岡山県波浪警報・注意報】南部では、高波に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-25T10:10:26+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "2c76af96841fbfc4",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（暴風）「【岡山県暴風（雪）警報・注意報】南部では、強風に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-25T10:10:26+09:00",
+   "event_date": ""
+  },
+  {
    "id": "f8777fab9c350b4c",
    "title": "2年連続の全国舞台「一戦必勝」目指す 津山の女子バスケチーム「KIZUNA」 25日からU―15大会",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1TDkxeENna2l6X1dMbEpCQ214UEdCRTBFUk9SUTlIS1Z1SlZUZnItQjR5SmcweTRQclMyeHM4VHUxS3NDTUNuLTRCYXY3LXlSSGo1cEZtN3p2cHl0VXpQRUd6dkRfVWVlcUdOZ1JLZzMxUVBrZjdj?oc=5",
@@ -313,7 +338,7 @@
    "pub": "2026-12-25T07:21:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "6df64a92e468edc3",
@@ -523,7 +548,7 @@
    "pub": "2026-12-24T16:40:29+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "6d34351d9c3d0619",
@@ -743,7 +768,7 @@
    "pub": "2026-12-23T19:21:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "a244a9997964da70",
@@ -2572,7 +2597,7 @@
    "pub": "2026-12-18T17:00:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "10bd1344e8b3db5c",
@@ -2760,28 +2785,6 @@
    "pub": "2026-12-18T12:31:00+09:00",
    "event_date": "",
    "chk": "ok"
-  },
-  {
-   "id": "f614b65dea3172ee",
-   "title": "ティーパーティーで素敵な出会いを！岡山市が婚活イベントの参加者募集 2027年2月開催",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9scUpMTHF3UHdEMkhNNkNkMS1fU09IWEkzWkdLczhoSmVvVW9UMVV1aVBtdWVwTmtHY0dWZ1V1RmkxbjN0eHFOU0NsMUVod2o3?oc=5",
-   "source": "KSBニュース",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2026-12-18T10:37:00+09:00",
-   "event_date": "",
-   "chk": "ok",
-   "chk_n": 1
-  },
-  {
-   "id": "f2eda7f37a2a5b65",
-   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（その他注意報）「【岡山県濃霧注意報】注意報を解除します。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-18T10:21:38+09:00",
-   "event_date": ""
   }
  ]
 }
