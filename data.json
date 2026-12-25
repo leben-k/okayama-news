@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-25T02:15:25.371039+09:00",
+ "updated": "2026-12-25T09:49:40.269009+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 676,
-   "adopted": 284,
-   "new": 60
+   "raw": 658,
+   "adopted": 291,
+   "new": 66
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 782,
-   "adopted": 68,
-   "new": 11
+   "raw": 787,
+   "adopted": 62,
+   "new": 8
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 52,
-   "adopted": 30,
-   "new": 17
+   "raw": 59,
+   "adopted": 37,
+   "new": 24
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -235,20 +235,34 @@
   "76f66bddeeeba8a8": "2026-12-24",
   "c01a16161612b1ef": "2026-12-25",
   "7fdb3c2c04e9213a": "2026-12-25",
-  "11c157775d0cf660": "2026-12-25"
+  "11c157775d0cf660": "2026-12-25",
+  "66986039b219cc2f": "2026-12-25",
+  "6aa76f1d21fc44da": "2026-12-25",
+  "093fb29d7ec9c13c": "2026-12-25",
+  "be06a31b93aacf8a": "2026-12-25",
+  "b4e63d194bae0405": "2026-12-25",
+  "6a06b9f866caf867": "2026-12-25",
+  "5a076713e7d6118e": "2026-12-25",
+  "7819b3054a421070": "2026-12-25"
  },
  "verify_report": {
-  "time": "2026-12-25T02:15:25.371039+09:00",
-  "tried": 17,
-  "ok": 7,
-  "old": 3,
+  "time": "2026-12-25T09:49:40.269009+09:00",
+  "tried": 24,
+  "ok": 9,
+  "old": 8,
   "ng": 7,
   "reasons": {
-   "fetch:<HTTPError 403: 'Forbidden'>": 3,
-   "nodate": 3,
+   "fetch:<HTTPError 403: 'Forbidden'>": 2,
+   "nodate": 4,
    "fetch:<HTTPError 404: 'Not Found'>": 1
   },
   "samples": [
+   {
+    "title": "2年連続の全国舞台「一戦必勝」目指す 津山の女子バスケチーム「KIZUNA」 2",
+    "source": "Excite エキサイト",
+    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
+    "detail": "www.excite.co.jp"
+   },
    {
     "title": "岡山県備前市の飲食店や観光地を巡るスタンプラリー 「備前ぐるっとラリー」開催 2",
     "source": "Excite エキサイト",
@@ -265,19 +279,7 @@
     "title": "《気軽に楽しく乗り比べ！EV試乗体験フェスタ》岡山国際サーキットで3台を乗り比べ",
     "source": "Webタウン情報おかやま",
     "reason": "nodate",
-    "detail": "tjokayama.jp len=31986"
-   },
-   {
-    "title": "真庭旧9町村の魅力アートに 廣山さん制作、ギフトボックス展示",
-    "source": "Excite エキサイト",
-    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
-    "detail": "www.excite.co.jp"
-   },
-   {
-    "title": "2026年12月26日(土)～12月27日（日）岡山週末イベントスケジュール -",
-    "source": "岡山おにさんぽ",
-    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
-    "detail": "onisanpo.com"
+    "detail": "tjokayama.jp len=31958"
    },
    {
     "title": "【速報】岡山市南区泉田で煙が出ていると通報 情報カメラで黒煙を確認 延焼中か 消",
@@ -289,12 +291,51 @@
     "title": "《勝央町》新春に箏の音色を楽しむコンサートを開催",
     "source": "Webタウン情報おかやま",
     "reason": "nodate",
-    "detail": "tjokayama.jp len=27997"
+    "detail": "tjokayama.jp len=28083"
+   },
+   {
+    "title": "総社市長の捨て猫保護動画に猫の愛情あふれる11秒",
+    "source": "X",
+    "reason": "nodate",
+    "detail": "x.com len=17037"
    }
   ],
   "fixed": 0
  },
  "items": [
+  {
+   "id": "f8777fab9c350b4c",
+   "title": "2年連続の全国舞台「一戦必勝」目指す 津山の女子バスケチーム「KIZUNA」 25日からU―15大会",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1TDkxeENna2l6X1dMbEpCQ214UEdCRTBFUk9SUTlIS1Z1SlZUZnItQjR5SmcweTRQclMyeHM4VHUxS3NDTUNuLTRCYXY3LXlSSGo1cEZtN3p2cHl0VXpQRUd6dkRfVWVlcUdOZ1JLZzMxUVBrZjdj?oc=5",
+   "source": "Excite エキサイト",
+   "cat": "催し",
+   "region": "津山市",
+   "pub": "2026-12-25T07:21:00+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
+  },
+  {
+   "id": "6df64a92e468edc3",
+   "title": "【岡山】2026年12月26日～31日｜年末・大晦日開催の無料イベント10選 フェス＆イルミ",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSUUJjYUJGeW5jMjVaX3NlZ3gxNnQ5SG53dmloNEVnR3FHYVFRYURpem9JSlNTZGR1Y2doSzNpWkxtM0pYSEtqZzM1a0VEcFV0cHc?oc=5",
+   "source": "いこーよニュース",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-25T06:32:08+09:00",
+   "event_date": "2026-12-26",
+   "chk": "ok"
+  },
+  {
+   "id": "0159c71932e62c37",
+   "title": "【岡山】2026年12月26日～31日｜年末・大晦日開催の無料イベント10選 ...",
+   "url": "https://report.iko-yo.net/articles/36522",
+   "source": "いこーよニュース",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-24T22:30:00+09:00",
+   "event_date": "2026-12-26"
+  },
   {
    "id": "e3bc5d9b628a100f",
    "title": "岡山 死亡事故起きた裸祭り 有識者が伝統継承と安全確保へ提言",
@@ -314,6 +355,17 @@
    "cat": "催し",
    "region": "新見市",
    "pub": "2026-12-24T19:34:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "5c5b204ceab19242",
+   "title": "【画像】無免許運転の疑い 岡山県美作市の男(59)を逮捕",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aekgxdGl0X240eDlHYWpYaWp3NGQ3NS1UNzd5ODVubXF0emNKaHItdmtrMHBWWE5PLW82SEhIb0tXNTgtcFRJRWJTRFVxakdrYks3QVVJb0pLaThtU2hJbUNoclJZc2dmb1pKbkhXU0dLWVB1TF9rcHR6WDA?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "事件",
+   "region": "美作市",
+   "pub": "2026-12-24T19:02:24+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -360,7 +412,7 @@
    "pub": "2026-12-24T17:26:00+09:00",
    "event_date": "2027-01-04",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "8f30e0cadd0f3813",
@@ -471,7 +523,7 @@
    "pub": "2026-12-24T16:40:29+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "6d34351d9c3d0619",
@@ -506,6 +558,17 @@
    "event_date": ""
   },
   {
+   "id": "ae8bad4547a64b96",
+   "title": "【画像】【岡山県倉敷市ふるさと納税】2027年の控除上限見直しを前に。株式会社LACモービルが提供する新車キャンピングカー「リバティ 52DBi」4WDディーゼルモデルを受付中 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LaXMydzBwSDBQeUg3VDd3VzlseG1PQVM1UFhQVENFeEZWaThNazh4SFk2YmRScVNzcG1UNUk5X3pHRFRuakx1Mm4zajdjNzJMT3hCaE9sRHpMdEs1Zks2Zl9kYlZfaU9ZOHJLc2g5a2tjaTFTdC00?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "催し",
+   "region": "倉敷市",
+   "pub": "2026-12-24T16:00:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "6327a219d545e705",
    "title": "国交相「整備前倒しを」 ホームドアの協議会開催",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uM3YxY1g1RGJRaHRCcWhSX3pFdTFKdFQ5VVVwZUtOUHBuM1I2bjNpbEhTczJwdW9fU2I3eGpuNmlKN0d3cUppa3R1R092REJVaGc?oc=5",
@@ -526,7 +589,7 @@
    "pub": "2026-12-24T12:42:44+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "6d7b3698ce327ecf",
@@ -614,6 +677,17 @@
    "chk_n": 3
   },
   {
+   "id": "c7ec8eec312eed6f",
+   "title": "成人式にも同行？市長×ネコちゃんコンビ早くも“ご当地コラボ”進行中!? 地元パン屋での商品化のアイデアも…保護ネコから一躍スターに！総社市の片岡市長が生中継で明かす",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LZFJoVU1LU1Q0RHl1RzYxQ295S3R2aXRTR0VXT0dHQW9rb2ZOdjlVMkplblVBVk1rS2pRdTNSc29wU3ctRnhuTlNjdFlwbGhOMUh2QmlUV3ZuRTMtcTAxbTNNNS0yczlzdlh4Z3Rn?oc=5",
+   "source": "au Webポータル",
+   "cat": "事件",
+   "region": "総社市",
+   "pub": "2026-12-24T07:30:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "24755be2760bbf53",
    "title": "【画像】女性のスカートの中を盗撮しようとした岡山市の男性職員(20代)を停職6カ月 11月に逮捕",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53R2JSWllnWm9VTDNiaFZHRDVqX0huRFltOEVVbUR4TG9hLUhzaktpSlRpMVpoekdZb0VsSHNmUmFHUUlaSWFXNmdfOTIxTkQ2dDlMeFlNNnJSVnNXZmFqUFozQ05TMlkwQ3YyOEhkanV6NEstMDRXcUpaU0w?oc=5",
@@ -669,7 +743,7 @@
    "pub": "2026-12-23T19:21:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "a244a9997964da70",
@@ -734,6 +808,17 @@
    "cat": "催し",
    "region": "真庭市",
    "pub": "2026-12-23T17:58:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "9951a50a9cfdd107",
+   "title": "【画像】井原正巳ナショナルチームダイレクターが所信表明「今まで経験してきたことを全て還元」 大岩剛監督に全幅の信頼「芯がしっかりしている」 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wLV9SODRYeUhvYmpMT0RmMHlxU1duaFZ5YU1ZcndXQU5NczhqMnJPcUNoQWRfLWh2WlE4eHhwVUdjVFpwVXRoTlcwbXFYQW5aWUxOSWpOMENVVlpNdXRzX3Q1ZTRROS1ORlVqU2JpZDhKVVpCMGliaFktUjE?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "催し",
+   "region": "井原市",
+   "pub": "2026-12-23T17:36:11+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -840,6 +925,17 @@
    "region": "倉敷市",
    "pub": "2026-12-23T16:00:00+09:00",
    "event_date": "2026-12-27",
+   "chk": "ok"
+  },
+  {
+   "id": "0ce3f886c3262c90",
+   "title": "【画像】世界でバズった“ネコ×市長”生出演！「総社市の『総くん』で～す」生放送でもメロメロ状態…里親募集のつもりが「アラブからもメッセージ」本当の飼い主になったワケを独占告白 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15VC1qTUpJNWNXWWw1anNvdksyRjR3cHlOdGJZZ1AyTUdFN3NWQTJLemQ0QlJXaFlUcnFueWVwNTZLOUFtc2txODJUdDlOWmIzcWFiQno1RWZNekJtUHhJUi1nS0lBeG9yVG9xdGFMd2diNER3VC1SVU54Vm4?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "催し",
+   "region": "総社市",
+   "pub": "2026-12-23T15:50:00+09:00",
+   "event_date": "",
    "chk": "ok"
   },
   {
@@ -1266,6 +1362,17 @@
    "chk": "ok"
   },
   {
+   "id": "a27e15b36551c0a9",
+   "title": "【画像】岡山リベッツ 総社市で初の公式戦開催へ 岡山武道館の床の陥没で 2027年2月",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52bUYzcFJUZnBmb0pTRFViU1gxTUZQU1RjcE1VWlE2QVMzTkl1STBsTDJKMkNUN2NjMXN4SDlnWm04OTRMSDdnNU1FUC03SDk0Z2dqQWs1UDFYbUlFUWp0T1FtVTAtYTNoZDZwZnU0cklsekVTRzJJSUQtTUc?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "催し",
+   "region": "総社市",
+   "pub": "2026-12-22T18:08:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "f7214cc6eb709e4b",
    "title": "《勝央町》新春に箏の音色を楽しむコンサートを開催",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RTHBYRWpDaXNxakpsZWMySDFmM3pEbXdFaTd4N1NfU2dueUluZXp1dU5td2FoZUIxaFJab2pzLW9ZM0RCb2dyUUVWLVA2V1BJ?oc=5",
@@ -1275,7 +1382,7 @@
    "pub": "2026-12-22T17:15:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "50cb5c3feed930b7",
@@ -2020,6 +2127,17 @@
    "chk": "ok"
   },
   {
+   "id": "11fd70b6680aa504",
+   "title": "犠牲者追悼の「巡行」開催へ 来年２月の西大寺会陽 実行委が計画",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02N25ISXNOMXlXNXJodUlTZ1JxNnBzR2QwM09ZdHQxdHRQYk1jS01PVElBZmJwZFJ0QVNWMUU4QjRlMEFhSUJicWV6bTh4NXV3bGc?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-19T17:00:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "6114088070821ea9",
    "title": "不同意わいせつ事件 倉敷署巡査部長を懲戒処分 岡山県警",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10bjVoUTZnNV9vZEpla0lBRTNtWUpGTGRpLU9GX0tqRHU1RjVxZ1BYUVFoX2MwYVdSZUpxVjNVNWtDdEl1Y1BESzZzTXFxWk82aFVZdlBITDhUc2xNWXhJ?oc=5",
@@ -2301,6 +2419,17 @@
    "chk": "ok"
   },
   {
+   "id": "4e80d06316a9855a",
+   "title": "笠岡の交差点で歩行者転倒させ、けが負わす 容疑で軽乗用車の女逮捕",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jQkFwNnlZSlI1ZmM3T2g2SjFPS0pCVlZWVng0Uy1ZSGp6Z0hWNy1oSU1vcmZsU0NGbWdneGpMSl9RYndkbXhYY1kyQmFYYmxPMlE?oc=5",
+   "source": "山陽新聞",
+   "cat": "事件",
+   "region": "笠岡市",
+   "pub": "2026-12-18T19:56:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "9f75e2448c12151b",
    "title": "警察署の建物やパトカーに生卵を投げつけ…敷地内や周辺には10個入りの卵パックが6つ 無職の女（46）と中学生2人を逮捕 【岡山・津山市】（RSK山陽放送）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zem9aNkJKLXYwb2R0dm5CNkpkdHdzQVAxNGNIWThoX1ppMllIME9JUklIQVNYSVdSZVRPM09qTi1PcDk1TnVNd1lYbW5xOTk5c1IyYk93aVZ4a2FyLUFFa3g4SmRSM21kdEFxRVVqcFpnSXR1VWNacWhEcE5CRGs?oc=5",
@@ -2432,6 +2561,18 @@
    "pub": "2026-12-18T17:00:00+09:00",
    "event_date": "",
    "chk": "ok"
+  },
+  {
+   "id": "15de1bbd1b45f131",
+   "title": "総社市長の捨て猫保護動画に猫の愛情あふれる11秒",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGQ295OG1CTkxDOVZRTzhveEV4b0YteWJJVmVKcE93NEp6VkMxUlhkZEFtbmI2Skp6THphM3kybFpVTmRiWXg3al9GOWd0dUlaUVNfM2xrVQ?oc=5",
+   "source": "X",
+   "cat": "事件",
+   "region": "総社市",
+   "pub": "2026-12-18T17:00:00+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "10bd1344e8b3db5c",
@@ -2640,46 +2781,6 @@
    "cat": "災害",
    "region": "県内・その他",
    "pub": "2026-12-18T10:21:38+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "e9b278d899240203",
-   "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】岡山県では、濃霧による視程障害に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-18T05:43:23+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "805dc3a007352ceb",
-   "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】岡山県では、濃霧による視程障害に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-18T05:43:23+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "43bd1f737149194d",
-   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（その他注意報）「【岡山県濃霧注意報】岡山県では、濃霧による視程障害に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-18T05:39:44+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "05777bf6300f1c55",
-   "title": "ティーパーティーで素敵な出会いを！岡山市が婚活イベントの ...",
-   "url": "https://news.yahoo.co.jp/articles/c9ead4bc429c68f821c438f2c51cd5572f6a0f7e",
-   "source": "Yahoo!ニュース",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2026-12-18T02:39:00+09:00",
    "event_date": ""
   }
  ]
