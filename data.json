@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-26T06:41:58.928561+09:00",
+ "updated": "2026-12-26T10:50:12.475191+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 620,
-   "adopted": 269,
-   "new": 62
+   "raw": 612,
+   "adopted": 266,
+   "new": 59
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
    "raw": 775,
-   "adopted": 57,
+   "adopted": 58,
    "new": 3
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 54,
-   "adopted": 31,
-   "new": 16
+   "raw": 66,
+   "adopted": 36,
+   "new": 21
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -67,9 +67,9 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 8,
-   "adopted": 8,
-   "new": 0
+   "raw": 9,
+   "adopted": 9,
+   "new": 3
   }
  },
  "stale_ids": {
@@ -260,16 +260,17 @@
   "93ac91fd27aaea00": "2026-12-26",
   "a729a5a87d044164": "2026-12-26",
   "7dee2e20fe6f3bb7": "2026-12-26",
-  "d8d1fa302e123e3e": "2026-12-26"
+  "d8d1fa302e123e3e": "2026-12-26",
+  "66a589efba4d055c": "2026-12-26"
  },
  "verify_report": {
-  "time": "2026-12-26T06:41:58.928561+09:00",
-  "tried": 17,
-  "ok": 4,
-  "old": 4,
-  "ng": 9,
+  "time": "2026-12-26T10:50:12.475191+09:00",
+  "tried": 14,
+  "ok": 6,
+  "old": 1,
+  "ng": 7,
   "reasons": {
-   "nodate": 7,
+   "nodate": 5,
    "fetch:<HTTPError 404: 'Not Found'>": 2
   },
   "samples": [
@@ -292,22 +293,10 @@
     "detail": "abema.tv len=31457"
    },
    {
-    "title": "《オールトヨタ＆ダイハツ新春FUNフェスタ2027 in コンベックス岡山》入場",
-    "source": "Webタウン情報おかやま",
-    "reason": "nodate",
-    "detail": "tjokayama.jp len=30499"
-   },
-   {
     "title": "岡山キャンパスで第9回ランチタイムコンサートが開催",
     "source": "J-CAST ニュース",
     "reason": "nodate",
-    "detail": "www.j-cast.com len=216378"
-   },
-   {
-    "title": "三井アウトレットパーク 倉敷「新春運試し！モンスターガチャ」イベントに高さ2.4",
-    "source": "岡山経済新聞",
-    "reason": "nodate",
-    "detail": "okayama.keizai.biz len=78381"
+    "detail": "www.j-cast.com len=216430"
    },
    {
     "title": "１１月に盗撮未遂容疑で現行犯逮捕…岡山市職員を停職6か月の懲戒処分",
@@ -320,11 +309,91 @@
     "source": "山陽新聞",
     "reason": "fetch:<HTTPError 404: 'Not Found'>",
     "detail": "www.sanyonews.jp"
+   },
+   {
+    "title": "「バールを持っていただけで逮捕されるとは…」笠岡市で男（64）を現行犯逮捕 近く",
+    "source": "Yahoo!ニュース",
+    "reason": "fetch:<HTTPError 404: 'Not Found'>",
+    "detail": "news.yahoo.co.jp"
    }
   ],
   "fixed": 0
  },
  "items": [
+  {
+   "id": "b82cdb1b071daa41",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】北部では、大雪に警戒してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-26T10:34:49+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "a0b24b7658e3acc1",
+   "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】北部では、大雪に警戒してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-26T10:34:49+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "43078348c2bbf011",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（大雪）「【岡山県大雪警報・注意報】北部では、大雪に警戒してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-26T10:34:37+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "6f58f31153144a55",
+   "title": "岡山県北部で積雪 真庭市などで大雪警報発令",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XSDI2Y01lZUduWlp4WUVTb0JyMWVTN2gtMjkwMkR4MjdSZWJZYVMzc1cyMVV4Ml9ZTnhfY0tfbFlkejk3a1dtNWpkYS1RRVpvS3c?oc=5",
+   "source": "山陽新聞",
+   "cat": "災害",
+   "region": "真庭市",
+   "pub": "2026-12-26T09:42:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "9d5ffb9d908b7b34",
+   "title": "岡山県真庭市などに大雪警報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kUzdBTmMyZGIxZ1pIS2FiUzFNeV9GUmYyRDVXdDNyazljeEkyb0xiR0tIOGlVUGJ2WURiVVhnWUJoNGtCOGhCU21RUV91LUw1Q042bUN4cE1RNkdiZE9Z?oc=5",
+   "source": "NHKニュース",
+   "cat": "災害",
+   "region": "真庭市",
+   "pub": "2026-12-26T09:25:03+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "6275b5fadccdf249",
+   "title": "【大雪警報】岡山県・真庭市、新庄村、鏡野町に発表 08:12時点（TBS NEWS DIG Powered by JNN）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jLTcxZ2tkWC1qR1loZFBjRXNLQ0lqby01eVh3d2tDS2twZmZjVm5Ib2JqTFd4T3djcmVROU4wV1ZZSkhtNHNFeGF5QUR4bmNkYTRGSVFSRE5lZy1QWVM3dDZpNUUxMkNyMnNfNTNJT1BFYVFYMXVXSEt5SC0tTms?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "災害",
+   "region": "真庭市",
+   "pub": "2026-12-26T08:17:46+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "e5e5103afdc8d5ef",
+   "title": "【大雪警報】岡山県・真庭市、新庄村、鏡野町に発表 08:12時点",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GLVNKTm1BV3NXbzlPdnBGSThMd19oMGpRb2hMUm80RjBna2I1dXMxa1dtY1kxVGpDOFQ4YUQwLXA5Z3VycEk4X0xLaC13V0RHaUluWHZROA?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "災害",
+   "region": "真庭市",
+   "pub": "2026-12-26T08:12:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
   {
    "id": "2d124238b5f2a161",
    "title": "熊山橋のあたり――永瀬清子が愛したふるさと赤磐",
@@ -335,7 +404,7 @@
    "pub": "2026-12-26T06:03:13+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "683a101d5972b3bd",
@@ -347,7 +416,7 @@
    "pub": "2026-12-26T06:03:11+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "f2b689ba5000dd35",
@@ -359,7 +428,7 @@
    "pub": "2026-12-26T01:12:36+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "eb5d6f1395b46b80",
@@ -422,6 +491,17 @@
    "cat": "催し",
    "region": "赤磐市",
    "pub": "2026-12-25T17:45:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "0b1d9ade3382e13e",
+   "title": "なぜコブダイ⁉ 新年の干支「ひつじ」にちなんだ企画展 十二支で難度は\"最高” 岡山・玉野市の渋川マリン水族館",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNb0tjc0lVeUtfNEJNN2piU2tncUxPS1Q2LVQ2NjdtQ1ltRkZFcHJ1eVJtTVIyRGRxbWt5bHpqTDJfd3hkNUFDdjlVY3Q3ZmlFcWpDVzkxWmJ6MS1CX1BpcHhOZjBmWm8xZmU2ZHIxUnVqREdLanRPVS1sNktuSzg?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "催し",
+   "region": "玉野市",
+   "pub": "2026-12-25T17:35:29+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -500,7 +580,7 @@
    "pub": "2026-12-25T13:39:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "9af20f62fc4e552e",
@@ -671,6 +751,17 @@
    "cat": "事件",
    "region": "美作市",
    "pub": "2026-12-24T18:22:30+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "204cf7f399f04833",
+   "title": "キーワードは「特別感・地元・芸術」 天満屋岡山店の体験型福袋 応募受付中",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XeGFkZEM3VTMzVzE1a0RkaVdSdnAySWNCZF9kYTh0SHVPMzdOWTd6aHZEdkg0ckJqemlEZFByaEo5TnBab19WUEVfSVZRa0Y5?oc=5",
+   "source": "KSBニュース",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-24T17:54:00+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -1013,7 +1104,7 @@
    "pub": "2026-12-24T07:17:33+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "24755be2760bbf53",
@@ -1787,7 +1878,7 @@
    "pub": "2026-12-22T17:00:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "3d26990f5f1fec29",
@@ -2638,52 +2729,6 @@
    "cat": "事件",
    "region": "笠岡市",
    "pub": "2026-12-19T11:55:00+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 2
-  },
-  {
-   "id": "d570b0c37e2aba28",
-   "title": "捨て猫を保護し、里親を探していた岡山県総社市の市長に心境の変化「自分が引き取るしかないかなと」→市長以外みんな最初からわかってた",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAwZXR0bFVVbGktOGRnZldDOExYQ2xtZVNmNDA0a1BZWURXemVTU2xzMTdQR3E5WXhwVnh6aTV5aXN1cVpRNEE?oc=5",
-   "source": "Togetter",
-   "cat": "事件",
-   "region": "総社市",
-   "pub": "2026-12-19T10:21:54+09:00",
-   "event_date": "",
-   "chk": "ok",
-   "chk_n": 2
-  },
-  {
-   "id": "5c21e53ffe1782cb",
-   "title": "いばらのたからばこ 井原市体験博覧会",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVnJxanBuZ0JOYmNTd0hEa2hybmxNM0ZmVVpNMEtRdVFsWkNMQlFNRVlMWFJCZFhlZTRWVlBFdXJpQ0ppSDlrXzdCTG8tR2RTU0h0eEpRVE12U2dZYndTWm9FNGFtRXNldXB4emdDWTVCVUljNmNwSFFpM0c2SEFzdjhvbkl1eHhTd0NoUWJqM2lCUmJYYURiTXdmd0lzSnFYRlRXck4xbDdsb0VpUEtRV2FQdllQZzEzUkk0WkdrZ19XMGwxWUJENUUybXU3bFZoclBzT2tzRdIBhgFBVV95cUxPamUzaGVsMkhra25idVh3eEljRmFkSkxxOEZTWkt1cTB0OHEyei1ia3NpMmZiclY3d2pIeDdZTTVNWkFLMzFGQjNYSHA3NUFURk9BSDY3TEVCNjhseG9MWVoycXBnNzVteUw2WjQ1YWhvNVBQbElIVUV1dUMyQWJDNWRSVW54dw?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "催し",
-   "region": "井原市",
-   "pub": "2026-12-19T10:00:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "730d442956c51e3f",
-   "title": "玉野市 ５０年の歩み収録 「市史Ⅱ」刊行 ２０日に記念講演会",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzOXNaVzAwMVZveHE0M2o5WER4QnduNk1fY3VRSEhJa0I1Q09KTWwxUXdNbVprdFYzX3dURUxEaUZPSkVOV0dTa3lTbHp0ZlZOZGpORlJ5YXJNeHhqQzVzYnMxNXV5c0k?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "玉野市",
-   "pub": "2026-12-19T09:35:40+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "34d102348159d49f",
-   "title": "真庭で事務所兼倉庫全焼【動画あり】",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9COHNYN05pMmY3Nll0VGlNQXJPYzlwSlRuOGl5REoxbzJ6MXBkQ0NSODRaSGIyMmp1VHprd1JYR0NramxYdVh1ZklvaXJENlFhbUR1M0dlc21KRjhoeDZhWDhFcm5wcE5kZmFFUTB2T0VxQ2dnZGdz?oc=5",
-   "source": "山陽新聞",
-   "cat": "火災",
-   "region": "真庭市",
-   "pub": "2026-12-19T08:23:35+09:00",
    "event_date": "",
    "chk": "ng",
    "chk_n": 3
