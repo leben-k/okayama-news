@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-26T23:50:21.190213+09:00",
+ "updated": "2026-12-27T04:12:01.962884+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 611,
-   "adopted": 256,
-   "new": 58
+   "raw": 614,
+   "adopted": 259,
+   "new": 54
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 768,
+   "raw": 773,
    "adopted": 62,
-   "new": 5
+   "new": 3
   },
   "Bingニュース": {
-   "ok": 22,
-   "ng": 0,
-   "raw": 62,
-   "adopted": 37,
-   "new": 21
+   "ok": 21,
+   "ng": 1,
+   "raw": 47,
+   "adopted": 32,
+   "new": 19
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -67,8 +67,8 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 10,
-   "adopted": 10,
+   "raw": 12,
+   "adopted": 12,
    "new": 4
   }
  },
@@ -270,34 +270,83 @@
   "8e600b76df2a0c4a": "2026-12-26",
   "da291e4d18511688": "2026-12-26",
   "98771534fc0889ae": "2026-12-26",
-  "daf22faaf97a7fff": "2026-12-26"
+  "daf22faaf97a7fff": "2026-12-26",
+  "bfde7f67f01fd864": "2026-12-27",
+  "69dd07a66b7b6d82": "2026-12-27"
  },
  "verify_report": {
-  "time": "2026-12-26T23:50:21.190213+09:00",
-  "tried": 13,
-  "ok": 8,
-  "old": 3,
-  "ng": 2,
+  "time": "2026-12-27T04:12:01.962884+09:00",
+  "tried": 7,
+  "ok": 2,
+  "old": 2,
+  "ng": 3,
   "reasons": {
+   "fetch:<HTTPError 404: 'Not Found'>": 1,
    "nodate": 2
   },
   "samples": [
    {
     "title": "岡山大学Jホールレインボーコンサート バレエとピアノと語りによる「くるみ割り人形",
     "source": "OHK岡山放送",
-    "reason": "nodate",
-    "detail": "www.ohk.co.jp len=77822"
+    "reason": "fetch:<HTTPError 404: 'Not Found'>",
+    "detail": "www.ohk.co.jp"
    },
    {
     "title": "2027 岡山国際サーキット花火大会 produced by 磯谷煙火店",
     "source": "Howl.link",
     "reason": "nodate",
     "detail": "t.co len=278"
+   },
+   {
+    "title": "年末は「無料バス」で徳島に帰ろう！12/28(月) 、大阪・神戸・岡山から出発す",
+    "source": "徳島県ホームページ",
+    "reason": "nodate",
+    "detail": "www.pref.tokushima.lg.jp len=40312"
    }
   ],
   "fixed": 0
  },
  "items": [
+  {
+   "id": "eeb0804daf49942e",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】北部では、落雷に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-26T23:56:17+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "51d0f7f64301f246",
+   "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】北部では、落雷に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-26T23:56:17+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "14412e3b7b40c6ba",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（大雪）「【岡山県大雪警報・注意報】注意報を解除します。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-26T23:56:02+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "8169c4da0aaa8b3c",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（その他注意報）「【岡山県雷・着雪注意報】北部では、落雷に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-26T23:56:02+09:00",
+   "event_date": ""
+  },
   {
    "id": "8de6543623ada2dd",
    "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】北部では、大雪や落雷、電線等への着雪に注意してください。」",
@@ -348,7 +397,7 @@
    "pub": "2026-12-26T18:15:28+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "590b821007d62f54",
@@ -393,7 +442,7 @@
    "pub": "2026-12-26T16:07:11+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "52ec3e33cfcf4e06",
@@ -454,6 +503,17 @@
    "source": "山陽新聞",
    "cat": "災害",
    "region": "真庭市",
+   "pub": "2026-12-26T09:42:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "b552da93b864d9cd",
+   "title": "岡山県北で積雪 真庭などで警報、岡山市で初雪も",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhN3RVM1hIbDdJdkplOGQ5Ukh0d01oc0hVN1hUWUR1SWF0OWdsUWQzZ29ZRjFhWnJkVVN2b25lV182NkwyNGxEaUxQcmtZWDVwTHFtQnExRnpNVUU?oc=5",
+   "source": "山陽新聞",
+   "cat": "災害",
+   "region": "岡山市",
    "pub": "2026-12-26T09:42:00+09:00",
    "event_date": "",
    "chk": "ok"
@@ -808,14 +868,14 @@
    "chk": "ok"
   },
   {
-   "id": "6df64a92e468edc3",
-   "title": "【岡山】2026年12月26日～31日｜年末・大晦日開催の無料イベント10選 フェス＆イルミ",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSUUJjYUJGeW5jMjVaX3NlZ3gxNnQ5SG53dmloNEVnR3FHYVFRYURpem9JSlNTZGR1Y2doSzNpWkxtM0pYSEtqZzM1a0VEcFV0cHc?oc=5",
-   "source": "いこーよニュース",
+   "id": "11fd70b6680aa504",
+   "title": "犠牲者追悼の「巡行」開催へ 来年２月の西大寺会陽 実行委が計画",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02N25ISXNOMXlXNXJodUlTZ1JxNnBzR2QwM09ZdHQxdHRQYk1jS01PVElBZmJwZFJ0QVNWMUU4QjRlMEFhSUJicWV6bTh4NXV3bGc?oc=5",
+   "source": "山陽新聞",
    "cat": "催し",
    "region": "県内・その他",
-   "pub": "2026-12-25T06:32:08+09:00",
-   "event_date": "2026-12-26",
+   "pub": "2026-12-25T05:00:00+09:00",
+   "event_date": "",
    "chk": "ok"
   },
   {
@@ -827,16 +887,6 @@
    "region": "県内・その他",
    "pub": "2026-12-25T01:00:00+09:00",
    "event_date": ""
-  },
-  {
-   "id": "0159c71932e62c37",
-   "title": "【岡山】2026年12月26日～31日｜年末・大晦日開催の無料イベント10選 ...",
-   "url": "https://report.iko-yo.net/articles/36522",
-   "source": "いこーよニュース",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-24T22:30:00+09:00",
-   "event_date": "2026-12-26"
   },
   {
    "id": "e3bc5d9b628a100f",
@@ -1265,30 +1315,6 @@
    "pub": "2026-12-23T22:32:22+09:00",
    "event_date": "",
    "chk": "ok"
-  },
-  {
-   "id": "a3338768dd3cb0cb",
-   "title": "2026年12月26日(土)～12月27日（日）岡山週末イベントスケジュール",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4zLXBNQnNuZ1EwMXRlUDRLOXZ1WE9HeF9UN2prc3J0QWhCUlNVZVBxZlJDTjBPRjV0ck1qVGZVN3hZVjVoMlpldGdB?oc=5",
-   "source": "岡山おにさんぽ",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-23T22:24:09+09:00",
-   "event_date": "2026-12-26",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "385b5ea47cdc985b",
-   "title": "2026年12月26日(土)～12月27日（日）岡山週末イベントスケジュール - パート 5",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tRi12QkdPWngzYThZeTR4NEI3SXFQMExacWdrdTlCeUhZRC1nQ01zd29lbnlEOE4yV2xjOWRoeDVHQVBOOXowbkhzUFo?oc=5",
-   "source": "岡山おにさんぽ",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-23T22:24:09+09:00",
-   "event_date": "2026-12-26",
-   "chk": "ng",
-   "chk_n": 3
   },
   {
    "id": "f0f7c167947ce86d",
@@ -2328,6 +2354,18 @@
    "pub": "2026-12-21T17:44:00+09:00",
    "event_date": "",
    "chk": "ok"
+  },
+  {
+   "id": "fb91cac49c43bcaf",
+   "title": "年末は「無料バス」で徳島に帰ろう！12/28(月) 、大阪・神戸・岡山から出発する片道無料バス運行＆地元企業25社と出会える合同企業説明会を開催",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TYmdtektyeU9UWTBRMmduXzhEYUR6REp1MkVTSTM3YWF4M2IxbTJsdmYzdXBRQzdWQ2VWN0gwQ1ZfeUlycE1nU0JOQTdfV3NxUnB2YS0zeHowLXlLNU5PcHJadFhjUXRoN2JYT3FQSHRFMmtGOGlLU1BWbEJxeHM?oc=5",
+   "source": "徳島県ホームページ",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-21T17:00:00+09:00",
+   "event_date": "2026-12-28",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "944734aa19717d1c",
