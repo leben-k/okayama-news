@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-27T04:12:01.962884+09:00",
+ "updated": "2026-12-27T07:49:49.114049+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 614,
-   "adopted": 259,
-   "new": 54
+   "raw": 608,
+   "adopted": 262,
+   "new": 56
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 773,
-   "adopted": 62,
-   "new": 3
+   "raw": 776,
+   "adopted": 66,
+   "new": 5
   },
   "Bingニュース": {
-   "ok": 21,
-   "ng": 1,
-   "raw": 47,
-   "adopted": 32,
-   "new": 19
+   "ok": 22,
+   "ng": 0,
+   "raw": 59,
+   "adopted": 38,
+   "new": 24
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -67,9 +67,9 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 12,
-   "adopted": 12,
-   "new": 4
+   "raw": 11,
+   "adopted": 11,
+   "new": 3
   }
  },
  "stale_ids": {
@@ -272,19 +272,35 @@
   "98771534fc0889ae": "2026-12-26",
   "daf22faaf97a7fff": "2026-12-26",
   "bfde7f67f01fd864": "2026-12-27",
-  "69dd07a66b7b6d82": "2026-12-27"
+  "69dd07a66b7b6d82": "2026-12-27",
+  "c2e8b422a6a20e6b": "2026-12-27",
+  "ed715e79d86791fe": "2026-12-27",
+  "48f63b942ecce33f": "2026-12-27",
+  "74e3a11467aa0178": "2026-12-27"
  },
  "verify_report": {
-  "time": "2026-12-27T04:12:01.962884+09:00",
-  "tried": 7,
-  "ok": 2,
-  "old": 2,
-  "ng": 3,
+  "time": "2026-12-27T07:49:49.114049+09:00",
+  "tried": 10,
+  "ok": 1,
+  "old": 4,
+  "ng": 5,
   "reasons": {
-   "fetch:<HTTPError 404: 'Not Found'>": 1,
-   "nodate": 2
+   "nodate": 4,
+   "fetch:<HTTPError 404: 'Not Found'>": 1
   },
   "samples": [
+   {
+    "title": "0歳からのクラシックコンサート 1時間の小さな演奏会 楽しい弦楽器の世界（岡山公",
+    "source": "OHK岡山放送",
+    "reason": "nodate",
+    "detail": "www.ohk.co.jp len=80464"
+   },
+   {
+    "title": "0歳からのクラシックコンサート 1時間の小さな演奏会 楽しい弦楽器の世界（倉敷公",
+    "source": "OHK岡山放送",
+    "reason": "nodate",
+    "detail": "www.ohk.co.jp len=79921"
+   },
    {
     "title": "岡山大学Jホールレインボーコンサート バレエとピアノと語りによる「くるみ割り人形",
     "source": "OHK岡山放送",
@@ -307,6 +323,60 @@
   "fixed": 0
  },
  "items": [
+  {
+   "id": "466b53f1e1cb36d9",
+   "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】注意報を解除します。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-27T07:05:22+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "c38295d06d3a54ff",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】注意報を解除します。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-27T07:05:22+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "d0716e70187bc701",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（その他注意報）「【岡山県雷注意報】注意報を解除します。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-27T07:05:19+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "6352dfa07df7f87b",
+   "title": "0歳からのクラシックコンサート 1時間の小さな演奏会 楽しい弦楽器の世界（岡山公演）",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Iak5MT21yWklfdEhrdmluUnJoT3AtemQ0cFJlSnNmNjRyMnUtNjItNlExb2JyVEVjcXlSWlp3YkhaTzlJaVRBNzN3?oc=5",
+   "source": "OHK岡山放送",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-27T06:07:27+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
+  },
+  {
+   "id": "383b368e4fab950c",
+   "title": "0歳からのクラシックコンサート 1時間の小さな演奏会 楽しい弦楽器の世界（倉敷公演）",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5kZjA3c2p0R0tPaWJuWUprb2hhQVlDV0hDRUpvWlRZcmp2UVQ2LTFzbDU1ZUpKazhidTE2M0hPM3c4VnRRTk5LNmNB?oc=5",
+   "source": "OHK岡山放送",
+   "cat": "催し",
+   "region": "倉敷市",
+   "pub": "2026-12-27T06:07:25+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
+  },
   {
    "id": "eeb0804daf49942e",
    "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】北部では、落雷に注意してください。」",
@@ -397,7 +467,18 @@
    "pub": "2026-12-26T18:15:28+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
+  },
+  {
+   "id": "fa1e362c5b47974d",
+   "title": "厳しい冷え込みで岡山県北に大雪警報 津山市では去年より２３日遅い初雪を観測【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wOXdvcVFZVVN5UjNNc0hZSGRJMFk3S2FacEhGb2dwWnBpMi1pQ3k4R05ySkpPZVNRLVlRMVhBa2ZpTC1VelNfS2FwRGNZTWdQbThhVUJLZjM0VENP?oc=5",
+   "source": "OHK岡山放送",
+   "cat": "災害",
+   "region": "津山市",
+   "pub": "2026-12-26T18:12:01+09:00",
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "590b821007d62f54",
@@ -442,7 +523,7 @@
    "pub": "2026-12-26T16:07:11+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "52ec3e33cfcf4e06",
@@ -2365,7 +2446,7 @@
    "pub": "2026-12-21T17:00:00+09:00",
    "event_date": "2026-12-28",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "944734aa19717d1c",
@@ -2730,28 +2811,6 @@
    "event_date": "",
    "chk": "ng",
    "chk_n": 3
-  },
-  {
-   "id": "7817b4200c74c2aa",
-   "title": "【おかやま祭時記】⑧花祭り 阿波八幡神社（津山） 〝大輪の攻防〟山村彩る【動画あり】",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mR3BOZHY2SGV3TWprWEZfRHk1NVY3eGhpdVBQdzMwR2t2UzkzSEoxSVVEbkE2YXVNenlVTC13UmRxWjNaNEh6RVpscWJkTkpYbWNHQXZXRFNWZElyRzNFdHhYTjdUeDQ?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "津山市",
-   "pub": "2026-12-20T05:37:30+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "c828d72b7d6f4a13",
-   "title": "【おかやま祭時記】花祭り 阿波八幡神社（津山） 伝統の飾り 住民手作り",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTTAtMlhDcXBWTnpJZVRtQUtjSUtoM2hraUJwbGNXcHdjSnJDdi1hZTh5OE5IYVBUUWViMUd4MjFid1l1MWY0dTdyd3B6UW02X3BWdmp0OTRiMVg0cEVrcWtqZ0ZyczdDMHBDZ3diWUlFQlVxT2w0?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "津山市",
-   "pub": "2026-12-20T05:07:20+09:00",
-   "event_date": "",
-   "chk": "ok"
   }
  ]
 }
