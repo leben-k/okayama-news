@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-26T10:50:12.475191+09:00",
+ "updated": "2026-12-26T16:56:15.118977+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 612,
-   "adopted": 266,
-   "new": 59
+   "raw": 611,
+   "adopted": 251,
+   "new": 54
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 775,
-   "adopted": 58,
-   "new": 3
+   "raw": 768,
+   "adopted": 59,
+   "new": 2
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 66,
-   "adopted": 36,
-   "new": 21
+   "raw": 45,
+   "adopted": 25,
+   "new": 14
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -55,7 +55,7 @@
    "ng": 0,
    "raw": 30,
    "adopted": 19,
-   "new": 17
+   "new": 18
   },
   "岡山市(くらしの情報)": {
    "ok": 1,
@@ -69,7 +69,7 @@
    "ng": 0,
    "raw": 9,
    "adopted": 9,
-   "new": 3
+   "new": 0
   }
  },
  "stale_ids": {
@@ -261,16 +261,22 @@
   "a729a5a87d044164": "2026-12-26",
   "7dee2e20fe6f3bb7": "2026-12-26",
   "d8d1fa302e123e3e": "2026-12-26",
-  "66a589efba4d055c": "2026-12-26"
+  "66a589efba4d055c": "2026-12-26",
+  "416f1d18d4b02b1a": "2026-12-26",
+  "6b097ab70e8cc63e": "2026-12-26",
+  "a35b080badb2c595": "2026-12-26",
+  "2d7131c037a53435": "2026-12-26",
+  "a28daef4fcbf805c": "2026-12-26",
+  "8e600b76df2a0c4a": "2026-12-26"
  },
  "verify_report": {
-  "time": "2026-12-26T10:50:12.475191+09:00",
-  "tried": 14,
-  "ok": 6,
-  "old": 1,
-  "ng": 7,
+  "time": "2026-12-26T16:56:15.118977+09:00",
+  "tried": 12,
+  "ok": 1,
+  "old": 6,
+  "ng": 5,
   "reasons": {
-   "nodate": 5,
+   "nodate": 3,
    "fetch:<HTTPError 404: 'Not Found'>": 2
   },
   "samples": [
@@ -287,22 +293,10 @@
     "detail": "www.ohk.co.jp len=79727"
    },
    {
-    "title": "岡山県総社市長が「総くんで~す!」...保護シャム猫と2ショット生放送出演直前の",
-    "source": "ABEMA",
-    "reason": "nodate",
-    "detail": "abema.tv len=31457"
-   },
-   {
     "title": "岡山キャンパスで第9回ランチタイムコンサートが開催",
     "source": "J-CAST ニュース",
     "reason": "nodate",
-    "detail": "www.j-cast.com len=216430"
-   },
-   {
-    "title": "１１月に盗撮未遂容疑で現行犯逮捕…岡山市職員を停職6か月の懲戒処分",
-    "source": "TVer",
-    "reason": "nodate",
-    "detail": "tver.jp len=17656"
+    "detail": "www.j-cast.com len=216409"
    },
    {
     "title": "パトカーに生卵投げ、３人逮捕 容疑で津山署",
@@ -311,7 +305,7 @@
     "detail": "www.sanyonews.jp"
    },
    {
-    "title": "「バールを持っていただけで逮捕されるとは…」笠岡市で男（64）を現行犯逮捕 近く",
+    "title": "「渋野日向子杯」岡山県小学生ソフトボール大会はじまる（RSK山陽放送）",
     "source": "Yahoo!ニュース",
     "reason": "fetch:<HTTPError 404: 'Not Found'>",
     "detail": "news.yahoo.co.jp"
@@ -320,6 +314,17 @@
   "fixed": 0
  },
  "items": [
+  {
+   "id": "52ec3e33cfcf4e06",
+   "title": "備前市で87歳の女性が車にはねられ重体 運転していた会社員の男(41)を現行犯逮捕 岡山",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5faXFaZEw0elM1OWtidWU0a1lZQ2ZEUXA4TlBrOWIxU3pwWlp1RjZPdXFpZnFBNXhZTnZNcjBtaWxlSFVOMVVpbVp6eUw0bkJKRWJlWWE4bkExVHJrSUFfc1F4YV9xMXk4M0lNOEJmZ3rSAXZBVV95cUxOcE9DR0FRc0FjY1o1YWJRYXI3OVlFMUxYWmJEUXRwTGlzZ2RMNnJnNXdTWnBVd2I2QVNfNHhuMlhBYVk5OTVncWEwaGRLMld4dUdmdE5ZZVJRd2NESVFyOGQ3MXhyUTdJWHZjZTJSRktnaTZuRlNn?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "事故",
+   "region": "備前市",
+   "pub": "2026-12-26T14:08:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
   {
    "id": "b82cdb1b071daa41",
    "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】北部では、大雪に警戒してください。」",
@@ -404,7 +409,7 @@
    "pub": "2026-12-26T06:03:13+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "683a101d5972b3bd",
@@ -416,7 +421,7 @@
    "pub": "2026-12-26T06:03:11+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "f2b689ba5000dd35",
@@ -580,7 +585,7 @@
    "pub": "2026-12-25T13:39:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "9af20f62fc4e552e",
@@ -1038,6 +1043,16 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-24T10:00:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "57d75547ff008fc0",
+   "title": "岡山高島屋で農業×福祉「農福マルシェ」 思いを込めた農作物や ...",
+   "url": "https://news.yahoo.co.jp/articles/d50393c4a63814a151bb6f30ab0867f6832995f3",
+   "source": "Yahoo!ニュース",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-24T09:39:00+09:00",
    "event_date": ""
   },
   {
@@ -1878,7 +1893,7 @@
    "pub": "2026-12-22T17:00:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "3d26990f5f1fec29",
@@ -2623,6 +2638,18 @@
    "chk": "ok"
   },
   {
+   "id": "786ff9cdd5c23aa0",
+   "title": "「渋野日向子杯」岡山県小学生ソフトボール大会はじまる（RSK山陽放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TSm90Z0JYc1JFeklvNklObmZpMm90akNCZHQwRTJOMldFR0Y5Q3VMSXRXNG43NC0xdzdQRVJNNVVhNzJITDltX2ZrbXU0M0lHMXhNLWNxZFFtNU02dUhsZkYtbk5ReHE1M2lXazBVYVBPUDl2T1JSaFBfNWRSVjA?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-19T17:00:33+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
+  },
+  {
    "id": "a154adec185add1c",
    "title": "「渋野日向子杯」岡山県小学生ソフトボール大会はじまる",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kUTlzbFREUWhoMmZRdllMZmtFeTlvMnU4WFVWSUVBSEtJZXJ2RkdoRXVLbm93c2lrOXY4bjU3SkJlU0hzejlnS0IteVc2eTZtVWFDbnlPRFdOUQ?oc=5",
@@ -2643,95 +2670,6 @@
    "pub": "2026-12-19T17:00:00+09:00",
    "event_date": "",
    "chk": "ok"
-  },
-  {
-   "id": "6114088070821ea9",
-   "title": "不同意わいせつ事件 倉敷署巡査部長を懲戒処分 岡山県警",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10bjVoUTZnNV9vZEpla0lBRTNtWUpGTGRpLU9GX0tqRHU1RjVxZ1BYUVFoX2MwYVdSZUpxVjNVNWtDdEl1Y1BESzZzTXFxWk82aFVZdlBITDhUc2xNWXhJ?oc=5",
-   "source": "NHKニュース",
-   "cat": "事件",
-   "region": "倉敷市",
-   "pub": "2026-12-19T16:55:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "62cce9fc6c93d054",
-   "title": "岡山 井原 子どもたちが鉄道の運転を体験する催し",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sODgtenhCUkplZGMtRGhmUU9GV2toX1NTMDhiN2kwaFF6STRvdklNeHNpZUppczlHRUhTbmdqRWFlNERnMVJPQVpoS01nTHpnMnF6cEh1SEZTLXNhaFpv?oc=5",
-   "source": "NHKニュース",
-   "cat": "催し",
-   "region": "井原市",
-   "pub": "2026-12-19T16:53:29+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "7fd64dd0c0e19936",
-   "title": "岡山 津山 親子で餅つきや正月飾り作りを体験",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VUGRVcVc0YUhQcHkzSjZIU1RSbU1Xb2F5NmIwazFRQ0pjdDRIZTVjU2J5WHpILVVVZDBxNXZOTUhJWGVOanFOaW1RLXlKdUF5MjFyOXhJblFLRkgyN21Z?oc=5",
-   "source": "NHKニュース",
-   "cat": "催し",
-   "region": "津山市",
-   "pub": "2026-12-19T16:51:55+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "fd4165c4df8c51bf",
-   "title": "名古屋の潜伏先に...補助金交付名目で高齢女性から現金259万円をだまし取った疑い 自称アルバイトの男（51）を逮捕【岡山県警】",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3X0t0c25ueTBjdUxFd1Bic0h4b05TeFlxSy1XYTRHUzViMzkwcThxaEdVbkpfelY3Q0d4NjdwSUExWWlmNDdVbWp4NmdDLTlMellsbHo1czhyUQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "cat": "事件",
-   "region": "県内・その他",
-   "pub": "2026-12-19T16:30:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "a1e110865535f7ec",
-   "title": "岡山県内の工芸作家らの力作ずらり チャリティー展「こいしてるかい」 岡山市で２６日まで",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sTXFkNEZ4OGE5RGR1VUpjVUpidEdNTzJXYTBuZHgtM0Fvc3RpeUEwWmdlZ0xTb0pqc2FIcHpXNnNTeURIelh1MjNtXzBVd1o5MEgzR1dqSlZFbHRWVWhpSVE4QWJVV202SzQ3Uk5BdWJuOTlocnZwekFwQkVKQdIBgwFBVV95cUxNeGRST0VCLXpiSzA1aVdSbm5WbVF3Y1lJeGpheUVwaTc3R3ZjVV9XWC1RalUtaXRkQkRodXB6YnNzaElYZm1VNDYzcU9UX3VzQkhRZWRqSmJkVDVIUWZuYS1oek1aZnJ2Qzdfcnl6QXByTl9CNThheGxvMlloZjBWSTdhUQ?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2026-12-19T13:23:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "a3386395ff613fe3",
-   "title": "SVリーグ・岡山シーガルズと大同生命が地域活性化イベント ...",
-   "url": "https://www.msn.com/ja-jp/sports/%E5%85%A8%E8%88%AC/%EF%BD%93%EF%BD%96%E3%83%AA%E3%83%BC%E3%82%B0-%E5%B2%A1%E5%B1%B1%E3%82%B7%E3%83%BC%E3%82%AC%E3%83%AB%E3%82%BA%E3%81%A8%E5%A4%A7%E5%90%8C%E7%94%9F%E5%91%BD%E3%81%8C%E5%9C%B0%E5%9F%9F%E6%B4%BB%E6%80%A7%E5%8C%96%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88-%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3%E4%BA%94%E8%BC%AA%E9%8A%85%E3%83%A1%E3%83%80%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E5%85%83%E5%A5%B3%E5%AD%90%E6%97%A5%E6%9C%AC%E4%BB%A3%E8%A1%A8-%E5%B1%B1%E5%8F%A3%E8%88%9E%E3%81%95%E3%82%93%E3%82%82%E7%99%BB%E5%A0%B4/ar-AA2jVc5r",
-   "source": "スポーツ報知 on MSN",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-19T12:52:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "4b49cdbde10ffcd3",
-   "title": "横断歩道を渡っていた高齢男性が軽乗用車と接触・転倒し重体 ８３歳の女を現行犯逮捕【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tTW5fVVZCMjlCOTJZYVJRMkNia01jYWxCTGh1OWgwSTdtVy1nd0ZTRDdreFlDYm9YTjg5TjRCazFsTjhlT2lBeFJmT0t4Rm1QeHRWMHlWS3RKRGlMaHFqc3JwYmJnc0lSWXNRbdIBckFVX3lxTFBFVGZJNFZ0NEdqRVNiVERSUEFsQVFXUWlIWUdhSWk1dnEtTm9HdjBCT2lQYUNQc29PbmNDY1JrcVNLd3hqRHBjVGZXSjRsWkp0WGs0dV8wYmFtUm5VSW1VRm5QM0pyaTNjeFdOcDJfUmpWZw?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-19T12:00:00+09:00",
-   "event_date": "",
-   "chk": "ok",
-   "chk_n": 1
-  },
-  {
-   "id": "801cc4e85f670712",
-   "title": "「バールを持っていただけで逮捕されるとは…」笠岡市で男（64）を現行犯逮捕 近くの寺では先月 屋根の銅板が盗まれる被害 警察が関連を慎重に捜査【岡山】（RSK山陽放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6em5ELUNfMjMxN2pYbVRXaUJkNW5qbE1wcDZJc2gtc19LdGNzY2JnOTFtdGRFcmpCRE81YzkwLUJzUWpBX09qUmhxdWtOVS1WNEx3bU9PeG5IRDc4dFdtOGRNVlA1MVEtdlJueV9nSEk1ZVdwM2VtVUtIR0EzRUU?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "事件",
-   "region": "笠岡市",
-   "pub": "2026-12-19T11:55:00+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
   }
  ]
 }
