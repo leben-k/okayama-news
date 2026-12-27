@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-27T07:49:49.114049+09:00",
+ "updated": "2026-12-27T11:03:07.060908+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 608,
-   "adopted": 262,
-   "new": 56
+   "raw": 602,
+   "adopted": 259,
+   "new": 59
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 776,
+   "raw": 775,
    "adopted": 66,
-   "new": 5
+   "new": 3
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 59,
-   "adopted": 38,
+   "raw": 53,
+   "adopted": 36,
    "new": 24
   },
   "岡山県(緊急情報)": {
@@ -67,9 +67,9 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 11,
-   "adopted": 11,
-   "new": 3
+   "raw": 5,
+   "adopted": 5,
+   "new": 0
   }
  },
  "stale_ids": {
@@ -276,19 +276,32 @@
   "c2e8b422a6a20e6b": "2026-12-27",
   "ed715e79d86791fe": "2026-12-27",
   "48f63b942ecce33f": "2026-12-27",
-  "74e3a11467aa0178": "2026-12-27"
+  "74e3a11467aa0178": "2026-12-27",
+  "fb7629e7701a78bc": "2026-12-27",
+  "62fd574c143a104c": "2026-12-27",
+  "3dc81e3ab483735b": "2026-12-27",
+  "3476b7b4c7fb3edf": "2026-12-27",
+  "2343d53e64a8739d": "2026-12-27",
+  "cc3da8ac4c469d36": "2026-12-27",
+  "6aa299d5245e3c73": "2026-12-27"
  },
  "verify_report": {
-  "time": "2026-12-27T07:49:49.114049+09:00",
-  "tried": 10,
-  "ok": 1,
-  "old": 4,
-  "ng": 5,
+  "time": "2026-12-27T11:03:07.060908+09:00",
+  "tried": 15,
+  "ok": 4,
+  "old": 7,
+  "ng": 4,
   "reasons": {
-   "nodate": 4,
-   "fetch:<HTTPError 404: 'Not Found'>": 1
+   "fetch:<HTTPError 403: 'Forbidden'>": 1,
+   "nodate": 3
   },
   "samples": [
+   {
+    "title": "郷土民謡民舞全国大会3連覇 津山市拠点の「舞踊集団宮坂流」 宗家身志さんは「民謡",
+    "source": "Excite エキサイト",
+    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
+    "detail": "www.excite.co.jp"
+   },
    {
     "title": "0歳からのクラシックコンサート 1時間の小さな演奏会 楽しい弦楽器の世界（岡山公",
     "source": "OHK岡山放送",
@@ -302,18 +315,6 @@
     "detail": "www.ohk.co.jp len=79921"
    },
    {
-    "title": "岡山大学Jホールレインボーコンサート バレエとピアノと語りによる「くるみ割り人形",
-    "source": "OHK岡山放送",
-    "reason": "fetch:<HTTPError 404: 'Not Found'>",
-    "detail": "www.ohk.co.jp"
-   },
-   {
-    "title": "2027 岡山国際サーキット花火大会 produced by 磯谷煙火店",
-    "source": "Howl.link",
-    "reason": "nodate",
-    "detail": "t.co len=278"
-   },
-   {
     "title": "年末は「無料バス」で徳島に帰ろう！12/28(月) 、大阪・神戸・岡山から出発す",
     "source": "徳島県ホームページ",
     "reason": "nodate",
@@ -323,6 +324,40 @@
   "fixed": 0
  },
  "items": [
+  {
+   "id": "f122ee2a28d0be71",
+   "title": "空ぶかし運転をした疑いで会社員の男(21)を現行犯逮捕 市内で騒音の通報が多数 岡山",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FWFVjYmh3RDdwX0RzbFNTMHpWWGxIV3hRdG05eVdVenhCUHBMWXg1dVZmMXFjVTRYZ2U5dkpvbENsTG1pSWRaV3R6QzdlZDlHU3p5cWFFZWFBaVltNHVlMUQ3UjFYam8tb1dRSVNOaVLSAXZBVV95cUxNQmQtTEN5NkxiZmlZdWNZZkVvaC03QmJqUks0ZDBXOF9sZGRtaDQ3MDdTa0s3V3J3YThyVlh3emF3M0J5OFhwLUYycnMwaXpoalUxelBpbEo5dnZ0TU9nWnByLUY1NGpaQ01IdE1JWU5tUEFHMFRR?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2026-12-27T10:27:31+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "cc6fb435d2dbf4d3",
+   "title": "郷土民謡民舞全国大会3連覇 津山市拠点の「舞踊集団宮坂流」 宗家身志さんは「民謡技能章」",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OZHNydlE2d2ZfdEJ1ckZheWdMeXVoQWJMSzRqOTd5Ync5c2lsRlo1a0gyMk1MY1pMRXRCaVl6VG9YZ1FfZVhBZHRjTEdhSmptZm1wTHJham9zTTZkOXFDTFFwRTFiUnphMWdzUnhnYXlweFlzX1Iw?oc=5",
+   "source": "Excite エキサイト",
+   "cat": "催し",
+   "region": "津山市",
+   "pub": "2026-12-27T08:20:00+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
+  },
+  {
+   "id": "a884c4886aadc635",
+   "title": "郷土民謡民舞全国大会３連覇 津山市拠点の「舞踊集団宮坂流」 宗家身志さんは「民謡技能章」",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40dEF3OG5WVnFkNFdaLXVWSDJwNjFWVGRSangtVk5XOTJaUWJjN3lLS3FSSE5rR0JaUkJPWW9JVU9yVHVqZ1k2Wkk1dw?oc=5",
+   "source": "47NEWS",
+   "cat": "催し",
+   "region": "津山市",
+   "pub": "2026-12-27T08:01:02+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
   {
    "id": "466b53f1e1cb36d9",
    "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】注意報を解除します。」",
@@ -363,7 +398,7 @@
    "pub": "2026-12-27T06:07:27+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "383b368e4fab950c",
@@ -375,7 +410,17 @@
    "pub": "2026-12-27T06:07:25+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
+  },
+  {
+   "id": "485060cd369708e5",
+   "title": "【きょうだけ】大阪・巨大ビル最上階で「ミニマルシェ」、岡山 ...",
+   "url": "https://news.yahoo.co.jp/articles/3d3242517478c0e967c2b4405a781ec19e8c56b2",
+   "source": "Yahoo!ニュース",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-27T03:03:00+09:00",
+   "event_date": ""
   },
   {
    "id": "eeb0804daf49942e",
@@ -507,6 +552,17 @@
    "title": "備前市伊部で87歳女性はねられ重体の模様 会社員の男（41）を過失運転傷害で逮捕【岡山】",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxQU54RFdGSzVUcUxLWkpmdWlCY0NyaF9DeWtSUDdMZDk0UzloaWk2QWFhUXNFSG9pOW42RWpBM0w1bXp3eWlSbkU0UlJSN1ZLLWdLY0l0YVJXZUxXR2lqWUo1XzdDVGs?oc=5",
    "source": "TBS NEWS DIG",
+   "cat": "事故",
+   "region": "備前市",
+   "pub": "2026-12-26T17:00:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "78fa17cb7f1d14f2",
+   "title": "【画像】備前市伊部で87歳女性はねられ重体の模様 会社員の男（41）を過失運転傷害で逮捕【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54SkJXdkZ4c0VQTldERGVLX0Vlc3RyQ1Z2V2laWXdHWWhZWXB1S0loU1hxRmNaWEVNa0FWV1ZXYUJ0cjlBQ2tPTkx5Ml9ZVTFiS0xoMXVuTE4wZTIzb3owM2tFbHF1WV9WR190Q1htZ1U1WVFqQlppYWZqbkw?oc=5",
+   "source": "ライブドアニュース",
    "cat": "事故",
    "region": "備前市",
    "pub": "2026-12-26T17:00:00+09:00",
@@ -718,6 +774,17 @@
    "region": "県内・その他",
    "pub": "2026-12-25T21:19:28+09:00",
    "event_date": ""
+  },
+  {
+   "id": "82790d9db60042e6",
+   "title": "なぜコブダイ!? 新年の干支「ひつじ」にちなんだ企画展 十二支で難度は最高 岡山・玉野市の渋川マリン水族館",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYQnVJcEFoMmhPYXYxNnNVTk1wUlk0NEdodV9nSGJYNTFMSjlHYmYtQmljMFV0bXlnMFNLS0ViLVhnS1pNSDNSTm94dHBxN0Ewc01GNWtvc08xazdxbnc?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "催し",
+   "region": "玉野市",
+   "pub": "2026-12-25T18:42:24+09:00",
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "5c4d308378081bdf",
@@ -2446,7 +2513,7 @@
    "pub": "2026-12-21T17:00:00+09:00",
    "event_date": "2026-12-28",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "944734aa19717d1c",
@@ -2799,18 +2866,6 @@
    "pub": "2026-12-20T11:19:00+09:00",
    "event_date": "",
    "chk": "ok"
-  },
-  {
-   "id": "4468875c6a2ad11f",
-   "title": "総社市長・片岡聡一氏、保護したシャム猫を「私設秘書官」に任命へ 里親募集から一転した理由と、公務員の秘書との違い",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14bHA5M1FLdmNaMGI3dWI1aWlIZXl0NjRvYW5ya0lfQTVaeFRhM1hOWTJrLVBmWmhhRHlTZjlzME1OcHR3Mk1fME9VSng4THZxMm5rT3V3TVhIa0MyTXV2MzJZSUlWWjZXWTJFUVFNMjdTclE?oc=5",
-   "source": "https://mediadogs.jp/",
-   "cat": "事件",
-   "region": "総社市",
-   "pub": "2026-12-20T08:38:42+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
   }
  ]
 }
