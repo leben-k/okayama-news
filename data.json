@@ -1,26 +1,27 @@
 {
- "updated": "2026-12-27T11:03:07.060908+09:00",
+ "updated": "2026-12-27T17:42:50.741991+09:00",
  "source_stats": {
   "Googleニュース": {
-   "ok": 22,
-   "ng": 0,
-   "raw": 602,
-   "adopted": 259,
-   "new": 59
+   "ok": 0,
+   "ng": 22,
+   "raw": 0,
+   "adopted": 0,
+   "new": 0
   },
   "Googleニュース(媒体別)": {
-   "ok": 16,
-   "ng": 0,
-   "raw": 775,
-   "adopted": 66,
-   "new": 3
+   "ok": 0,
+   "ng": 4,
+   "raw": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
+   "adopted": 0,
+   "new": 0
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 53,
-   "adopted": 36,
-   "new": 24
+   "raw": 59,
+   "adopted": 30,
+   "new": 18
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -54,7 +55,7 @@
    "ok": 1,
    "ng": 0,
    "raw": 30,
-   "adopted": 19,
+   "adopted": 20,
    "new": 18
   },
   "岡山市(くらしの情報)": {
@@ -67,8 +68,8 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 5,
-   "adopted": 5,
+   "raw": 0,
+   "adopted": 0,
    "new": 0
   }
  },
@@ -286,39 +287,32 @@
   "6aa299d5245e3c73": "2026-12-27"
  },
  "verify_report": {
-  "time": "2026-12-27T11:03:07.060908+09:00",
-  "tried": 15,
-  "ok": 4,
-  "old": 7,
-  "ng": 4,
+  "time": "2026-12-27T17:42:50.741991+09:00",
+  "tried": 3,
+  "ok": 0,
+  "old": 0,
+  "ng": 3,
   "reasons": {
-   "fetch:<HTTPError 403: 'Forbidden'>": 1,
-   "nodate": 3
+   "decoder:Failed to fetch data attributes from Google News.": 3
   },
   "samples": [
    {
     "title": "郷土民謡民舞全国大会3連覇 津山市拠点の「舞踊集団宮坂流」 宗家身志さんは「民謡",
     "source": "Excite エキサイト",
-    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
-    "detail": "www.excite.co.jp"
+    "reason": "decoder:Failed to fetch data attributes from Google News.",
+    "detail": ""
    },
    {
     "title": "0歳からのクラシックコンサート 1時間の小さな演奏会 楽しい弦楽器の世界（岡山公",
     "source": "OHK岡山放送",
-    "reason": "nodate",
-    "detail": "www.ohk.co.jp len=80464"
+    "reason": "decoder:Failed to fetch data attributes from Google News.",
+    "detail": ""
    },
    {
     "title": "0歳からのクラシックコンサート 1時間の小さな演奏会 楽しい弦楽器の世界（倉敷公",
     "source": "OHK岡山放送",
-    "reason": "nodate",
-    "detail": "www.ohk.co.jp len=79921"
-   },
-   {
-    "title": "年末は「無料バス」で徳島に帰ろう！12/28(月) 、大阪・神戸・岡山から出発す",
-    "source": "徳島県ホームページ",
-    "reason": "nodate",
-    "detail": "www.pref.tokushima.lg.jp len=40312"
+    "reason": "decoder:Failed to fetch data attributes from Google News.",
+    "detail": ""
    }
   ],
   "fixed": 0
@@ -345,7 +339,7 @@
    "pub": "2026-12-27T08:20:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "a884c4886aadc635",
@@ -398,7 +392,7 @@
    "pub": "2026-12-27T06:07:27+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "383b368e4fab950c",
@@ -410,7 +404,7 @@
    "pub": "2026-12-27T06:07:25+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "485060cd369708e5",
@@ -420,6 +414,16 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-27T03:03:00+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "81352c7c16892aa0",
+   "title": "酒酔い運転で追突、けが負わす 容疑で男逮捕 岡山",
+   "url": "https://www.sanyonews.jp/article/2045364/?c=39546741839462401",
+   "source": "山陽新聞デジタル",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-27T01:52:00+09:00",
    "event_date": ""
   },
   {
@@ -2765,105 +2769,6 @@
    "cat": "催し",
    "region": "岡山市",
    "pub": "2026-12-20T18:21:01+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "36dc4405368ffa3c",
-   "title": "【画像】ヒメノモチなど総社市の特産品をPR 農畜産物直売所で餅つき大会 岡山",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DWC1idS1kVDRjclBzSDJaOG1Tc0UwWEhieFVxakhoUXdXU2RpWnNaSzhCQjZnbS01Yzg2Rm0zbWRkY3ZzUG1zRkJZSUhOZE50eExxQ0QzMnBRYldNeF9CVkFsOE9JUkZBTURIT0VhU2FWdUpDOEtTUFR6UUk?oc=5",
-   "source": "ライブドアニュース",
-   "cat": "催し",
-   "region": "総社市",
-   "pub": "2026-12-20T14:02:23+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "894e394b4343b26a",
-   "title": "【速報】JR赤穂線で列車と人が接触 日生～長船 上下線で運転見合わせ （午前10時25分現在）",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfUEo1WVQ4SkRYb1hpZlRObmNTdkItU3Vob2FOM2JBZ3l0eW5MVEtiOHZYM2NSVUtBMUF3R2sxS2M4X2tGY3pQcjY3MVNrMUlzdTBZb1M4RzRLd1N6NGhJ?oc=5",
-   "source": "ライブドアニュース",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-20T13:02:23+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "f2f41c99e59d9126",
-   "title": "子どもたちにクリスマスの楽しい思い出を 雪遊びができるイベント「超 SNOW LAND」【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSFpFbUxRenhneHBZLWpjSGpiXzZlVXpWa3BrU09tRlk3azJwVEhwdjNyaEZtajVUMGRRc0swZ2xZMDQtSFNIVUljelAtWVcwZ3pBeEQ1UFJyU3ozcEFKaTkwcmVkd1JESWJPMlRLamFINFpIdTNRamhEVkFrNTVqNGpB0gF0QVVfeXFMTTQ0T010UlJSNE8wNUZCWUNUb25nZjBWRUlQd0xuc0tFcjZ4ZUEwR0ZHQkNQMmhDdmZ0TFI4MUZMWkF4MEwzbVZfUS11NXNCeGNlLUhmTkxWM0dRWmRwV1RXeVRkeTVfbWZGVnhhWjd5V1NRNDU?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-20T12:52:04+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "568e06f0026f7907",
-   "title": "縫考房 2 1/2 ニトニブンノイチ 布の小物と服 ～「保護布」からあらたに服と小物を生み出す工房／笠岡市",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTSmg3QjBYSnB3ZjV3bU9hWE1xWDhSWXZjbFlJUjQ5eE4xY09GQjE3ejFnSFQ3clB0MnNLSU44NWtwXzRRaGV5TnFZWHJBMm5odVpQTU5MVlJzZEJXVUlHaDk3S1ZVZGdXYTVfdkZR?oc=5",
-   "source": "au Webポータル",
-   "cat": "事件",
-   "region": "笠岡市",
-   "pub": "2026-12-20T12:14:39+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "bea2a6e511a3d137",
-   "title": "ヒメノモチなど総社市の特産品をPR 農畜産物直売所で餅つき大会 岡山",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05X2tZc2F5YVpVcXQxLTJ2YmZDdy1RUTBlVTU4LW9GVmtFLUhjY001c212VHdXVlE5RVdISXJMZXRib2dOMVpVZFdERTcwWmRoUERSc2Z6WGJDQ29ZM1p1MDZ0UERULTBOMXd0ZG9SVEbSAXZBVV95cUxPNXFYMUlkZlNsTW81SFQ4VXlzaXdSUXV4enN1WDZTUmpWaWJCRUwtOE5hY3QyUGJ4QVBjUkt4RjNGbTZ0cjhUWEtkOWVhVE93V0hsNXJsT0FiUFYwS1VtZDQ2akowU0VucU05OEE4S1JIeFJRc2tB?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "催し",
-   "region": "総社市",
-   "pub": "2026-12-20T11:35:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "f6006eed3695a699",
-   "title": "アパート１室全焼 倉敷 けが人なし【動画あり】",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVRnBycmcxVDBFTFA4RE10a1AyNjFHQkVhdUMyZl9NWjNfQlZIYm1JZnp5dDBlQmVwNGMyY3lkZFdVR2xPU05hemloNV8yLUh3X3c?oc=5",
-   "source": "山陽新聞",
-   "cat": "火災",
-   "region": "倉敷市",
-   "pub": "2026-12-20T11:19:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "3e4e632fc5f637d6",
-   "title": "アパート１室全焼 倉敷 けが人なし",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4eUFIbGViOXBmdUpaWlZTdkVpUDFQZDh4ZE1qbkRveXM3V0cyS2FpWUp6N0ZaeHUxS1VkVS02Z3RtYlJXM1d2cms3OTJBRHd4NmRwUHhUTEU?oc=5",
-   "source": "山陽新聞",
-   "cat": "火災",
-   "region": "倉敷市",
-   "pub": "2026-12-20T11:19:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "773bc057f7e0be32",
-   "title": "倉敷でアパート１室全焼 けが人なし",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zb3dGdWtBb252dHNCUlF2eWxkWDNTd3N5bzRkeEh3eHVETzhxWGEwQmdvUWM5eEYzTERCa2JCcUQ2MWgxTzFBYkd2WmNNREE1ZlNhc1pDRTFLUkVuTmFzZEl5aTh2ZG9qMG1ZZU1XTGRCcVhvQUFqTXh6LTQ0d9IBgwFBVV95cUxQcC1GUjAyVEFjQXVrU0daMnhtU19lTUV2bHZSN0MwVkFFZXVaRzFDb3ZZalRxUnFtVUMzX3ZOOVlRLXZrWll1amt5d0NqamFzNU81NHhiZWlCcDBtQXdjNDFKMzNhT29iUWh5N0VkN3ZyUWQ2TkZGX0t5dTl4T1pVdVhtZw?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "火災",
-   "region": "倉敷市",
-   "pub": "2026-12-20T11:19:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "3395caf5f6c5cb3a",
-   "title": "倉敷でアパート１室全焼 けが人なし【動画あり】",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hLTk3aHpGLXhMQVh0aHZPUVVacmdyS1V0a0FCaFlFbV9pTlQyNk5CblY4eUFlaE5DUFFtVWdvMTktdVJzSWhoSG5ZMUVta1owV2I2MnEzek5wa09xZXRtSWtlbk1HbS0tdDZTVXZmNA?oc=5",
-   "source": "山陽新聞",
-   "cat": "火災",
-   "region": "倉敷市",
-   "pub": "2026-12-20T11:19:00+09:00",
    "event_date": "",
    "chk": "ok"
   }
