@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-28T00:42:30.925851+09:00",
+ "updated": "2026-12-28T05:08:24.525325+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 652,
-   "adopted": 312,
-   "new": 82
+   "raw": 658,
+   "adopted": 311,
+   "new": 69
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 767,
-   "adopted": 63,
-   "new": 2
+   "raw": 778,
+   "adopted": 65,
+   "new": 3
   },
   "Bingニュース": {
-   "ok": 21,
-   "ng": 1,
-   "raw": 51,
-   "adopted": 32,
-   "new": 20
+   "ok": 22,
+   "ng": 0,
+   "raw": 49,
+   "adopted": 29,
+   "new": 15
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -298,32 +298,25 @@
   "1a88cef4cce3fbdd": "2026-12-28",
   "a81b8ef4c8fb5add": "2026-12-28",
   "c7130354d011e2ea": "2026-12-28",
-  "1f1346a742ac9cd1": "2026-12-28"
+  "1f1346a742ac9cd1": "2026-12-28",
+  "4b275e2b968bb306": "2026-12-28",
+  "f4aaf93fba24528e": "2026-12-28",
+  "cc8dbc30eaf8120d": "2026-12-28",
+  "6ca09b365f9cc548": "2026-12-28",
+  "c6a345610c35ae24": "2026-12-28",
+  "8b024586b8311194": "2026-12-28",
+  "fd338abe1711f8f9": "2026-12-28",
+  "b12ebce0eb45ab46": "2026-12-28",
+  "9eeebacb0d8c2fec": "2026-12-28"
  },
  "verify_report": {
-  "time": "2026-12-28T00:42:30.925851+09:00",
-  "tried": 31,
-  "ok": 14,
-  "old": 15,
-  "ng": 2,
-  "reasons": {
-   "fetch:<HTTPError 403: 'Forbidden'>": 1,
-   "decoder:Failed to fetch data attributes from Google News.": 1
-  },
-  "samples": [
-   {
-    "title": "郷土民謡民舞全国大会3連覇 津山市拠点の「舞踊集団宮坂流」 宗家身志さんは「民謡",
-    "source": "Excite エキサイト",
-    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
-    "detail": "www.excite.co.jp"
-   },
-   {
-    "title": "岡山自動車道 高梁（たかはし）サービスエリア（下り線）でイベント開催！！",
-    "source": "NEXCO 西日本 企業情報",
-    "reason": "decoder:Failed to fetch data attributes from Google News.",
-    "detail": ""
-   }
-  ],
+  "time": "2026-12-28T05:08:24.525325+09:00",
+  "tried": 10,
+  "ok": 1,
+  "old": 9,
+  "ng": 0,
+  "reasons": {},
+  "samples": [],
   "fixed": 0
  },
  "items": [
@@ -368,6 +361,17 @@
    "cat": "事故",
    "region": "県内・その他",
    "pub": "2026-12-27T18:19:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "8c9111be9323327c",
+   "title": "ネコとネズミのドタバタ劇が懐かしい！「トムとジェリー」の世界を楽しめる特別展 岡山市で開催中【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9waVBZYUhlNDYwZy1VTG1UVi1tWFk0cXpxdVVtWTI4a1JIclc2RWV2bFZNZmdoWVZIRmRuS3lGWDZSVjB3QkNFMTJnZ2lqU2NkVVp3amVHZTVsYmRW?oc=5",
+   "source": "OHK岡山放送",
+   "cat": "催し",
+   "region": "岡山市",
+   "pub": "2026-12-27T18:01:01+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -1027,18 +1031,6 @@
    "pub": "2026-12-25T17:35:00+09:00",
    "event_date": "",
    "chk": "ok"
-  },
-  {
-   "id": "cc8dbc30eaf8120d",
-   "title": "岡山自動車道 高梁（たかはし）サービスエリア（下り線）でイベント開催！！",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sUkpZVXk0cGk1X2l5Rm5nZVh4eVhyUkFkMWV6bmtrdlFBWEZES1lWMGpQWHp6aS1PZWxoSXdOdHZYUkJFWHQ2NFRLQXc0V3ZtQXJVeGtXMDRvT3hJYk9IdU9Zamhua2p3UGE5SWsxcVdmOWZQa09XRQ?oc=5",
-   "source": "NEXCO 西日本 企業情報",
-   "cat": "催し",
-   "region": "高梁市",
-   "pub": "2026-12-25T17:00:00+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 1
   },
   {
    "id": "2dbe0e9448b61373",
@@ -2889,38 +2881,6 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-21T05:51:17+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "6b3a3573fd47e877",
-   "title": "参加賞Tシャツのデザイン募集 津山加茂郷フルマラソン、1月末まで",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wWU9Nc3MtZXlYeFh4cHlGT1dxVUZyVVYxdllIS0pCVEpGLTByU1NHdkprbENhek9NWEQ2TnNwMVA0c2k2ZmM3WkVERldEUFRYQlZURVBheExkNTE4ckUwUmU1R3RvUU5KQ3NUdFhB?oc=5",
-   "source": "au Webポータル",
-   "cat": "催し",
-   "region": "津山市",
-   "pub": "2026-12-21T05:02:46+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "695742d661b39871",
-   "title": "参加賞Ｔシャツのデザイン募集 津山加茂郷フルマラソン、１月末まで",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkQjVLNkFJeUtKcldNWjQxeGNuRnZSTkg4RWpIM2U5dkYyR1I4ZHRkQkdobVBCV0ZEc3FWeng0el9iVlRmS1dlclFkRFhJdFVGRVdyWXM2NDRaODJ6LVpTLTRGQjNwc3FQbUc0Q21iQkFZZTQyUG1wWmQwLWZad9IBgwFBVV95cUxNR0toUUxHQUk5RlVnY0E2djVoRm1PMGRScExNdUYtVi1yUEljbzhscE5BNEpCSF8zc25oTWhVU3daSHRyMXlsSVIwUGZnNkNuUndQMk9xM3pyajdaNzU2VHRScXY4a3lBOGxTNmlHVXlranpfaWlENlExeWdVZVlvZXA4VQ?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "催し",
-   "region": "津山市",
-   "pub": "2026-12-21T05:02:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "6f0779f9d18af50b",
-   "title": "和歌山城で古着マーケットイベント「どんぶらこ」 岡山発イベント ...",
-   "url": "https://wakayama.keizai.biz/headline/3203/",
-   "source": "和歌山経済新聞",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-21T01:00:00+09:00",
    "event_date": ""
   }
  ]
