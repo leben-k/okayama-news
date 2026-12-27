@@ -1,27 +1,26 @@
 {
- "updated": "2026-12-27T17:42:50.741991+09:00",
+ "updated": "2026-12-28T00:42:30.925851+09:00",
  "source_stats": {
   "Googleニュース": {
-   "ok": 0,
-   "ng": 22,
-   "raw": 0,
-   "adopted": 0,
-   "new": 0
-  },
-  "Googleニュース(媒体別)": {
-   "ok": 0,
-   "ng": 4,
-   "raw": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable",
-   "adopted": 0,
-   "new": 0
-  },
-  "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 59,
-   "adopted": 30,
-   "new": 18
+   "raw": 652,
+   "adopted": 312,
+   "new": 82
+  },
+  "Googleニュース(媒体別)": {
+   "ok": 16,
+   "ng": 0,
+   "raw": 767,
+   "adopted": 63,
+   "new": 2
+  },
+  "Bingニュース": {
+   "ok": 21,
+   "ng": 1,
+   "raw": 51,
+   "adopted": 32,
+   "new": 20
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -284,33 +283,43 @@
   "3476b7b4c7fb3edf": "2026-12-27",
   "2343d53e64a8739d": "2026-12-27",
   "cc3da8ac4c469d36": "2026-12-27",
-  "6aa299d5245e3c73": "2026-12-27"
+  "6aa299d5245e3c73": "2026-12-27",
+  "fae92aaef02189ec": "2026-12-28",
+  "c84274644473eabe": "2026-12-28",
+  "3773a19ff6b430bf": "2026-12-28",
+  "e9f7f38818023ea5": "2026-12-28",
+  "60fff09c4a278e1a": "2026-12-28",
+  "b6ea8c71ad767a11": "2026-12-28",
+  "84a2adc54107644a": "2026-12-28",
+  "70cf6a4117c1ccec": "2026-12-28",
+  "1fad0a8cdfe13975": "2026-12-28",
+  "b91dfa182afe61a9": "2026-12-28",
+  "b01a34cdfd69aed4": "2026-12-28",
+  "1a88cef4cce3fbdd": "2026-12-28",
+  "a81b8ef4c8fb5add": "2026-12-28",
+  "c7130354d011e2ea": "2026-12-28",
+  "1f1346a742ac9cd1": "2026-12-28"
  },
  "verify_report": {
-  "time": "2026-12-27T17:42:50.741991+09:00",
-  "tried": 3,
-  "ok": 0,
-  "old": 0,
-  "ng": 3,
+  "time": "2026-12-28T00:42:30.925851+09:00",
+  "tried": 31,
+  "ok": 14,
+  "old": 15,
+  "ng": 2,
   "reasons": {
-   "decoder:Failed to fetch data attributes from Google News.": 3
+   "fetch:<HTTPError 403: 'Forbidden'>": 1,
+   "decoder:Failed to fetch data attributes from Google News.": 1
   },
   "samples": [
    {
     "title": "郷土民謡民舞全国大会3連覇 津山市拠点の「舞踊集団宮坂流」 宗家身志さんは「民謡",
     "source": "Excite エキサイト",
-    "reason": "decoder:Failed to fetch data attributes from Google News.",
-    "detail": ""
+    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
+    "detail": "www.excite.co.jp"
    },
    {
-    "title": "0歳からのクラシックコンサート 1時間の小さな演奏会 楽しい弦楽器の世界（岡山公",
-    "source": "OHK岡山放送",
-    "reason": "decoder:Failed to fetch data attributes from Google News.",
-    "detail": ""
-   },
-   {
-    "title": "0歳からのクラシックコンサート 1時間の小さな演奏会 楽しい弦楽器の世界（倉敷公",
-    "source": "OHK岡山放送",
+    "title": "岡山自動車道 高梁（たかはし）サービスエリア（下り線）でイベント開催！！",
+    "source": "NEXCO 西日本 企業情報",
     "reason": "decoder:Failed to fetch data attributes from Google News.",
     "detail": ""
    }
@@ -318,6 +327,159 @@
   "fixed": 0
  },
  "items": [
+  {
+   "id": "d89bc7b7a24c627d",
+   "title": "瀬戸内市の漁港沖で漁船どうし衝突 1人重傷 岡山",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ISnFnaG1sQ09NVm9pTXk5LV81U1NuRlVrVEEwOFo3M3Rvc0o3cXJxT1lCdXk5TVhZU2haVE5yVXc3SXBvYnBGdWNxcEwtZTQ3TnBrQS1Ua2wxZ0JVWWlV?oc=5",
+   "source": "NHKニュース",
+   "cat": "事故",
+   "region": "瀬戸内市",
+   "pub": "2026-12-27T22:34:13+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "9ac7157127d5da0b",
+   "title": "岡山県で漁船同士が衝突する事故 船長が尾てい骨を骨折し脳震盪 (2026年12月27日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZT0wtbG1waWE4TkVxMHFUY1Q4QWprbTFNelpLeC03anNITVVuS25GUEVZblluaXNvLXV0MnRwdkxxRUZBeUFoeUpuRkJSS092dGlPYklXdzBFRnI2akE?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-27T22:32:22+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "11bcb30eb308546d",
+   "title": "漁船同士が衝突 瀬戸内市虫明漁港沖 1隻が沈没 別の漁船の船長が頭を強打 ドクターヘリで搬送【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0MFBjQ0hhM3JLNnkzbncyTGdSdkVhdDh1ckdEX2ZrQjFHVXZoMXJqUVg1M3F4MHNWQVQ2NHNuRkJhaWdray1CRUxHVjM3QUtCX05CcHR0TnBVUTV6MmFibW5zWHlid1NRRGxLeHVn?oc=5",
+   "source": "au Webポータル",
+   "cat": "事故",
+   "region": "瀬戸内市",
+   "pub": "2026-12-27T18:45:22+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "d6d875c95f89cc53",
+   "title": "虫明漁港沖で漁船同士が衝突 船長1人が尾てい骨の骨折など 漁船の沈没も 岡山",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05eTBBMzVXa1FURTA1WDBBbHlQNmxVUXpzR3RPaHFUUFNRTXNadHB2d0NPTlgtYU85Y3V0RGxwRWJXNEJmTjRwc0wyVFlPcFdV?oc=5",
+   "source": "KSBニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-27T18:19:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "c413e9f084599c48",
+   "title": "高校生自作バギーカーで熱戦 50ccバギーカーで速さと耐久性競う「ゼロハンカー大会」【岡山・浅口市】（RSK山陽放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1icUtaY3hVdmRoWHg3YnExTHNFV2VnTU5ZYUFnYlhrREpyaWFsSUVIbV9JdE14TVRiNExVbmdHNTF1UzF6Wll2cUgta0dkYmxTeWNXc1FHaHAtUkF4VnpaVmJ4anBHNnNFU1dpX0RjY1djTXFSa3ZyeURZRWlVdGc?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "催し",
+   "region": "浅口市",
+   "pub": "2026-12-27T18:00:34+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "e39a10f3f18f5c5e",
+   "title": "高校生自作バギーカーで熱戦 50ccバギーカーで速さと耐久性競う「ゼロハンカー大会」【岡山・浅口市】",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TRTFxS1VjZHRQSlZ2RVY0TUprSnVwN3NjeEtKSVJqRWNkMXY5QmthUFdUNUtmX19OUXc5T040UTlmRVNoT2FLbVlGQkNQMW1UdHhSd1ZOVGhzdw?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "催し",
+   "region": "浅口市",
+   "pub": "2026-12-27T18:00:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "20850df84e6b1b1a",
+   "title": "【岡山市北区】元日は岡山城・岡山後楽園が無料開放！ 新春イベントも開催されます",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORFFOMllRVl9UV2ZsdGFrVmg4Tkp2a3pReGNSS3Bma3JpbWdsTlphWDcxMHcyNXBEMUF6ZE9nVzdaUm90UnBfOXZ1OGRLMWN3ZWlsZ0t5dGYyNFliOHl4ZS1oQURFN0dKVndJTWx0OWctTTg5eXRkeEQ4ODl3c3VtWE93?oc=5",
+   "source": "号外NET 岡山市",
+   "cat": "催し",
+   "region": "岡山市",
+   "pub": "2026-12-27T16:00:04+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "ce4cd629d76b07a8",
+   "title": "酒酔い運転で追突、けが負わす 容疑で男逮捕 岡山市北区の県道 (山陽新聞デジタル)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON1N2NmpPbzhGd2haT3RxOVhQUDlFb0N4Znk5OWE0LWFlMURnaE1kczBOejRyMHdaRDdEcnh6WHZhLU9oandocnNmQlFKUXJnYTl3cE1VcVZvQk9RLU4tQ3ZFdjUxWm9NU0FLdXFIMjhaclVKemV1c1NLZGR2T2xHR1lqblhVajhpWFlFVTZR?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事故",
+   "region": "岡山市",
+   "pub": "2026-12-27T15:03:14+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "e7a3ea5e94351f8c",
+   "title": "「お酒が残っていることは分かっていたが早く家に帰りたかった」 危険運転致傷の疑いで男(30)を現行犯逮捕 岡山",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BSHBuY1N4SHl5MXFBRUZhZEZCeFgzdnkwUFpsNFpPMEdkNWF3c2hMei0xYUFSalROc0hEN1hjRGN4MHZacEdpX1YyRUcyd1BFbGFDU0F5bGpBRUduN0FPa2ptWFVDVlZ3UzdMSXNB?oc=5",
+   "source": "au Webポータル",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2026-12-27T14:39:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "065b6321f069d431",
+   "title": "岡山市中心部で今季初「冬日」 各地で最低記録、スリップが原因とみられる事故相次ぐ（山陽新聞デジタル）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwMWpMRjNqM0RuZmt2MDFWbG5DR2FTYlg2amFqa2JEb1F1bHcxWVJtYUY3YVN3c184al9BYUotTldKdUZNWTR0UnJLcVZLUjFOXzcyazR2NDVYeWdPSzNrNTZMVGJRMWoyRW02WlV0SXlpU3pnR0ZTZlNzRjBrNDQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事故",
+   "region": "岡山市",
+   "pub": "2026-12-27T12:05:17+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "60a79aa435a9954c",
+   "title": "岡山県北中心に雪 大雪警報は解除も冷え込み続き凍結に警戒を",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00VWZ0dk93N01IZnB6NEJ5bTJrRF9YSFNOTUZ4dDhKMUpsQ0VoaGxLeFdycS00SE5KS0pFOWxuYWdpQlk3dzMzYnJtSEhuRHJyVFMyTU1tWnNZMi15NDAxMlVZMnoyNms?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-27T12:00:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "2ad6670329814439",
+   "title": "住宅で火事 煙を吸うなどして親子2人が病院に搬送 岡山・玉野市（KSB瀬戸内海放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0blVKc1hESkVDeEhwaGZic0NmVzZpMHk2by1ya0FaZ1RoU3ZJdFl1dmRXNnpUNmN1czkxUm9MVEVnZ1JHVm9pTmVXTmFOQXZfd0xKdWo1em9RUGowYVJvcHJ0SEJkcGJKSGJyS0k5OEM4NnhBSEtnaUtzUHJDNmM?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "火災",
+   "region": "玉野市",
+   "pub": "2026-12-27T11:42:04+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "7aae69840315177b",
+   "title": "住宅で火事 煙を吸うなどして親子2人が病院に搬送 岡山・玉野市",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90el90OVY5dEdfX19SLW9RTXMzc1RSSkRXSVRCMnJzNUVXYTZoQlVZQXN4THZwWnJqQ1NES0FwdjhsX0FvN1pER1hkeU4wR0dnX1VtcHR6SGJMeUNpWkl5REJVaFVMYmxfdXNPRU13?oc=5",
+   "source": "au Webポータル",
+   "cat": "火災",
+   "region": "玉野市",
+   "pub": "2026-12-27T11:42:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "99420a3acaa8afa1",
+   "title": "漁船同士が衝突 瀬戸内市虫明漁港沖 1隻が沈没 別の漁船の船長が頭 ...",
+   "url": "https://news.yahoo.co.jp/articles/4d54ad442ad5346cb3a00412c0b4a4e563de9483",
+   "source": "Yahoo!ニュース",
+   "cat": "事故",
+   "region": "瀬戸内市",
+   "pub": "2026-12-27T10:40:00+09:00",
+   "event_date": ""
+  },
   {
    "id": "f122ee2a28d0be71",
    "title": "空ぶかし運転をした疑いで会社員の男(21)を現行犯逮捕 市内で騒音の通報が多数 岡山",
@@ -330,6 +492,16 @@
    "chk": "ok"
   },
   {
+   "id": "045b352ddc84ad3f",
+   "title": "岡山県で漁船同士が衝突する事故 船長が尾てい骨を骨折し脳震盪",
+   "url": "https://news.livedoor.com/topics/detail/33167474/",
+   "source": "ライブドアニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-27T10:19:00+09:00",
+   "event_date": ""
+  },
+  {
    "id": "cc6fb435d2dbf4d3",
    "title": "郷土民謡民舞全国大会3連覇 津山市拠点の「舞踊集団宮坂流」 宗家身志さんは「民謡技能章」",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OZHNydlE2d2ZfdEJ1ckZheWdMeXVoQWJMSzRqOTd5Ync5c2lsRlo1a0gyMk1MY1pMRXRCaVl6VG9YZ1FfZVhBZHRjTEdhSmptZm1wTHJham9zTTZkOXFDTFFwRTFiUnphMWdzUnhnYXlweFlzX1Iw?oc=5",
@@ -339,7 +511,7 @@
    "pub": "2026-12-27T08:20:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "a884c4886aadc635",
@@ -857,6 +1029,18 @@
    "chk": "ok"
   },
   {
+   "id": "cc8dbc30eaf8120d",
+   "title": "岡山自動車道 高梁（たかはし）サービスエリア（下り線）でイベント開催！！",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sUkpZVXk0cGk1X2l5Rm5nZVh4eVhyUkFkMWV6bmtrdlFBWEZES1lWMGpQWHp6aS1PZWxoSXdOdHZYUkJFWHQ2NFRLQXc0V3ZtQXJVeGtXMDRvT3hJYk9IdU9Zamhua2p3UGE5SWsxcVdmOWZQa09XRQ?oc=5",
+   "source": "NEXCO 西日本 企業情報",
+   "cat": "催し",
+   "region": "高梁市",
+   "pub": "2026-12-25T17:00:00+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
+  },
+  {
    "id": "2dbe0e9448b61373",
    "title": "《オールトヨタ＆ダイハツ新春FUNフェスタ2027 in コンベックス岡山》入場無料！ スポーツ＆お仕事の体験、詰め放題やスクイーズの販売など、家族で一日満喫。",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KVVhqVWRtYWdHMUlrMUUtM21QWUJoaWhfLTAxUkR4MzM1RDdGTnlUSERKSE1FZ1ZENkpMS3FRUEFMNHdRdnNuRlYxMTBPc3NBa0ZkSUdZeWFldVVZNHZWa3NTSQ?oc=5",
@@ -1340,6 +1524,17 @@
    "chk_n": 3
   },
   {
+   "id": "51296f9cc924046c",
+   "title": "【岡山市出会いのひろば】参加者募集中！“出会い広がるティーパーティー 素敵な式場で心躍る出会いを♡～” ２月７日（日）開催",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYeXpzakpBbmV3bzc5cWxuTF9MVElzU1J1X3BYM0xrRHBFNG42SXpWN1VpSXVpSXZoNGo4MlY0SWxNRW8yS0NpNHFOVGl1QWlMd3hFdVRwUHlVUC16ekhvcWhtOGtMREVNaFRj?oc=5",
+   "source": "PR TIMES",
+   "cat": "催し",
+   "region": "岡山市",
+   "pub": "2026-12-24T12:00:02+09:00",
+   "event_date": "2027-02-07",
+   "chk": "ok"
+  },
+  {
    "id": "6d7b3698ce327ecf",
    "title": "岡山、倉敷などで震度１",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85ajZFTkY5NGNsRE43aVVSRmN3bWN4azZDNGZNbHZGS2JYN0tSdUVhbFhmMzJuZ1hTUFBKRU02UHlwYjE0TDNGV0EyVTdzUk9lbG9HcHFPZEFZY0xNcFU2Vm00RF9TQlVq?oc=5",
@@ -1672,17 +1867,6 @@
    "region": "県内・その他",
    "pub": "2026-12-23T16:00:00+09:00",
    "event_date": ""
-  },
-  {
-   "id": "c6085e2d675d7847",
-   "title": "「平和のために描く」四國五郎さんの絵画展 倉敷市立美術館で12月27日まで【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EM3pFZFdaclpMaC1EMzhwNjRuZ0owZDRwZmZ3NldTTkFjODdveXNPb1RfdFZFVDdXZkdadmhVZVBsSUZ6NUlEcmsxUzRJV2JIQTdYbWF0dDJILWVZdmpqX244ZG9lWmM?oc=5",
-   "source": "TBS NEWS DIG",
-   "cat": "催し",
-   "region": "倉敷市",
-   "pub": "2026-12-23T16:00:00+09:00",
-   "event_date": "2026-12-27",
-   "chk": "ok"
   },
   {
    "id": "0ce3f886c3262c90",
@@ -2738,39 +2922,6 @@
    "region": "県内・その他",
    "pub": "2026-12-21T01:00:00+09:00",
    "event_date": ""
-  },
-  {
-   "id": "7f009d50948b682e",
-   "title": "岡山：午から未へ干支巡り 北区で企画展 ：地域ニュース",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBndktteU94NzkwZWdBRS1aUUpRVmV1UnRibU53RW8yNkw5dktRX3V0elBvY05Bb00xb1N6Y20tMjNHcTlKUXJPMlRyTnhCMWk3WUpkbUFLZVk3Rm5FeDlSRWVPWkpVRjJ5MkY0eEVKU0gxSU0?oc=5",
-   "source": "読売新聞",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-20T21:42:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "28f3f4f0327b8bb2",
-   "title": "女子ゴルフ 全英女王・桑木志帆選手が感謝祭 支援者に２０２７年の決意語る【岡山・岡山市】",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pei1XZ3VJZjNkMGtXWFJHSF8ydXFiRmZaWk1sdkE1RDNwWU4xM0NLYWQ0TEQxTGdzbVdsS0dEMTZnVWxJZFlBaDJ6WjdKWmxwdEk5aUw1Rzl0MDhB?oc=5",
-   "source": "OHK岡山放送",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2026-12-20T18:29:01+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "46fcefefed29ccbf",
-   "title": "山陽女子ロードレース大会 天満屋グループの西村美月選手が３位入賞 自己ベスト更新【岡山・岡山市】",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tUXVIM1otdWhiU3pYNmo0b0Jrb29JQlhyNUpfRlQxdzluQ2pIQVVuNzM3aW02UVJjaThVTU10SFBSVnJJTndmbnE3OUV4WDMxNDNRRUtxN2U0dWU4?oc=5",
-   "source": "OHK岡山放送",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2026-12-20T18:21:01+09:00",
-   "event_date": "",
-   "chk": "ok"
   }
  ]
 }
