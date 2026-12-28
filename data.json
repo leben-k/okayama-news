@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-28T21:56:37.204742+09:00",
+ "updated": "2026-12-29T08:18:26.135004+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 658,
-   "adopted": 291,
-   "new": 68
+   "raw": 634,
+   "adopted": 285,
+   "new": 58
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 759,
-   "adopted": 61,
-   "new": 4
+   "raw": 769,
+   "adopted": 65,
+   "new": 6
   },
   "Bingニュース": {
-   "ok": 20,
-   "ng": 2,
-   "raw": 56,
-   "adopted": 33,
-   "new": 21
+   "ok": 22,
+   "ng": 0,
+   "raw": 59,
+   "adopted": 29,
+   "new": 16
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -34,14 +34,14 @@
    "ng": 0,
    "raw": 100,
    "adopted": 30,
-   "new": 20
+   "new": 21
   },
   "岡山県(報道発表)": {
    "ok": 1,
    "ng": 0,
    "raw": 100,
    "adopted": 40,
-   "new": 17
+   "new": 19
   },
   "岡山市(緊急情報)": {
    "ok": 1,
@@ -55,7 +55,7 @@
    "ng": 0,
    "raw": 30,
    "adopted": 20,
-   "new": 18
+   "new": 17
   },
   "岡山市(くらしの情報)": {
    "ok": 1,
@@ -67,9 +67,9 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 0,
-   "adopted": 0,
-   "new": 0
+   "raw": 8,
+   "adopted": 8,
+   "new": 3
   }
  },
  "stale_ids": {
@@ -321,28 +321,102 @@
   "d97a6607dd987913": "2026-12-28",
   "cdc11c5056c0e95f": "2026-12-28",
   "71bb30e21729b800": "2026-12-28",
-  "692478516258c9ba": "2026-12-28"
+  "692478516258c9ba": "2026-12-28",
+  "0dd2e8f754d47aef": "2026-12-29",
+  "45cf0251d1883f66": "2026-12-29",
+  "31e579f3cd823c30": "2026-12-29",
+  "f761e09e8e0315df": "2026-12-29",
+  "d832653d478901d5": "2026-12-29",
+  "4ea22fc398e783b9": "2026-12-29"
  },
  "verify_report": {
-  "time": "2026-12-28T21:56:37.204742+09:00",
-  "tried": 16,
-  "ok": 9,
+  "time": "2026-12-29T08:18:26.135004+09:00",
+  "tried": 11,
+  "ok": 2,
   "old": 6,
-  "ng": 1,
+  "ng": 3,
   "reasons": {
-   "nodate": 1
+   "nodate": 1,
+   "fetch:URLError(TimeoutError('timed out'))": 1,
+   "decoder:Failed to fetch data attributes from Google News.": 1
   },
   "samples": [
    {
+    "title": "第41回倉敷音楽祭 倉敷管弦楽団演奏会",
+    "source": "OHK岡山放送",
+    "reason": "nodate",
+    "detail": "www.ohk.co.jp len=79008"
+   },
+   {
+    "title": "【岡山市南区】うのまち珈琲店 岡山南店で保護犬・保護猫の里親募集写真展が開催され",
+    "source": "岡山おにさんぽ",
+    "reason": "fetch:URLError(TimeoutError('timed out'))",
+    "detail": "onisanpo.com"
+   },
+   {
     "title": "【火事】岡山県玉野市上山坂付近で火災発生「現地の様子が明らかに」出火原因は何なの",
     "source": "Howl.Link",
-    "reason": "nodate",
-    "detail": "t.co len=258"
+    "reason": "decoder:Failed to fetch data attributes from Google News.",
+    "detail": ""
    }
   ],
-  "fixed": 0
+  "fixed": 1
  },
  "items": [
+  {
+   "id": "9417efb7184e3c45",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】岡山県では、濃霧による視程障害に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-29T04:58:26+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "f1b3d7fca343d6f1",
+   "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】岡山県では、濃霧による視程障害に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-29T04:58:26+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "d6bdfb354e917b64",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（その他注意報）「【岡山県濃霧注意報】岡山県では、濃霧による視程障害に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2026-12-29T04:22:02+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "b8ef050bf1e71cae",
+   "title": "第41回倉敷音楽祭 倉敷管弦楽団演奏会",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jU3NOQUh4ZDhkWXA0Q0VmYVJTaTdkbkstVmFIUDd3SzhISmlLd0NRUm9uel9sRjZpXzhxc1Y0ZUpudWtiMFR3UjJn?oc=5",
+   "source": "OHK岡山放送",
+   "cat": "催し",
+   "region": "倉敷市",
+   "pub": "2026-12-29T00:14:23+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
+  },
+  {
+   "id": "27d946e41f3edcac",
+   "title": "【岡山市南区】うのまち珈琲店 岡山南店で保護犬・保護猫の里親募集写真展が開催されるみたい。2026年12月30日〜2027年1月31日",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5obk5xWnowQTB2M3VlTlRaVG1PUG5mVlZrcXROUkZBeGlLZHV6aGhTdklkSkhlMGZZTnExc190QTl6U2FYWldWSjZB?oc=5",
+   "source": "岡山おにさんぽ",
+   "cat": "催し",
+   "region": "岡山市",
+   "pub": "2026-12-28T23:35:38+09:00",
+   "event_date": "2026-12-30",
+   "chk": "ng",
+   "chk_n": 1
+  },
   {
    "id": "dd45cad31dbf1295",
    "title": "【火事】岡山県玉野市上山坂付近で火災発生「現地の様子が明らかに」出火原因は何なのか？ケガ人はいるの？火元はどこ？",
@@ -353,7 +427,7 @@
    "pub": "2026-12-28T20:53:09+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "65dc7313077f6d17",
@@ -375,6 +449,17 @@
    "region": "県内・その他",
    "pub": "2026-12-28T18:35:00+09:00",
    "event_date": "2026-12-29",
+   "chk": "ok"
+  },
+  {
+   "id": "4246bbcf90ef351e",
+   "title": "犠牲者追悼の「巡行」開催へ ２月２０日の西大寺会陽 実行委が計画",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fMXhrZGNLV3J2cDZzTG5FV2FiWC1tZWN1VkdVcnBERi1aNVRYcEVqQXJqUHBRdWcySmN6MXR5MW95VlZKY3RrTllycUpKZmRNMXpWVUkzaHJ3c3hfVmx0TF8zMnI5cVhZaWtqZWVIeU1RNFIxWV96MnJDemRyQQ?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-25T05:00:00+09:00",
+   "event_date": "2027-02-20",
    "chk": "ok"
   },
   {
@@ -858,6 +943,17 @@
    "region": "県内・その他",
    "pub": "2026-12-26T22:58:04+09:00",
    "event_date": ""
+  },
+  {
+   "id": "9131371f12dd2401",
+   "title": "備前で歩行者の女性はれられ重体 容疑で車の男逮捕",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WR1BrX21IZGZtc3ppcWxvOFRRNXY2LUdmdjh6SFhlaFhFdW9JNzUxV01nVUR5Z1ZsenVRUmxwWVM1bUl6OVBPV3ZZSTlSbnRYWFZsSlFKdHVzd2hBOWFYb0t2cGtUVjA?oc=5",
+   "source": "山陽新聞",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-26T18:36:00+09:00",
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "2f24651ca2e8ebf0",
@@ -2750,89 +2846,6 @@
    "cat": "事件",
    "region": "総社市",
    "pub": "2026-12-22T08:30:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "3e20264f2c0b776d",
-   "title": "「真庭書道展」創設 地元書家ら ユネスコ無形文化遺産登録記念 2月末まで自由課題、手紙作品公募",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLTEJZT0tteGZmRUdybjdvQjRUdkoyVDVvT0hxbkRNYzZSMkhDOHFzZkZjN25hX1o3SGhSN2c4a3JKV3JNNzg2NTRyT3NXNUNscm01NS04bEppVG9NSDRGU0Y3OGtJUGV1YUgyNVpB?oc=5",
-   "source": "au Webポータル",
-   "cat": "催し",
-   "region": "真庭市",
-   "pub": "2026-12-22T06:01:31+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "84685e2193737462",
-   "title": "岡山県主催の移住イベント、大阪で1月16日開催",
-   "url": "https://news.dellows.jp/1792200/",
-   "source": "news.dellows.jp",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-22T04:04:00+09:00",
-   "event_date": "2027-01-16"
-  },
-  {
-   "id": "34326db84a3ea622",
-   "title": "倉敷芸術科学大学が卒業・修了制作展を開催",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tRGpIVlQwTFdHaHBxaGttdDhZa2dCSkFBVEVha0NXSGt1YUl0VGhxZmluaDVDUVNXa2VBRFd2NkNWYTFoOWRxS0Qtbm5hQzFMeFRvdjRQMldBd3UtY2lYTXZJQncxWXBYYUlCcHVn?oc=5",
-   "source": "au Webポータル",
-   "cat": "催し",
-   "region": "倉敷市",
-   "pub": "2026-12-22T03:51:36+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "58f3abe6c523c402",
-   "title": "【12/27】アリオ倉敷 屋外イベント広場＆倉敷みらい公園で「匙の ...",
-   "url": "https://www.msn.com/ja-jp/news/other/1227-%E3%82%A2%E3%83%AA%E3%82%AA%E5%80%89%E6%95%B7-%E5%B1%8B%E5%A4%96%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E5%BA%83%E5%A0%B4-%E5%80%89%E6%95%B7%E3%81%BF%E3%82%89%E3%81%84%E5%85%AC%E5%9C%92%E3%81%A7-%E5%8C%99%E3%81%AE%E6%AD%B3%E3%81%AE%E5%B8%82-%E9%96%8B%E5%82%AC-%E4%BB%8A%E5%B9%B4%E3%81%AE%E7%B7%A0%E3%82%81%E3%81%8F%E3%81%8F%E3%82%8A%E3%81%AB%E3%82%B0%E3%83%AB%E3%83%A1%E3%82%84%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%84-%E9%9B%91%E8%B2%A8%E3%81%AA%E3%81%A9%E5%A4%A7%E9%9B%86%E5%90%88/ar-AA2k5RVS",
-   "source": "広島ホームテレビ on MSN",
-   "cat": "催し",
-   "region": "倉敷市",
-   "pub": "2026-12-22T03:51:26+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "76a668098e65b839",
-   "title": "1/4（月）から「とっとり・おかやま新橋館」で新春イベント開催",
-   "url": "https://prtimes.com/main/html/rd/p/000000266.000078201.html",
-   "source": "prtimes.com",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-22T01:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "9f36f374306b1919",
-   "title": "【岡山県最大級の移住イベント】県内22市町など31ブースが大阪に ...",
-   "url": "https://prtimes.com/main/html/rd/p/000000203.000184040.html",
-   "source": "prtimes.com",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-22T01:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "5b6c0008aa2da735",
-   "title": "[岡山県最大級の移住イベント]県内22市町など31ブースが大阪に集結 ...",
-   "url": "https://mainichi.jp/articles/20261222/pr2/00m/020/588000c",
-   "source": "毎日新聞デジタル",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-22T01:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "891d77a0b46ea008",
-   "title": "和歌山城で古着マーケットイベント「どんぶらこ」 岡山発イベント初開催へ（みんなの経済新聞ネットワーク）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ITzNrX29PTjJqLUVTY3kyMk91Z3ZmdVJBV1lwb3FqRGFZNUlMZkJPYmtIYWVUVTZScTZyX2JEc3NkVGMta0dZM2xfNEJrYnB6ZTh0bjdxRGFBWVZ0LXliaDk0ZGxSQ0dnZjBROXF1eW9vY1Q0SXBqOGttYm1nUHc?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-21T23:00:00+09:00",
    "event_date": "",
    "chk": "ok"
   }
