@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-30T05:47:40.049087+09:00",
+ "updated": "2026-12-30T10:43:00.209432+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 681,
+   "raw": 677,
    "adopted": 321,
-   "new": 65
+   "new": 70
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 763,
-   "adopted": 75,
+   "raw": 762,
+   "adopted": 66,
    "new": 6
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
    "raw": 62,
-   "adopted": 35,
-   "new": 19
+   "adopted": 36,
+   "new": 20
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -34,7 +34,7 @@
    "ng": 0,
    "raw": 100,
    "adopted": 30,
-   "new": 24
+   "new": 23
   },
   "岡山県(報道発表)": {
    "ok": 1,
@@ -351,13 +351,21 @@
   "6732edb60aa4ad02": "2026-12-30",
   "0a3f9612d2605e70": "2026-12-30",
   "f414829ba3b6c8f4": "2026-12-30",
-  "aa3f4578bf10802a": "2026-12-30"
+  "aa3f4578bf10802a": "2026-12-30",
+  "2bb9ea7c148470fc": "2026-12-30",
+  "07c2173e5fda2d50": "2026-12-30",
+  "addb8f5669bed337": "2026-12-30",
+  "7e89917f2738a387": "2026-12-30",
+  "01d1dda316089852": "2026-12-30",
+  "2c451d509024271a": "2026-12-30",
+  "00bf5c07ab2a32ac": "2026-12-30",
+  "17766b613366cdc1": "2026-12-30"
  },
  "verify_report": {
-  "time": "2026-12-30T05:47:40.049087+09:00",
-  "tried": 16,
-  "ok": 6,
-  "old": 5,
+  "time": "2026-12-30T10:43:00.209432+09:00",
+  "tried": 23,
+  "ok": 10,
+  "old": 8,
   "ng": 5,
   "reasons": {
    "fetch:<HTTPError 403: 'Forbidden'>": 2,
@@ -398,6 +406,83 @@
   "fixed": 0
  },
  "items": [
+  {
+   "id": "75e80ffe8cd19057",
+   "title": "高梁市の国道で男性（89）が軽自動車にはねられ死亡 岡山",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BYnNMZkZRTTRxbU9Ma3h1QjRrWlR6QTZkM1p6aGN1b0FpeVh0bnpSR3V6SDRNU1RqemNQcUVyMEQ3dnZ2NTRGMXJzVDBhcjVM?oc=5",
+   "source": "KSBニュース",
+   "cat": "事故",
+   "region": "高梁市",
+   "pub": "2026-12-30T10:30:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "302629929baf7f9d",
+   "title": "国道で89歳の男性が軽乗用車にはねられ死亡【岡山県高梁市】 (2026年12月30日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vdHhjNzdTQnhES1dSRktwWmgtTHdtYlRCNThOMUNDam5jMGlJandkaTRmX0JES1RfQVBXeXNjOHJrMjhPSGRKWHBlZTRMSlJ2TnJjY3VjMm9WUzY2amc?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "事故",
+   "region": "高梁市",
+   "pub": "2026-12-30T10:18:23+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "b77ba80e7c27e51e",
+   "title": "保護犬・保護猫に新しい家族を 岡山市のカフェで写真展「ADOPT ME！」開催 岡山",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FUEZ4UFEwR3otQWprQWxJY2VuX0pRX2YyVlZNbXIzaDRWRnNlR29OVEJlRUtmSzNJeXZxZjQ1Ty1ORGE1Q3Flb0pZZjZTRTFx?oc=5",
+   "source": "KSBニュース",
+   "cat": "催し",
+   "region": "岡山市",
+   "pub": "2026-12-30T10:13:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "2a4229845e00821a",
+   "title": "交番の目の前で…酒気帯び状態で車を運転し大型トラックに追突事故 会社員の男を現行犯逮捕 岡山市",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Jd0dFRS04cnR3ajJqcDNidVNYQ3YyeWcxaExPcFNyaXROMm4tdXBEWEdkQjVJbXlVbExJYWl5QTdBR05sZVEzbDZWbTMzeWxvY3hpYXRTX3VWZw?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "事故",
+   "region": "岡山市",
+   "pub": "2026-12-30T10:10:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "64872a0d54031add",
+   "title": "男性はねられ死亡 高梁市の国道313号（山陽新聞デジタル）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOQWUyTl9yWGhYS2dRZVQ5aE5JVDVOOU5wSHktNV9EQ3pfcUFLNTVNQXozaDNseEw3MlBNeFl3SVEwemYxWmFIaHdOUVREZzBqZVNTSW1RMWZPRGZQS2s5dlJUSUVWMVZXOWFrMjJkX1A2Rl9yZ0pyTHJxNVBlX00?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事故",
+   "region": "高梁市",
+   "pub": "2026-12-30T09:48:14+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "fe7d088adf03bcaf",
+   "title": "国道で89歳の男性が軽乗用車にはねられ死亡【岡山県高梁市】（RSK山陽放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nQ0M2WmEtOXk5TFNfcUlDTXRjYmZNZ0pHNHJVemtaVnZnQnhqdFZvMmE5djQwbmZ1UHQ2UnFBaHVaaklMeGJoY1JwdVFJWEhnUEsybUM2YTJPODBvQzBuSzdQMFZGeFJlVXgyajkweEs3SHAzaTVvQlJEZy0wc1U?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事故",
+   "region": "高梁市",
+   "pub": "2026-12-30T08:45:28+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "1a2c5cb537ea9072",
+   "title": "国道で89歳の男性が軽乗用車にはねられ死亡【岡山県高梁市】",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFMGJDRnNpTWZsdXJrVy1KUHZ5YVJVWVRMOHh6SE5hSXBNaWZKVUNDSTFCZTNveExWSXRpVlNVUWM5djFJdEc1QVkzTG9DWllTbGJBeE05ZngyQQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "事故",
+   "region": "高梁市",
+   "pub": "2026-12-30T08:44:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
   {
    "id": "963531c885c9abb9",
    "title": "男性はねられ死亡 高梁市の国道３１３号",
@@ -441,7 +526,7 @@
    "pub": "2026-12-29T17:17:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "2bfef97988e0fc84",
@@ -500,6 +585,17 @@
    "chk": "ok"
   },
   {
+   "id": "2c14ed6c957e56ae",
+   "title": "津山で民家全焼 やけどなどで５人搬送【動画あり】",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01a0dDblF4eEowLVdWZmwyQWdZS2VHY0RfQWVLRUhzeTgtdURSMXVBODNEcFdhMF9JZlRSZjhXaGN3cUwtbkVBemlHQm5iM3g5LS1oUEpDNDFsVlhPbWVpLVl5QjhfcVlELTV0bG9R?oc=5",
+   "source": "山陽新聞",
+   "cat": "火災",
+   "region": "津山市",
+   "pub": "2026-12-29T15:28:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "b7ab91e04530131b",
    "title": "【速報】山陽道で車3台が絡む事故 現場付近で車線規制【岡山】",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaWs1OGRuOGlHaFIxOU1hOFZGN3pjdDhQRzV2UnRkWS12MEpxVU9odDc0em5yVmRoV3QxR3hkOEI5dS10ZFFrTm1GTFFuZnJfOHFNSWFkNzAxbG9pdklxUGYtTHFEeUhMT2tZWkwwODRDMDdLdTRYcTA5Ym4wQ0hUag?oc=5",
@@ -509,7 +605,7 @@
    "pub": "2026-12-29T14:30:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "7308277b98b172a4",
@@ -814,7 +910,7 @@
    "pub": "2026-12-28T18:29:31+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "f56b69be1939ce36",
@@ -885,6 +981,17 @@
    "id": "e260b363a46ee095",
    "title": "岡山県笠岡市の株式会社ハンズが展開するアップサイクルブランド『Re:UP(R)』、岡山高島屋『農福マルシェ』に出店",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KRkFNM0lzZXNEQjkzUWpRVEJQYVI2aGo1YTc4UTlQQWo3UFowR3FHNkV2cHhtblpGWlNEQW9Hc3NRdHZDT1BlSHA1cVZndDdsT2RVYm9IQlAxVV9nMkVxUm9n?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "催し",
+   "region": "笠岡市",
+   "pub": "2026-12-28T11:32:49+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "56839449496212d8",
+   "title": "【画像】岡山県笠岡市の株式会社ハンズが展開するアップサイクルブランド『Re:UP(R)』、岡山高島屋『農福マルシェ』に出店 2/7",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fdTB6dFRMVmtMN1RmNlpLSTZBYy1LM1Z4WkpDOVF6NkNTR3V2bHdVSEUyRTFZSTYyWi15YzlPN2Z4d2ZpNWRkN0hYcDJ2T1JTM3FqbVl3eGtOa0hvVE5ONE9LQldFRGdWa2NvV2dicXFIb2g0eWdN?oc=5",
    "source": "ライブドアニュース",
    "cat": "催し",
    "region": "笠岡市",
@@ -986,6 +1093,17 @@
    "cat": "事故",
    "region": "瀬戸内市",
    "pub": "2026-12-27T18:45:22+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "05707ff318b91c08",
+   "title": "【画像】漁船同士が衝突 1隻が沈没し油が流出 別の漁船の船長が頭を強打 ドクターヘリで搬送【岡山・瀬戸内市虫明漁港沖】",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kSktXbHliOUhaM2tmQnNuc2I3WTdWd2ludnZnSVItX1ZNelItaWRRN2I1WGZ2Y3FmVGg5NHQxb1FIQW91NWRmOWtHMXlLVnhZS051eWtINW5Cb2ZFT3FkZ05mTm1PVnhiOUExUEhWcUZsQWJxNDI0X3RCUWk?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "事故",
+   "region": "瀬戸内市",
+   "pub": "2026-12-27T18:31:00+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -1591,7 +1709,7 @@
    "pub": "2026-12-26T08:42:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "6275b5fadccdf249",
@@ -2151,7 +2269,7 @@
    "pub": "2026-12-24T17:00:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "9795b10df0c3a484",
@@ -2892,79 +3010,6 @@
    "pub": "2026-12-23T11:00:00+09:00",
    "event_date": "",
    "chk": "ok"
-  },
-  {
-   "id": "03a46a07943cc1bf",
-   "title": "酒気帯び運転で交通事故を起こした疑い パート従業員の男（70）を現行犯逮捕 岡山（KSB瀬戸内海放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBWTYyQU40eFZiY1BZQmNSdTZqdzZzUmM1cHFwWEpUQ09ZbTZLVTFiRzlDLTZqZUNfSzlra3RyWHIwSkJlNFZKN19wOGtvYjlneGNodl83SGQ5VnJEMGdvTzM3a0ZxNDdkbnJyS19qbVZBU2wzdG1WRjJSTExRZTA?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-23T10:28:29+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "a767b432109bfcbe",
-   "title": "酒気帯び運転で交通事故を起こした疑い パート従業員の男（70）を現行犯逮捕 岡山",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DU1otRjJkQUVIclhyT0xVUDB0TWYyeVJzcUdNR0x1RmdwR211Ykx2ZDJLUHRoc0VRaWJKdTY2VEY4cDBRLW01VWNuVXd1WXFmSGJRY3dzMzRJX0FzMTM0Q1lJQmNtbjZyc2xyNFhBVXTSAXZBVV95cUxPS0FSTzB6XzI4akdVbkktV0RTVklsN1V2MWNpUGMzX2pGc0E1OU9mbGtUVV81eFl1eGpMN3hVN2VnV25RVDhqWGNqLTNRelhIZ2xZb2FSb0t2SW5pS0ZuZFB3b1ZUeTNUeDB0M1Y5WDR6c0ZiVVln?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-23T10:28:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "5626792abd1133f4",
-   "title": "火災を乗り越え岡山市北区のスーパーが営業再開 店頭には精肉 ...",
-   "url": "https://www.fnn.jp/articles/-/1177383",
-   "source": "FNNプライムオンライン",
-   "cat": "火災",
-   "region": "岡山市",
-   "pub": "2026-12-23T10:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "3e710254889bbae7",
-   "title": "「令和８年度 集落のあり方を考えるシンポジウム」を開催します",
-   "url": "https://www.pref.okayama.lg.jp/page/1072517.html",
-   "source": "岡山県(新着情報)",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-23T09:30:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "81b36550d63e1cc1",
-   "title": "カプセル玩具発売 水島臨鉄作製 キーホルダーとチャーム 倉敷市駅に販売機",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45YWJWUkNkYnJJZmdlTFc1ZUQ3YnY0ODNxTnNQY1U3VW4zOUc2YThBWExRR0FSb1g4NHdjN0FnNEtweFBIb3pPMXhyeEQwQ1cwU0RvRHVjUkNoREFDNjdYeGZxc0NiMFUyQUFkYjBPa0k0R1ZDU0lCRmtGZU9RZ9IBgwFBVV95cUxQbEU4MUFHR1BGeVFlSXB0TjZhZHUzYjFCM1BmREJMcHJyb2Y4cUFlaDVMd3ZtOWpXbjhUa0FzNXpGMlFvcUQzOGRRcmg4Sm5BaGFxN1UzNzNCM0huYUQ1REswcV9nTmtlUkczMlRrVExZeEVheERWdmFFeGE0dVJROTEzNA?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "催し",
-   "region": "倉敷市",
-   "pub": "2026-12-23T09:02:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "bf9ec65a7e0930ff",
-   "title": "現地の専門家と話せる！『タイビジネスオンライン相談会』を開催します！",
-   "url": "https://www.pref.okayama.lg.jp/page/1072325.html",
-   "source": "岡山県(新着情報)",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-23T09:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "a3d5ac9887867724",
-   "title": "「ストレスたまり…」盗撮未遂疑いで逮捕された岡山市の20代男性 ...",
-   "url": "https://www.fnn.jp/articles/-/1177309",
-   "source": "FNNプライムオンライン",
-   "cat": "事件",
-   "region": "岡山市",
-   "pub": "2026-12-23T08:29:00+09:00",
-   "event_date": ""
   }
  ]
 }
