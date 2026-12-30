@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-31T01:37:09.843656+09:00",
+ "updated": "2026-12-31T07:29:57.191388+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 648,
-   "adopted": 298,
-   "new": 55
+   "raw": 649,
+   "adopted": 294,
+   "new": 51
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 755,
-   "adopted": 68,
-   "new": 7
+   "raw": 742,
+   "adopted": 70,
+   "new": 3
   },
   "Bingニュース": {
-   "ok": 22,
-   "ng": 0,
-   "raw": 61,
-   "adopted": 35,
-   "new": 21
+   "ok": 15,
+   "ng": 7,
+   "raw": 40,
+   "adopted": 23,
+   "new": 17
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -365,20 +365,27 @@
   "d8782fc1e1e3ce9f": "2026-12-31",
   "616fd030a428255b": "2026-12-31",
   "84507afe202d4aac": "2026-12-31",
-  "cfac1f24778f13d9": "2026-12-31"
+  "cfac1f24778f13d9": "2026-12-31",
+  "d9823920834c0d0b": "2026-12-31"
  },
  "verify_report": {
-  "time": "2026-12-31T01:37:09.843656+09:00",
-  "tried": 16,
-  "ok": 6,
-  "old": 4,
-  "ng": 6,
+  "time": "2026-12-31T07:29:57.191388+09:00",
+  "tried": 9,
+  "ok": 1,
+  "old": 1,
+  "ng": 7,
   "reasons": {
-   "fetch:<HTTPError 403: 'Forbidden'>": 1,
-   "nodate": 4,
-   "decoder:Failed to fetch data attributes from Google News.": 1
+   "decoder:Failed to fetch data attributes from Google News.": 1,
+   "fetch:<HTTPError 403: 'Forbidden'>": 2,
+   "nodate": 4
   },
   "samples": [
+   {
+    "title": "2027年1月2日(土)～1月3日（日）岡山週末イベントスケジュール",
+    "source": "岡山おにさんぽ",
+    "reason": "decoder:Failed to fetch data attributes from Google News.",
+    "detail": ""
+   },
    {
     "title": "【岡山】※雨注意！2026年12月31日 花火あがるイベント4つあるみたい",
     "source": "岡山おにさんぽ",
@@ -394,31 +401,43 @@
    {
     "title": "【岡山市北区】杜の街グレースにくまモンくる。「くまモンのたからもの展」が2027",
     "source": "岡山おにさんぽ",
-    "reason": "decoder:Failed to fetch data attributes from Google News.",
-    "detail": ""
+    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
+    "detail": "onisanpo.com"
    },
    {
     "title": "回転寿司店「すし遊館あさひ・岡山西バイパス店」で月1回開催される生本マグロの解体",
     "source": "岡山経済新聞",
     "reason": "nodate",
-    "detail": "okayama.keizai.biz len=79710"
+    "detail": "okayama.keizai.biz len=79687"
    },
    {
     "title": "回転寿司店「すし遊館あさひ・岡山西バイパス店」で月1回開催される生本マグロの解体",
     "source": "岡山経済新聞",
     "reason": "nodate",
-    "detail": "okayama.keizai.biz len=80934"
+    "detail": "okayama.keizai.biz len=80903"
    },
    {
     "title": "回転寿司店「すし遊館あさひ・岡山西バイパス店」で月1回開催される生本マグロの解体",
     "source": "岡山経済新聞",
     "reason": "nodate",
-    "detail": "okayama.keizai.biz len=80792"
+    "detail": "okayama.keizai.biz len=80777"
    }
   ],
   "fixed": 0
  },
  "items": [
+  {
+   "id": "e7885d075d99d214",
+   "title": "2027年1月2日(土)～1月3日（日）岡山週末イベントスケジュール",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9HXzA5LVRfb2VkckZ4RUt6Zl9RZC1kdjhOVU10S3l3X0g3MFM5d0JnOFR0TjVGLXU0S0VIajc3bUFlaG9QLUJodlRB?oc=5",
+   "source": "岡山おにさんぽ",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-31T02:39:31+09:00",
+   "event_date": "2027-01-02",
+   "chk": "ng",
+   "chk_n": 1
+  },
   {
    "id": "94a09753dca404b5",
    "title": "【岡山】※雨注意！2026年12月31日 花火あがるイベント4つあるみたい",
@@ -429,7 +448,7 @@
    "pub": "2026-12-31T00:42:05+09:00",
    "event_date": "2026-12-31",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "3d65ddc765c730db",
@@ -441,7 +460,7 @@
    "pub": "2026-12-31T00:08:52+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "97fa2d9224f37770",
@@ -1150,7 +1169,7 @@
    "pub": "2026-12-29T01:23:48+09:00",
    "event_date": "2027-01-09",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "b8ef050bf1e71cae",
@@ -1424,6 +1443,17 @@
    "cat": "事故",
    "region": "県内・その他",
    "pub": "2026-12-27T18:19:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "da9b0719e8dc444f",
+   "title": "「渋野日向子杯」の交流試合が開催 雨で中止となった決勝のカードで熱戦【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3ZVA2SzdoWFp6T0pBeWpuUlJyc2JjV3RmNU4wNERzdF82bVFTbTUwV3FWM0RfODFLZ1RrOTYzaEhUNkl6QjROUjFUbTl0YXZtcno1ZjBUb1RWdmRzbDQ0SncxbHdOdS14NUVlN2FR?oc=5",
+   "source": "au Webポータル",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-27T18:10:20+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -2150,7 +2180,7 @@
    "pub": "2026-12-25T21:08:36+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "82790d9db60042e6",
@@ -2250,7 +2280,7 @@
    "pub": "2026-12-25T17:00:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "39ae7568e9b69818",
@@ -2262,7 +2292,7 @@
    "pub": "2026-12-25T17:00:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "2dbe0e9448b61373",
@@ -2908,18 +2938,6 @@
    "pub": "2026-12-24T07:30:00+09:00",
    "event_date": "",
    "chk": "ok"
-  },
-  {
-   "id": "8e146aff0bd2d93a",
-   "title": "１１月に盗撮未遂容疑で現行犯逮捕…岡山市職員を停職6か月の懲戒処分",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OYXVfZ21kb2tuZHU5clEzMEFmTnhHbkVKLUR2VnNwOThocHZ6VlRtcFAwNXhhaTE5bnowX2RTdFpUT3NuUGRFdFlOZw?oc=5",
-   "source": "TVer",
-   "cat": "事件",
-   "region": "岡山市",
-   "pub": "2026-12-24T07:17:33+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
   }
  ]
 }
