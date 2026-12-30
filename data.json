@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-30T17:42:41.545329+09:00",
+ "updated": "2026-12-31T01:37:09.843656+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 655,
-   "adopted": 309,
-   "new": 68
+   "raw": 648,
+   "adopted": 298,
+   "new": 55
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 744,
-   "adopted": 66,
-   "new": 10
+   "raw": 755,
+   "adopted": 68,
+   "new": 7
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
    "raw": 61,
-   "adopted": 36,
-   "new": 23
+   "adopted": 35,
+   "new": 21
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -34,14 +34,14 @@
    "ng": 0,
    "raw": 100,
    "adopted": 30,
-   "new": 25
+   "new": 27
   },
   "岡山県(報道発表)": {
    "ok": 1,
    "ng": 0,
    "raw": 100,
    "adopted": 40,
-   "new": 20
+   "new": 23
   },
   "岡山市(緊急情報)": {
    "ok": 1,
@@ -361,48 +361,143 @@
   "00bf5c07ab2a32ac": "2026-12-30",
   "17766b613366cdc1": "2026-12-30",
   "cb91bcbbe73cf897": "2026-12-30",
-  "2eff0c25270644f4": "2026-12-30"
+  "2eff0c25270644f4": "2026-12-30",
+  "d8782fc1e1e3ce9f": "2026-12-31",
+  "616fd030a428255b": "2026-12-31",
+  "84507afe202d4aac": "2026-12-31",
+  "cfac1f24778f13d9": "2026-12-31"
  },
  "verify_report": {
-  "time": "2026-12-30T17:42:41.545329+09:00",
-  "tried": 23,
-  "ok": 17,
-  "old": 2,
-  "ng": 4,
+  "time": "2026-12-31T01:37:09.843656+09:00",
+  "tried": 16,
+  "ok": 6,
+  "old": 4,
+  "ng": 6,
   "reasons": {
-   "fetch:<HTTPError 403: 'Forbidden'>": 2,
-   "nodate": 1,
+   "fetch:<HTTPError 403: 'Forbidden'>": 1,
+   "nodate": 4,
    "decoder:Failed to fetch data attributes from Google News.": 1
   },
   "samples": [
    {
-    "title": "【岡山市北区】杜の街グレースにくまモンくる。「くまモンのたからもの展」が2027",
+    "title": "【岡山】※雨注意！2026年12月31日 花火あがるイベント4つあるみたい",
     "source": "岡山おにさんぽ",
     "reason": "fetch:<HTTPError 403: 'Forbidden'>",
     "detail": "onisanpo.com"
    },
    {
-    "title": "土佐塾、倉敷（岡山）に再挑戦 全国高校ラグビー１２／２７開幕 ８年ぶり花園勝利目",
-    "source": "高知新聞",
-    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
-    "detail": "www.kochinews.co.jp"
+    "title": "第7回宴joy備中地酒フェスSAKEべ！！",
+    "source": "OHK岡山放送",
+    "reason": "nodate",
+    "detail": "www.ohk.co.jp len=77241"
+   },
+   {
+    "title": "【岡山市北区】杜の街グレースにくまモンくる。「くまモンのたからもの展」が2027",
+    "source": "岡山おにさんぽ",
+    "reason": "decoder:Failed to fetch data attributes from Google News.",
+    "detail": ""
    },
    {
     "title": "回転寿司店「すし遊館あさひ・岡山西バイパス店」で月1回開催される生本マグロの解体",
     "source": "岡山経済新聞",
     "reason": "nodate",
-    "detail": "okayama.keizai.biz len=79690"
+    "detail": "okayama.keizai.biz len=79710"
    },
    {
     "title": "回転寿司店「すし遊館あさひ・岡山西バイパス店」で月1回開催される生本マグロの解体",
     "source": "岡山経済新聞",
-    "reason": "decoder:Failed to fetch data attributes from Google News.",
-    "detail": ""
+    "reason": "nodate",
+    "detail": "okayama.keizai.biz len=80934"
+   },
+   {
+    "title": "回転寿司店「すし遊館あさひ・岡山西バイパス店」で月1回開催される生本マグロの解体",
+    "source": "岡山経済新聞",
+    "reason": "nodate",
+    "detail": "okayama.keizai.biz len=80792"
    }
   ],
   "fixed": 0
  },
  "items": [
+  {
+   "id": "94a09753dca404b5",
+   "title": "【岡山】※雨注意！2026年12月31日 花火あがるイベント4つあるみたい",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1nOTdjSTZjbnpxaUtwa3hVSE5ueGRJRFM3eFFLNjVWaXl5UFo3MjVKcjZMRVpFckRjYm9kZTFWVjBVVm1VNEc5d2NB?oc=5",
+   "source": "岡山おにさんぽ",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-31T00:42:05+09:00",
+   "event_date": "2026-12-31",
+   "chk": "ng",
+   "chk_n": 1
+  },
+  {
+   "id": "3d65ddc765c730db",
+   "title": "第7回宴joy備中地酒フェスSAKEべ！！",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBGX3RUQnRObFkweGpzUnI1bUpqRVQ4TjNfNTk1OVFRRGxMSmJWR18zMlBGZkQ5YmV1Q1JONWlnYWtBY0RELTZpVjZB?oc=5",
+   "source": "OHK岡山放送",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-31T00:08:52+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
+  },
+  {
+   "id": "97fa2d9224f37770",
+   "title": "【岡山大学】Zero Projectとの連携によるピッチイベント・交流会を開催",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1idnRRWFEwVjQxSVdIZjRZNVVzQzNGcXR3TFJLMmVqTnRsMFBxQ0tkTVk1QWpaa2FRMjhUWE9kal9HUnJGMHVyOEdDTTltSkxkUW1vcnRxbE5kRXEyX29LUV9Ia1V5a0hUaWFr?oc=5",
+   "source": "PR TIMES",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-30T21:02:46+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "f01ff69a7fbe50f1",
+   "title": "岡山大学、海外企業など参加のZero Projectピッチイベントを開催",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9nX25NVlEwMVFOcUc3SWFtQ0hpTGVvdFVNaXJDMTBEb1VxU0xTREFqM3NLc0k5RDRmcFhDYk44VXI1aXlIZzh3?oc=5",
+   "source": "Dellows News",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-30T21:02:46+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "0185b4fcb5b82f77",
+   "title": "【岡山大学】AIやHPC（High Performance Computing）を活用したい研究者・技術職員の交流の場「AI-HPCパートナーズ」第7回ミーティングを開催",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IWWphcVRVc3NDVUU5S2J1VGRhWDJualVQMXZScVNfQi1jVUVORGJDUlhQTzJTSHdJVjR5UGRXTTF1LXZ1Uzc0UjhiTHBWNE9yU3c?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-30T19:35:26+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "199ca3d4f28b7317",
+   "title": "芦田川の花火撮影、最相さん（総社市）金賞 ふくやま観光写真コンテスト",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Rbkk0QksxMFBHTDFrWWtIZnlOdndMMHhTQnNQcHdoX1QyZ25zQ2E5Nl9Oc3ctQU1wcXpLU0FBS3NpSllyQ1NfcENLZE9DVnU5Z2c?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "総社市",
+   "pub": "2026-12-30T19:30:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "54d506ea2b744062",
+   "title": "岡山、広島東部の初日の出スポット 各地でおもてなしやイベント 天気予報は「雪、曇り」",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWMmpqSlZUWlQyTmpSOV9BS2RveFN2S3JMRzRYM2lVM1RyNWJ0a0FGaEZvYmoyUEZ5aGZFSWxxbHE0N0M1aG5ocUtibEQwTUhZTVE?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-30T19:26:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
   {
    "id": "4e970b1278f9c455",
    "title": "【岡山大学】文部科学省・JST「先端研究基盤刷新事業（EPOCH）」の学内キックオフを開催",
@@ -479,6 +574,16 @@
    "pub": "2026-12-30T13:02:25+09:00",
    "event_date": "",
    "chk": "ok"
+  },
+  {
+   "id": "8fd5b0d338a207cb",
+   "title": "【岡山大学】「光創ネクサス」第9回ミーティングを開催～サンゴ ...",
+   "url": "https://chihososei-journal.jp/topics/907214/",
+   "source": "chihososei-journal.jp",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-30T12:58:00+09:00",
+   "event_date": ""
   },
   {
    "id": "5ef5a69d7b949b25",
@@ -1045,7 +1150,7 @@
    "pub": "2026-12-29T01:23:48+09:00",
    "event_date": "2027-01-09",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "b8ef050bf1e71cae",
@@ -1056,18 +1161,6 @@
    "region": "倉敷市",
    "pub": "2026-12-29T00:14:23+09:00",
    "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "27d946e41f3edcac",
-   "title": "【岡山市南区】うのまち珈琲店 岡山南店で保護犬・保護猫の里親募集写真展が開催されるみたい。2026年12月30日〜2027年1月31日",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5obk5xWnowQTB2M3VlTlRaVG1PUG5mVlZrcXROUkZBeGlLZHV6aGhTdklkSkhlMGZZTnExc190QTl6U2FYWldWSjZB?oc=5",
-   "source": "岡山おにさんぽ",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2026-12-28T23:35:38+09:00",
-   "event_date": "2026-12-30",
    "chk": "ng",
    "chk_n": 3
   },
@@ -1366,6 +1459,16 @@
    "pub": "2026-12-27T18:00:00+09:00",
    "event_date": "",
    "chk": "ok"
+  },
+  {
+   "id": "12f783247f907bbe",
+   "title": "企画展「重源と栄西―東大寺復興に挑んだ岡山ゆかりの人―」",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wTVNHeTdCME1QRkhXa1Y5ajF1S3pELURnZEFVWmdtSmNhbHlIcEd4b1JJSEIwcGgxSC0xaGkzTnJFQ3VDSFU3aC1vemxrdG1hNjBIODRyZGZ4dFhvZjB4WTB6NzN5N0FMNXNXLTdhRmk?oc=5",
+   "source": "岡山市",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-27T17:00:00+09:00",
+   "event_date": ""
   },
   {
    "id": "20850df84e6b1b1a",
@@ -1676,6 +1779,17 @@
    "region": "県内・その他",
    "pub": "2026-12-26T22:58:04+09:00",
    "event_date": ""
+  },
+  {
+   "id": "7b91c98db29a3e87",
+   "title": "「呼吸ができないような、涙だけがポロポロ」15年前に娘を殺害された父親 事件後の歩みや自らの思い【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSMkxiQm0zSFNsMktRNGhGeXFUcGZORlBrbndVb094MFBxc004TDhIMlJyX2g1WmxGaDJSX1FqUEJ6RWpXUktVbWdxT1VCYnZTalBxNTN4RmhMQQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2026-12-26T20:00:00+09:00",
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "6a818b7b4c24480d",
@@ -2036,7 +2150,7 @@
    "pub": "2026-12-25T21:08:36+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "82790d9db60042e6",
@@ -2130,6 +2244,18 @@
    "id": "6ff51fd16d31ddb0",
    "title": "回転寿司店「すし遊館あさひ・岡山西バイパス店」で月1回開催される生本マグロの解体ショー3",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4Y2dUTHcwa0U1WkRYb29fRXhRVElVTGlFT1A5V1Yyc2t0U3FYRFhrQzRSZUM1bTlJaGpteTJfNTBiNDJEUi1wU2lGT25jWU5PUC01NWltMlhLRFBWQThCTHpfTQ?oc=5",
+   "source": "岡山経済新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-25T17:00:00+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 2
+  },
+  {
+   "id": "39ae7568e9b69818",
+   "title": "回転寿司店「すし遊館あさひ・岡山西バイパス店」で月1回開催される生本マグロの解体ショー",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yOFE2R0drNmJZVWtUSS1PeDJGQmxmdXNDRHdXemVEYmxxaExnT09YRnA4WENwVnlpaE1OMklvaUFrQXZxX1pRSUVxZU0yWXNvQ1Zzb3dkMVlpN0VmU3pJQjlQUQ?oc=5",
    "source": "岡山経済新聞",
    "cat": "催し",
    "region": "県内・その他",
@@ -2794,117 +2920,6 @@
    "event_date": "",
    "chk": "ng",
    "chk_n": 3
-  },
-  {
-   "id": "24755be2760bbf53",
-   "title": "【画像】女性のスカートの中を盗撮しようとした岡山市の男性職員(20代)を停職6カ月 11月に逮捕",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53R2JSWllnWm9VTDNiaFZHRDVqX0huRFltOEVVbUR4TG9hLUhzaktpSlRpMVpoekdZb0VsSHNmUmFHUUlaSWFXNmdfOTIxTkQ2dDlMeFlNNnJSVnNXZmFqUFozQ05TMlkwQ3YyOEhkanV6NEstMDRXcUpaU0w?oc=5",
-   "source": "ライブドアニュース",
-   "cat": "事件",
-   "region": "岡山市",
-   "pub": "2026-12-23T22:32:22+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "f0f7c167947ce86d",
-   "title": "岡山市南区泉田で「煙が出ている」と通報 消防車13台が出動もその後「非火災」と判明（23日午後8時6分）【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTRVl6b2ZUam9WSWx1Rlc1LURoMm9ya1ZRemF3UnJuMElPVF9HRW5FSFpnTnZvN2MyTkhHUElyNklJNmM5UjlmbzVEOFNsRzBrZ2g4c3k0V3BfTC11MGx1c2NuS2pyUElwOEN4OFFjWV9SU3JGTFlhTHRYeE5IODQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "火災",
-   "region": "岡山市",
-   "pub": "2026-12-23T19:32:12+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "de82d68bd4999ecb",
-   "title": "【速報】岡山市南区泉田で煙が出ていると通報 情報カメラで黒煙を確認 延焼中か 消防車13台が出動（23日午後7時20分現在）【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03aTRna2dGZlp0MlhhRXNydVR6aGx4dXUwRWxqZmlTQXhWbDA5RHNUdEFFQkhKaUlXa0ZYcm5vSHg2X3V5SmM4MXJiSWF1dUhONWc2Y3ExQ011QWZ6bXBuVEZ6QUNWSzBpcnBOVWJ1TTNJeWxZ0gF0QVVfeXFMTTdpNGdrZ0ZmWnQyWGFFc3J1VHpobHh1dTBFbGpmaVNBeFZsMDlEc1R0QUVCSEppSVdrRlhybm9IeDZfdXlKYzgxcmJJYXV1SE41ZzZjcTFDTXVBZnptcG5URnpBQ1ZLMGlycE5VYnVNM0l5bFk?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "火災",
-   "region": "岡山市",
-   "pub": "2026-12-23T19:21:00+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "a244a9997964da70",
-   "title": "１１月に盗撮未遂容疑で現行犯逮捕…岡山市職員を停職6か月の懲戒処分（2026年12月23日掲載）｜RNC NEWS NNN",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOejVFaW42QzVNZGZ1NXBwU1VZMllXU0lLUnBRaTE4S3FwelF0VlBJYndDd2JUS25nZVJIbkRyU1prb2gxZ2JGX1IwZ1F5ck52anpZX29LdVlzUnZUTzZVeTdPM2VvdEdVeEVla21CU3NZd0h4aU9idTgyNkRaTjlYTmhXNFF6X3c?oc=5",
-   "source": "日テレNEWS NNN",
-   "cat": "事件",
-   "region": "岡山市",
-   "pub": "2026-12-23T19:06:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "94fe516863f09305",
-   "title": "3年間と未来を彩る集大成！それぞれの好きを詰め込んだ「卒業制作展」 岡山南高校【青春のキセキ】",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9COGd3eFdyWjhPay1hUWxCSFdUYVVZOHJ1eUhWbEFLS1dOVVFDM3NVRVpNZVlxTTM4dDgyUUUtbGJUbThjOTRIaWJxUW1VdUpP?oc=5",
-   "source": "KSBニュース",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-23T18:20:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "5dc3b92c196b3e1a",
-   "title": "購入する名目で農機具などをだまし取った疑いで逮捕された倉敷市の建設業の男性を起訴猶予処分に",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53bzhzalRCanpVRmZKZkZzaVEwVUFaUFFCVURjNjR3UzhoVlhReDhNR19teGZhb21NM002MzNLSXBlUGN2blBUMFNvYWNUZXlPcnV2ZmtEOEFfQQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "cat": "事件",
-   "region": "倉敷市",
-   "pub": "2026-12-23T18:00:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "55759b5737ce3f4f",
-   "title": "火災を乗り越え岡山市北区のスーパーが営業再開 店頭には精肉・鮮魚に加えて客からの温かい激励も【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jUnZ2NFZBend1YWM3QmtNdFptSzZLTFlhY0VQWVh5V2xlQVRUTy1vem9SOUpFVmpHekgwX3BNNVJma0R3U1JIWGdud0lCUQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "cat": "火災",
-   "region": "岡山市",
-   "pub": "2026-12-23T18:00:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "ea029a6aef625505",
-   "title": "旧遷喬尋常小学校で年越しカウントダウンイベント 岡山・真庭市（KSB瀬戸内海放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XcE9RSkpwZ3NhNFBJRFJvOF81aUUwR0M4OWg5ZWNNUy1uVjVPSzdZTVZMb0xkR01IXzZVMEtGYmtjS24tY0J5VzZzeFk4M29mUF9kMlRrSUhmcmZFODVjdExyRnptMVZqZjlGU3pzTGswSll1WGlTZmVhWjdqeWc?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "催し",
-   "region": "真庭市",
-   "pub": "2026-12-23T17:58:29+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "899c6e7ea578c20b",
-   "title": "旧遷喬尋常小学校で年越しカウントダウンイベント 岡山・真庭市",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsZUpLWGZYZGsxUFJDZVk5NzRsNG42QlJKZVZ5ZFhscHJ3RnZMdktSb1Q1cXIzNmcwb19ENVVEM3pnQzFvekk0N0RWelZlYlY0?oc=5",
-   "source": "KSBニュース",
-   "cat": "催し",
-   "region": "真庭市",
-   "pub": "2026-12-23T17:58:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "928b05206e3787c7",
-   "title": "【画像】旧遷喬尋常小学校で年越しカウントダウンイベント 岡山・真庭市",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OT2xJUUwyVFJ4SFFGS0hkMi1fOHI0ZV9La0dyeXYwRTFOY0EteFY3TmxVYWtFeERsVG1BNUQ4SF9TVkR6ekZaUjZaZV8yRk9KV1pCLUpEMnZ0S1NjdDl0anBFd0h4UVlUUTJyMW55aG1YM3U4a1VITnoyRDc?oc=5",
-   "source": "ライブドアニュース",
-   "cat": "催し",
-   "region": "真庭市",
-   "pub": "2026-12-23T17:58:00+09:00",
-   "event_date": "",
-   "chk": "ok"
   }
  ]
 }
