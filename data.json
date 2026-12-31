@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-31T19:34:31.578377+09:00",
+ "updated": "2027-01-01T03:13:43.214519+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 645,
-   "adopted": 288,
-   "new": 45
+   "raw": 681,
+   "adopted": 296,
+   "new": 56
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 719,
+   "raw": 732,
    "adopted": 60,
-   "new": 2
+   "new": 3
   },
   "Bingニュース": {
-   "ok": 22,
-   "ng": 0,
-   "raw": 57,
-   "adopted": 34,
-   "new": 18
+   "ok": 20,
+   "ng": 2,
+   "raw": 47,
+   "adopted": 26,
+   "new": 14
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -41,7 +41,7 @@
    "ng": 0,
    "raw": 100,
    "adopted": 40,
-   "new": 23
+   "new": 24
   },
   "岡山市(緊急情報)": {
    "ok": 1,
@@ -67,8 +67,8 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 0,
-   "adopted": 0,
+   "raw": 6,
+   "adopted": 6,
    "new": 0
   }
  },
@@ -378,37 +378,34 @@
   "13ef45a5b9502f0f": "2026-12-31",
   "87561fdd050160a2": "2026-12-31",
   "946498e288e2ef50": "2026-12-31",
-  "a0e84d39226831e9": "2026-12-31"
+  "a0e84d39226831e9": "2026-12-31",
+  "77d6a4fc45d01650": "2027-01-01",
+  "024c734f2c352620": "2027-01-01",
+  "0bdea2e2e6e52576": "2027-01-01",
+  "34e0c18ad0089816": "2027-01-01",
+  "538d5d4732cbebec": "2027-01-01",
+  "a40a55460aff377d": "2027-01-01",
+  "c79892df1af3ebbb": "2027-01-01",
+  "9aa43a93f9932115": "2027-01-01",
+  "d8edade63d5133bb": "2027-01-01",
+  "5b9fce370155204c": "2027-01-01",
+  "f917a029d997b5a0": "2027-01-01"
  },
  "verify_report": {
-  "time": "2026-12-31T19:34:31.578377+09:00",
-  "tried": 15,
+  "time": "2027-01-01T03:13:43.214519+09:00",
+  "tried": 16,
   "ok": 3,
-  "old": 8,
-  "ng": 4,
+  "old": 11,
+  "ng": 2,
   "reasons": {
-   "fetch:<HTTPError 403: 'Forbidden'>": 1,
-   "nodate": 2,
-   "decoder:Failed to fetch data attributes from Google News.": 1
+   "nodate": 2
   },
   "samples": [
-   {
-    "title": "2027年1月2日(土)～1月3日（日）岡山週末イベントスケジュール",
-    "source": "岡山おにさんぽ",
-    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
-    "detail": "onisanpo.com"
-   },
    {
     "title": "【事故】山陽道 山陽IC付近でで事故 和気IC〜岡山ICの様子は？「現地の様子が",
     "source": "Howl.Link",
     "reason": "nodate",
     "detail": "t.co len=258"
-   },
-   {
-    "title": "「生活保護がゴールではない」生活困窮者に年末を乗り切ってもらおうと岡山市のNPO",
-    "source": "au Webポータル",
-    "reason": "decoder:Failed to fetch data attributes from Google News.",
-    "detail": ""
    },
    {
     "title": "SUPER GT 2026年 第1戦（開幕戦）岡山 イベント情報",
@@ -420,6 +417,17 @@
   "fixed": 0
  },
  "items": [
+  {
+   "id": "6f6302dc2c5efa9e",
+   "title": "西大寺会陽事故で死去した恩人 「生きた証し残したい」 岡山の料理店生前に託された福嶋さん",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mcU5WVWxOWDgzOVlPcV9GRnF2N3d6bkFTeFlaNEpzM1lXNmo3SnIzNVdERFE0QnZiaU9qSi1DaWJGTVA3VE1xNnJzQmRueTRMdFE?oc=5",
+   "source": "山陽新聞",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2026-12-31T19:36:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
   {
    "id": "f34ae4a563e28cc8",
    "title": "【岡山大学】微生物インダストリー共創講座シンポジウム「発酵技術を基盤としたバイオ／フードテックによる産学官産業創生 ～微生物インダストリーが目指す心豊かな循環型社会～」を開催",
@@ -484,18 +492,6 @@
    "region": "県内・その他",
    "pub": "2026-12-31T02:39:31+09:00",
    "event_date": "2027-01-02",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "94a09753dca404b5",
-   "title": "【岡山】※雨注意！2026年12月31日 花火あがるイベント4つあるみたい",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1nOTdjSTZjbnpxaUtwa3hVSE5ueGRJRFM3eFFLNjVWaXl5UFo3MjVKcjZMRVpFckRjYm9kZTFWVjBVVm1VNEc5d2NB?oc=5",
-   "source": "岡山おにさんぽ",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-31T00:42:05+09:00",
-   "event_date": "2026-12-31",
    "chk": "ng",
    "chk_n": 3
   },
@@ -576,7 +572,7 @@
    "pub": "2026-12-30T17:06:29+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "4e970b1278f9c455",
@@ -960,7 +956,7 @@
    "region": "岡山市",
    "pub": "2026-12-29T15:05:20+09:00",
    "event_date": "",
-   "chk": "ng",
+   "chk": "ok",
    "chk_n": 1
   },
   {
@@ -2232,7 +2228,7 @@
    "pub": "2026-12-26T02:41:18+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "f2b689ba5000dd35",
@@ -2553,6 +2549,17 @@
    "event_date": ""
   },
   {
+   "id": "ffb80bef1890ba10",
+   "title": "【岡山大学】岡山大学ビジネスクール創立20周年記念シンポジウムを開催",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96VkJQUUxVWG5VRTV5dFhMaU81UlR4WUtadVVmb3Fxa0VNWGxDSUZqcTNpeTJFX2tIMVVURmZPcWF2Sm1DMElzZFFOR0xsdXZnSmhsejg2QQ?oc=5",
+   "source": "chihososei-journal.jp",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-25T08:46:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "f8777fab9c350b4c",
    "title": "2年連続の全国舞台「一戦必勝」目指す 津山の女子バスケチーム「KIZUNA」 25日からU―15大会",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1TDkxeENna2l6X1dMbEpCQ214UEdCRTBFUk9SUTlIS1Z1SlZUZnItQjR5SmcweTRQclMyeHM4VHUxS3NDTUNuLTRCYXY3LXlSSGo1cEZtN3p2cHl0VXpQRUd6dkRfVWVlcUdOZ1JLZzMxUVBrZjdj?oc=5",
@@ -2594,27 +2601,6 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-25T05:00:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "4307e6fde84d1410",
-   "title": "回転寿司店「すし遊館あさひ・岡山西バイパス店」で月1回開催さ ...",
-   "url": "https://okayama.keizai.biz/photoflash/7787/",
-   "source": "岡山経済新聞",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T01:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "e3bc5d9b628a100f",
-   "title": "岡山 死亡事故起きた裸祭り 有識者が伝統継承と安全確保へ提言",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nenpVbm9KMDVWWjUxajBxRUd0YjFlQ2IzWmdwTDlZa0kycXhtdUlxY0p0TnZnMWRMNTJkaXc3Qmw2OURTLWkwVmY1MVNRVXpPWUwxVDBNbG5Mb2dJU3hz?oc=5",
-   "source": "NHKニュース",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-24T21:49:00+09:00",
    "event_date": "",
    "chk": "ok"
   }
