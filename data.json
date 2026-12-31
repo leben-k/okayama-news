@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-31T07:29:57.191388+09:00",
+ "updated": "2026-12-31T11:59:32.093515+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 649,
-   "adopted": 294,
-   "new": 51
+   "raw": 640,
+   "adopted": 295,
+   "new": 43
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 742,
-   "adopted": 70,
-   "new": 3
+   "raw": 720,
+   "adopted": 63,
+   "new": 5
   },
   "Bingニュース": {
-   "ok": 15,
-   "ng": 7,
-   "raw": 40,
-   "adopted": 23,
+   "ok": 22,
+   "ng": 0,
+   "raw": 55,
+   "adopted": 34,
    "new": 17
   },
   "岡山県(緊急情報)": {
@@ -366,18 +366,22 @@
   "616fd030a428255b": "2026-12-31",
   "84507afe202d4aac": "2026-12-31",
   "cfac1f24778f13d9": "2026-12-31",
-  "d9823920834c0d0b": "2026-12-31"
+  "d9823920834c0d0b": "2026-12-31",
+  "5b05094e9845723d": "2026-12-31",
+  "7a8f38fe26e38051": "2026-12-31",
+  "f4aa657c9b9c7dc0": "2026-12-31",
+  "5f64c63c9ffd2531": "2026-12-31"
  },
  "verify_report": {
-  "time": "2026-12-31T07:29:57.191388+09:00",
-  "tried": 9,
-  "ok": 1,
-  "old": 1,
-  "ng": 7,
+  "time": "2026-12-31T11:59:32.093515+09:00",
+  "tried": 14,
+  "ok": 4,
+  "old": 4,
+  "ng": 6,
   "reasons": {
-   "decoder:Failed to fetch data attributes from Google News.": 1,
-   "fetch:<HTTPError 403: 'Forbidden'>": 2,
-   "nodate": 4
+   "decoder:Failed to fetch data attributes from Google News.": 2,
+   "fetch:<HTTPError 403: 'Forbidden'>": 1,
+   "nodate": 3
   },
   "samples": [
    {
@@ -399,33 +403,71 @@
     "detail": "www.ohk.co.jp len=77241"
    },
    {
-    "title": "【岡山市北区】杜の街グレースにくまモンくる。「くまモンのたからもの展」が2027",
-    "source": "岡山おにさんぽ",
-    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
-    "detail": "onisanpo.com"
+    "title": "制服生地の反射材で事故防止を 倉敷の大和被服が浅口・金光小に寄贈",
+    "source": "山陽新聞",
+    "reason": "decoder:Failed to fetch data attributes from Google News.",
+    "detail": ""
+   },
+   {
+    "title": "SUPER GT 2026年 第1戦（開幕戦）岡山 イベント情報",
+    "source": "GAZOO Racing",
+    "reason": "nodate",
+    "detail": "toyotagazooracing.com len=25227"
    },
    {
     "title": "回転寿司店「すし遊館あさひ・岡山西バイパス店」で月1回開催される生本マグロの解体",
     "source": "岡山経済新聞",
     "reason": "nodate",
-    "detail": "okayama.keizai.biz len=79687"
-   },
-   {
-    "title": "回転寿司店「すし遊館あさひ・岡山西バイパス店」で月1回開催される生本マグロの解体",
-    "source": "岡山経済新聞",
-    "reason": "nodate",
-    "detail": "okayama.keizai.biz len=80903"
-   },
-   {
-    "title": "回転寿司店「すし遊館あさひ・岡山西バイパス店」で月1回開催される生本マグロの解体",
-    "source": "岡山経済新聞",
-    "reason": "nodate",
-    "detail": "okayama.keizai.biz len=80777"
+    "detail": "okayama.keizai.biz len=80809"
    }
   ],
   "fixed": 0
  },
  "items": [
+  {
+   "id": "1ac9a6be7ef25cfe",
+   "title": "【岡山大学】第16回岡山大学国際同窓会総会を開催",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03SjR1dFpoeklmdVVOS2FDU3BnSXNQZ2ZubXJ5aWNEMGhnSThQdzFYUTY5dHRKd3NQd2RVa1dQV1pzZ0tldFZqVVQ0UjlETG1QS0hYQXU4SGw4YWtvekcxUTItUnJJdGN0NkZ4R1hqZXg?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-31T11:16:57+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "59fb37590830f3bf",
+   "title": "正月用の海産物を販売 恒例の「歳末真魚市」開催 岡山県備前市",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nRFlGZmMzd3hpUWtjX1dpdnlXM0N0OEFDcWhUUzFxU3Zza2JyWHlYSjRjUzdOZDNtY0MtTlQ5TkVkWGpJUFlLa0EyYlBkWk5iZXkyNnV6MDNRdw?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "催し",
+   "region": "備前市",
+   "pub": "2026-12-31T11:10:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "65327fed6d0d00f4",
+   "title": "被害説明する精神的負担を軽減 岡山県警が被害者手帳「晴れいろノート」作成 来年１月から配布",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yRlhINXVQZW94S2JnYlVMMExhaHhJa3h4cVdqNEpDSlprMDRxOE95V2lDdFRCRWdLb1RQOTh2Y0pFM1VqVkFIdDl1cGNrVjZTUjJ2UkRfaDZ2Q1J2TW10c016RVYwaE5xb0V2a25DVU5qVElEUHIyVm1EeWU0UdIBgwFBVV95cUxOUGNsWFZVX29CUFQ4Z3hLQ0tfMG5WTGJweXd3dFQyVnZSRmZVU2FlQjdhbjFWT3VhbnBIdkJCY1UyTXgtR1VnVkdXLUlFZXZ1UGk4RTVpVmpuZGNXT3hkaVlGOFF0QTMxbHAtOV9YMnBVTzF2OW03ejRxQkUwemV2WVplWQ?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2026-12-31T10:03:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "0d42646727e9a762",
+   "title": "【岡山大学】岡山大学総合技術部がCMA-Okayamaと「子ども向けワクワク実験室2026」を開催",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wTXE4RnVrZGh0Rnp2MGluNlNDM3F2UE55dm0ydDlPV1VCYWdueDBnWlctS1pwcEFQWFZSaE5Pa29pd1JlU01hUmFNMC1qYjRDMmc?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-31T09:30:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
   {
    "id": "e7885d075d99d214",
    "title": "2027年1月2日(土)～1月3日（日）岡山週末イベントスケジュール",
@@ -436,7 +478,7 @@
    "pub": "2026-12-31T02:39:31+09:00",
    "event_date": "2027-01-02",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "94a09753dca404b5",
@@ -448,7 +490,7 @@
    "pub": "2026-12-31T00:42:05+09:00",
    "event_date": "2026-12-31",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "3d65ddc765c730db",
@@ -460,7 +502,7 @@
    "pub": "2026-12-31T00:08:52+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "97fa2d9224f37770",
@@ -810,6 +852,18 @@
    "pub": "2026-12-29T19:02:00+09:00",
    "event_date": "",
    "chk": "ok"
+  },
+  {
+   "id": "c8bbd0e230295622",
+   "title": "制服生地の反射材で事故防止を 倉敷の大和被服が浅口・金光小に寄贈",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6LUUxMl9fWklicndHaUhWTUxLRDVsRE5oekszNUdVVFRLemliaElMNk02MG1ZS3FQMWRBYTl1WmdITTkzWXZiYVNGdGxZb3M4MTJJRXJNQVhJM1U?oc=5",
+   "source": "山陽新聞",
+   "cat": "事故",
+   "region": "倉敷市",
+   "pub": "2026-12-29T18:38:48+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
   },
   {
    "id": "45ba777c2327a107",
@@ -2128,6 +2182,18 @@
    "chk_n": 3
   },
   {
+   "id": "3270ab755a005b20",
+   "title": "SUPER GT 2026年 第1戦（開幕戦）岡山 イベント情報",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZcUV3VmROTjljSkZUYlZpR3AxUzlzVHU1R1hyNEw1U2d2Nm1GRkotN1BDQWp5bUNlRWUxUndwRHZMN0syWDdueTI4TUx2YXlERXdkdmI5RkkxWGU1RUFLQ0ZzdzllQ3FMMXhYX2Qwcw?oc=5",
+   "source": "GAZOO Racing",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-26T02:41:18+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
+  },
+  {
    "id": "f2b689ba5000dd35",
    "title": "岡山県総社市長が「総くんで~す!」...保護シャム猫と2ショット生放送出演直前の貴重映像公開",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56XzBfeS1Lb052bmNoUkxjOXdwZENMM3pWUUMyQ1lyUXp1UmF6TnI5MlBrMVhkaUR4VXF1ZllMMTB5Y2VWSmdPU3JCMnhMblNmQ1N6UzF5dzE?oc=5",
@@ -2292,7 +2358,7 @@
    "pub": "2026-12-25T17:00:00+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "2dbe0e9448b61373",
@@ -2820,123 +2886,6 @@
    "region": "岡山市",
    "pub": "2026-12-24T12:00:02+09:00",
    "event_date": "2027-02-07",
-   "chk": "ok"
-  },
-  {
-   "id": "6d7b3698ce327ecf",
-   "title": "岡山、倉敷などで震度１",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85ajZFTkY5NGNsRE43aVVSRmN3bWN4azZDNGZNbHZGS2JYN0tSdUVhbFhmMzJuZ1hTUFBKRU02UHlwYjE0TDNGV0EyVTdzUk9lbG9HcHFPZEFZY0xNcFU2Vm00RF9TQlVq?oc=5",
-   "source": "山陽新聞",
-   "cat": "災害",
-   "region": "倉敷市",
-   "pub": "2026-12-24T11:35:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "ab8e45f931926c8b",
-   "title": "「市長もそうくんじゃけん」岡山県総社市長が保護した捨て猫「そうくん」、その爆睡する様子を映した動画が今一番熱いカップルみたい",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBRZEhJYWxEbE13ZG1aYXZhSkZyT0p3VHZkTWswSmFLbUVGRzNkdFk5ZENONU5neU9UUXk2bWdkRmVrRXVDWkE?oc=5",
-   "source": "Togetter",
-   "cat": "事件",
-   "region": "総社市",
-   "pub": "2026-12-24T11:16:10+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "98cba162e3527002",
-   "title": "岡山市の20代職員を停職6か月の懲戒処分、盗撮未遂容疑で現行犯 ...",
-   "url": "https://news.yahoo.co.jp/articles/47c409b81d3241463a467b82c85c8317e8f3570e",
-   "source": "Yahoo!ニュース",
-   "cat": "事件",
-   "region": "岡山市",
-   "pub": "2026-12-24T11:05:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "b0a5d7838129344d",
-   "title": "広島県、山口県、愛媛県で最大震度2の地震 岡山県・香川県で震度1を観測",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UaXhkYUNwMmx6bFZhZXM4Q29RT0FfU01Ub2Q1d2ROQVNGU0Vib0RjeUw1QVhhWloxRlRxdjVnSFlaZE5wQXlIUkFTV1J3VFNJMUo1VXYwZFlQUHo0N0podlNuaHNhdlZFR0ltQTVnVlFHOG5E0gF0QVVfeXFMTlRpeGRhQ3AybHpsVmFlczhDb1FPQV9TTVRvZDV3ZE5BU0ZTRWJvRGN5TDVBWGFaWjFGVHF2NWdIWVpkTnBBeUhSQVNXUndUU0kxSjVVdjBkWVBQejQ3Smh2U25oc2F2VkVHSW1BNWdWUUc4bkQ?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-24T11:02:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "9e9df26d0ba7c008",
-   "title": "全国障害者技能競技大会（アビリンピック）について",
-   "url": "https://www.pref.okayama.lg.jp/page/886529.html",
-   "source": "岡山県(新着情報)",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-24T10:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "57d75547ff008fc0",
-   "title": "岡山高島屋で農業×福祉「農福マルシェ」 思いを込めた農作物や ...",
-   "url": "https://news.yahoo.co.jp/articles/d50393c4a63814a151bb6f30ab0867f6832995f3",
-   "source": "Yahoo!ニュース",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-24T09:39:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "38257d9f7df311f1",
-   "title": "岡山後楽園可搬消防ポンプ更新等自主防災組織強化業務に係る技術提案について",
-   "url": "https://www.pref.okayama.lg.jp/page/1072800.html",
-   "source": "岡山県(新着情報)",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-24T09:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "6ecff26779b016e2",
-   "title": "特別講演会 2027年1月",
-   "url": "https://www.city.okayama.jp/orientmuseum/0000087845.html",
-   "source": "岡山市(観光・イベント)",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2026-12-24T08:50:11+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "a951df24d51bcd1b",
-   "title": "2027年1月の岡山県内イベント情報＆おでかけガイド",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrNllYQUV4bzV6RVlkWW4wSWd5dTMxalU4bmtIY3dmYmJHeUphNTFjUlpDVThvbDN0WGRmbnRkX3d1eWg3d3MtYjFTQkhQelZrTk9xd1loZDdtZw?oc=5",
-   "source": "中国新聞デジタル",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-24T08:49:36+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "c93f6a74dd426f32",
-   "title": "真庭旧9町村の魅力アートに 廣山さん制作、ギフトボックス展示",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RX3Z2X2gzM2w1WjFBbWdCR20zeUtHMURfekt5SnFublRLVlVqRVMxRXhLTEhGV216ZVBrUV9XeTJ0UDRmOFh3RXk0QWNYay1zLTU1emZlOGt1SDlKZmJhdlhhaVhVUW5rMGFGSTNtSUdTVWViRnhn?oc=5",
-   "source": "Excite エキサイト",
-   "cat": "催し",
-   "region": "真庭市",
-   "pub": "2026-12-24T08:20:00+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "c7ec8eec312eed6f",
-   "title": "成人式にも同行？市長×ネコちゃんコンビ早くも“ご当地コラボ”進行中!? 地元パン屋での商品化のアイデアも…保護ネコから一躍スターに！総社市の片岡市長が生中継で明かす",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LZFJoVU1LU1Q0RHl1RzYxQ295S3R2aXRTR0VXT0dHQW9rb2ZOdjlVMkplblVBVk1rS2pRdTNSc29wU3ctRnhuTlNjdFlwbGhOMUh2QmlUV3ZuRTMtcTAxbTNNNS0yczlzdlh4Z3Rn?oc=5",
-   "source": "au Webポータル",
-   "cat": "事件",
-   "region": "総社市",
-   "pub": "2026-12-24T07:30:00+09:00",
-   "event_date": "",
    "chk": "ok"
   }
  ]
