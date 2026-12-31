@@ -1,26 +1,26 @@
 {
- "updated": "2027-01-01T03:13:43.214519+09:00",
+ "updated": "2027-01-01T08:45:28.212670+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
    "raw": 681,
    "adopted": 296,
-   "new": 56
+   "new": 61
   },
   "Googleニュース(媒体別)": {
-   "ok": 16,
-   "ng": 0,
-   "raw": 732,
-   "adopted": 60,
-   "new": 3
+   "ok": 15,
+   "ng": 1,
+   "raw": 699,
+   "adopted": 51,
+   "new": 2
   },
   "Bingニュース": {
-   "ok": 20,
-   "ng": 2,
-   "raw": 47,
-   "adopted": 26,
-   "new": 14
+   "ok": 19,
+   "ng": 3,
+   "raw": 51,
+   "adopted": 28,
+   "new": 18
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -67,9 +67,9 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 6,
-   "adopted": 6,
-   "new": 0
+   "raw": 7,
+   "adopted": 7,
+   "new": 1
   }
  },
  "stale_ids": {
@@ -389,16 +389,29 @@
   "9aa43a93f9932115": "2027-01-01",
   "d8edade63d5133bb": "2027-01-01",
   "5b9fce370155204c": "2027-01-01",
-  "f917a029d997b5a0": "2027-01-01"
+  "f917a029d997b5a0": "2027-01-01",
+  "fb2e88737bd22163": "2027-01-01",
+  "59d1eedc3aed89b1": "2027-01-01",
+  "68297c6199b498eb": "2027-01-01",
+  "1aea0f242c9a95dd": "2027-01-01",
+  "b3a3217212986eb6": "2027-01-01",
+  "f253b7874e3d0ee0": "2027-01-01",
+  "d73ec15fd1a778f6": "2027-01-01",
+  "0bad1890938a6424": "2027-01-01",
+  "7c2c954087aa5728": "2027-01-01",
+  "525258331a2722aa": "2027-01-01",
+  "eab881a8dafbe7db": "2027-01-01",
+  "c8dbac03e8705fde": "2027-01-01",
+  "73825d6bb337c4ae": "2027-01-01"
  },
  "verify_report": {
-  "time": "2027-01-01T03:13:43.214519+09:00",
-  "tried": 16,
-  "ok": 3,
-  "old": 11,
-  "ng": 2,
+  "time": "2027-01-01T08:45:28.212670+09:00",
+  "tried": 15,
+  "ok": 1,
+  "old": 13,
+  "ng": 1,
   "reasons": {
-   "nodate": 2
+   "nodate": 1
   },
   "samples": [
    {
@@ -406,17 +419,21 @@
     "source": "Howl.Link",
     "reason": "nodate",
     "detail": "t.co len=258"
-   },
-   {
-    "title": "SUPER GT 2026年 第1戦（開幕戦）岡山 イベント情報",
-    "source": "GAZOO Racing",
-    "reason": "nodate",
-    "detail": "toyotagazooracing.com len=25227"
    }
   ],
   "fixed": 0
  },
  "items": [
+  {
+   "id": "ad0078bc3569c57a",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（その他注意報）「【岡山県雷注意報】北部では、落雷に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2027-01-01T04:11:20+09:00",
+   "event_date": ""
+  },
   {
    "id": "6f6302dc2c5efa9e",
    "title": "西大寺会陽事故で死去した恩人 「生きた証し残したい」 岡山の料理店生前に託された福嶋さん",
@@ -572,7 +589,7 @@
    "pub": "2026-12-30T17:06:29+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "4e970b1278f9c455",
@@ -1150,6 +1167,17 @@
    "title": "【速報】津山市北園町で建物火災 消火活動中 3人がやけどか【岡山】",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03bWRhcEU4ci0yRUpJVGxEUTBySG9HX1h3cjAwZDNCem5Jc1dtNURVbExtRjRveElrM2RHdlFmczRqekRIanJ2Z1R2eUVQODlpWjRWd2NndzlNSWIwRmp4VnlVdHo?oc=5",
    "source": "TBS NEWS DIG",
+   "cat": "火災",
+   "region": "津山市",
+   "pub": "2026-12-29T09:14:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "e5f85edee07f3cf9",
+   "title": "【速報】津山市北園町で建物火災 消火活動中 3人がやけどか【岡山】 (2026年12月29日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzSWZXVU01VE5za1d6NVA0VjNiRzdiUDlnNmduZVRfZ05IOWdLN3h3czlaaWdPajFCNHh6bl9KRUIwYUM3ZlZBRTF3WGE4OFVYSi1YdFRJbGF0V0l3UUE?oc=5",
+   "source": "ライブドアニュース",
    "cat": "火災",
    "region": "津山市",
    "pub": "2026-12-29T09:14:00+09:00",
@@ -2556,51 +2584,6 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-25T08:46:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "f8777fab9c350b4c",
-   "title": "2年連続の全国舞台「一戦必勝」目指す 津山の女子バスケチーム「KIZUNA」 25日からU―15大会",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1TDkxeENna2l6X1dMbEpCQ214UEdCRTBFUk9SUTlIS1Z1SlZUZnItQjR5SmcweTRQclMyeHM4VHUxS3NDTUNuLTRCYXY3LXlSSGo1cEZtN3p2cHl0VXpQRUd6dkRfVWVlcUdOZ1JLZzMxUVBrZjdj?oc=5",
-   "source": "Excite エキサイト",
-   "cat": "催し",
-   "region": "津山市",
-   "pub": "2026-12-25T07:21:00+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "44d5d76af4d311be",
-   "title": "裸祭り「西大寺会陽」 争奪戦に代わり「巡行」実施へ 岡山",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1haHd0Z2JpV1FXeFF1MUd3Q0pUeWJIeVE1ZDJxSXJrUFRYQ2RGRGdVVW1YMWRjQVA2bHVyV2UyZnBRV2VwYV9LeWFma3hTTzV6dkpKZXBUZXh3Q2tlRlR3?oc=5",
-   "source": "NHKニュース",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T06:34:17+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "4246bbcf90ef351e",
-   "title": "犠牲者追悼の「巡行」開催へ ２月２０日の西大寺会陽 実行委が計画",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fMXhrZGNLV3J2cDZzTG5FV2FiWC1tZWN1VkdVcnBERi1aNVRYcEVqQXJqUHBRdWcySmN6MXR5MW95VlZKY3RrTllycUpKZmRNMXpWVUkzaHJ3c3hfVmx0TF8zMnI5cVhZaWtqZWVIeU1RNFIxWV96MnJDemRyQQ?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T05:00:00+09:00",
-   "event_date": "2027-02-20",
-   "chk": "ok"
-  },
-  {
-   "id": "11fd70b6680aa504",
-   "title": "犠牲者追悼の「巡行」開催へ 来年２月の西大寺会陽 実行委が計画",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02N25ISXNOMXlXNXJodUlTZ1JxNnBzR2QwM09ZdHQxdHRQYk1jS01PVElBZmJwZFJ0QVNWMUU4QjRlMEFhSUJicWV6bTh4NXV3bGc?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T05:00:00+09:00",
    "event_date": "",
    "chk": "ok"
   }
