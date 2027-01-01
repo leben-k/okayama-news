@@ -1,26 +1,26 @@
 {
- "updated": "2027-01-01T08:45:28.212670+09:00",
+ "updated": "2027-01-01T13:08:02.315744+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 681,
-   "adopted": 296,
-   "new": 61
+   "raw": 673,
+   "adopted": 312,
+   "new": 78
   },
   "Googleニュース(媒体別)": {
-   "ok": 15,
-   "ng": 1,
-   "raw": 699,
-   "adopted": 51,
-   "new": 2
+   "ok": 16,
+   "ng": 0,
+   "raw": 724,
+   "adopted": 61,
+   "new": 9
   },
   "Bingニュース": {
-   "ok": 19,
-   "ng": 3,
-   "raw": 51,
-   "adopted": 28,
-   "new": 18
+   "ok": 22,
+   "ng": 0,
+   "raw": 53,
+   "adopted": 33,
+   "new": 21
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -67,9 +67,9 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 7,
-   "adopted": 7,
-   "new": 1
+   "raw": 11,
+   "adopted": 11,
+   "new": 0
   }
  },
  "stale_ids": {
@@ -402,28 +402,131 @@
   "525258331a2722aa": "2027-01-01",
   "eab881a8dafbe7db": "2027-01-01",
   "c8dbac03e8705fde": "2027-01-01",
-  "73825d6bb337c4ae": "2027-01-01"
+  "73825d6bb337c4ae": "2027-01-01",
+  "7ca0b2be23469c70": "2027-01-01",
+  "509efba5b483806b": "2027-01-01",
+  "427df32895ab41c6": "2027-01-01",
+  "30f480eb5758ac3d": "2027-01-01",
+  "3a15fb2ab02fd2f4": "2027-01-01",
+  "3f5ffdde7c1dbd2e": "2027-01-01",
+  "efcf3ec9946c1041": "2027-01-01",
+  "3c4bc419937c6403": "2027-01-01",
+  "36d7539570b4b826": "2027-01-01",
+  "53a6812865e89716": "2027-01-01",
+  "e38a80e30ff10fae": "2027-01-01",
+  "580eca73b7d234d9": "2027-01-01",
+  "43be775e91f637b0": "2027-01-01",
+  "77d7be11839e2f80": "2027-01-01",
+  "d6e5a8d287490d65": "2027-01-01"
  },
  "verify_report": {
-  "time": "2027-01-01T08:45:28.212670+09:00",
-  "tried": 15,
-  "ok": 1,
-  "old": 13,
+  "time": "2027-01-01T13:08:02.315744+09:00",
+  "tried": 26,
+  "ok": 10,
+  "old": 15,
   "ng": 1,
   "reasons": {
-   "nodate": 1
+   "fetch:<HTTPError 403: 'Forbidden'>": 1
   },
   "samples": [
    {
-    "title": "【事故】山陽道 山陽IC付近でで事故 和気IC〜岡山ICの様子は？「現地の様子が",
-    "source": "Howl.Link",
-    "reason": "nodate",
-    "detail": "t.co len=258"
+    "title": "有害鳥獣の生態や対策学ぼう 赤磐で1月31日にセミナー",
+    "source": "Excite エキサイト",
+    "reason": "fetch:<HTTPError 403: 'Forbidden'>",
+    "detail": "www.excite.co.jp"
    }
   ],
   "fixed": 0
  },
  "items": [
+  {
+   "id": "fef82a6b763b9d98",
+   "title": "【岡山大学】2026年度「プロジェクトマネジメント基礎研修」第3回（Day3）開催～リスク・課題管理の実践を通じて、プロジェクト推進力の向上を図る～",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xQTA5cWRkSE12RVhIQUpWMS1MajdBQU5EaG5USnpnTDBiUmd0cWcybFlCWFhxWm1mMHJkcEQ1ZnZMb3hQaG5Ed2xLbEtBRXR0Z0E?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2027-01-01T12:12:57+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "aec95d2a68948dd9",
+   "title": "岡山・北区で酒気帯び運転をして事故を起こした疑い 無職の男（20）逮捕 (2027年1月1日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZMDhPVkFJcUxGOWExU3ZVTjdFTTNBWWRwR2x6ZTRHaFBvWnNUMUFNeTVvYVoyb0JCV3VXbk4wVmU2eVcyc3lNdHBUWGhNRXYxeUpweVhHeXcwY3AyZVE?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2027-01-01T12:02:24+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "d8c60bc2ef45d454",
+   "title": "岡山・北区で酒気帯び運転をして事故を起こした疑い 無職の男（20）逮捕（KSB瀬戸内海放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nS253SUgyRTd5SzRHSFd1bmh1cDNCVFY2UnRYLTNYY1Q3YnJlcjVrOVVFOTNIaHk4ZVFTcGxqamo0d1dLRTVxZDdZZTVSUHJvMk9tdmlkVVNKcjFWWnEyRHNTZmpFcU9SYVo4WG95X1BHUmN1NlNFbGNtbV8wZlk?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2027-01-01T10:53:24+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "558b9df320a2aa2b",
+   "title": "岡山・北区で酒気帯び運転をして事故を起こした疑い 無職の男（20）逮捕",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yaVpVeFYzNW9mcjhsLXlOenR3WENaNEsyOGY3Q3AzS1JTX1RGRGozT0dEaXFUQklsU05yU3B2YXAwQWowSmFVQUdvM3RESkVCdFQ1Z05iMDBIb1hYNjYyd3Ytc1ZCRHNDZzNMcEVB?oc=5",
+   "source": "au Webポータル",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2027-01-01T10:53:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "f5923ddb592aa751",
+   "title": "未明に酒気帯び運転で別の車と衝突した疑い 無職の男（20）を逮捕 衝突された車の女子大学生2人がけが【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zSk1hNGJOLTNvRmItQjNpLWNDQnBhaFo4NUU5S2pGZUw0QURRM0gtOWVseVRWbVVhNGh0LTBaN2R5ZjQzWEZ2ajFYdVJJRXUzejNDeEo0ckhrNjBPd1N1YjB3VHAwcmJaaGFsSmt3?oc=5",
+   "source": "au Webポータル",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2027-01-01T09:45:09+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "fca8c0a7e3f1de13",
+   "title": "元日未明に酒気帯び運転で別の車と衝突した疑い 無職の男（20）を逮捕 衝突された車の女子大学生2人がけが【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEaHdkY0czbUtYS3g5QjJiczFHczV4bWNnUnZjUFlZQ3JaYXBKVlpJMmZneTBQVWQtWXZBQ2JiVXVpU3NnbURweVh6RUp5ZVotMDk2VWdjZzlSWnRHVjhrOEZpQ2hJWWhVN3pJQ2JiNi04R215cE9FNHBfeG9kX28?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2027-01-01T09:38:12+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "0391719cc0063c2b",
+   "title": "新年祝う大輪の花火 真庭・春日神社一帯",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15WHlLLXhjQlZSWEVIbllmVmE5N1ZESWRLZ1dIX2pSdjM2RGk0bEo5YzJmaUU4Mi04RTZ0emxzVV8tam9PSEFLRDZTUWZTczdOWHc?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "真庭市",
+   "pub": "2027-01-01T09:09:33+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "700a20b6a1ce519e",
+   "title": "新年彩る１０８０発 美作・湯郷温泉街でニューイヤー花火",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iVnZaak5JVjY4NnRFSEtfbTVLaGprTFdGQ2xtRkw3WkhFWHVIeEJVNG42VnY3ME5qOVdad2J5WXFFT29keVFQemZVY0JFQUJhNkE?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "美作市",
+   "pub": "2027-01-01T09:09:33+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
   {
    "id": "ad0078bc3569c57a",
    "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（その他注意報）「【岡山県雷注意報】北部では、落雷に注意してください。」",
@@ -432,6 +535,16 @@
    "cat": "災害",
    "region": "県内・その他",
    "pub": "2027-01-01T04:11:20+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "a914017750c4a385",
+   "title": "岡山・北区で酒気帯び運転をして事故を起こした疑い 無職の男（20 ...",
+   "url": "https://news.infoseek.co.jp/article/ksb_17170442/",
+   "source": "Infoseekニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2027-01-01T01:00:00+09:00",
    "event_date": ""
   },
   {
@@ -475,6 +588,17 @@
    "cat": "催し",
    "region": "備前市",
    "pub": "2026-12-31T11:10:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "e0d55c9a5473d022",
+   "title": "【岡山大学】高等先鋭研究院 文明動態学研究所 第63回RIDCマンスリー研究セミナー「中央アジア・ソグディアナの美術と宗教-クルドル・テパ寺院の発掘調査成果から-」〔1/13,水 オンライン開催〕",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uYS1WaXI1cUV1bmlrZjV3TlZvOGlHanNlVVFMdnFycHhfZ2I3REI5Q0VxRGJlZl9JTjJDOGF3ZG1jeDRfamlTY2NQSjY4QTBGRGc?oc=5",
+   "source": "山陽新聞",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-31T10:33:07+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -543,6 +667,17 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-30T21:02:46+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "ffeebfce6346b608",
+   "title": "【岡山大学】「光創ネクサス」第9回ミーティングを開催～サンゴ研究と韓国研究交流から広がる異分野・国際連携",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tRVJVb1Iya0NfQ3RzT2xHMTVzdE1KVlFPRDVFbE5Oa1I2anFueVdlUS1CcU4xSE5jLUptQ25xTHQxbTRveHQ0LWt1dUdfTHdJTERzREFQVQ?oc=5",
+   "source": "Glocal Mission Times",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-30T20:58:56+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -1654,6 +1789,18 @@
    "chk": "ok"
   },
   {
+   "id": "ae16fbb0158a9dd5",
+   "title": "有害鳥獣の生態や対策学ぼう 赤磐で1月31日にセミナー",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MbFdRVHk0WkNzSzhqSnBBTmh6QjNTN3VLVjlaaDJOOVNDTmNld1FseHlCZDRqNGl5Sjh6d1RsenlQSlJ4cjZrU1dJYzhLTlIzX1QwRzBQSjZiTmNmbVJMWjJiLTRIQV9QUldSNkl4cURwLTVIVnc?oc=5",
+   "source": "Excite エキサイト",
+   "cat": "催し",
+   "region": "赤磐市",
+   "pub": "2026-12-27T14:10:00+09:00",
+   "event_date": "2027-01-31",
+   "chk": "ng",
+   "chk_n": 1
+  },
+  {
    "id": "065b6321f069d431",
    "title": "岡山市中心部で今季初「冬日」 各地で最低記録、スリップが原因とみられる事故相次ぐ（山陽新聞デジタル）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwMWpMRjNqM0RuZmt2MDFWbG5DR2FTYlg2amFqa2JEb1F1bHcxWVJtYUY3YVN3c184al9BYUotTldKdUZNWTR0UnJLcVZLUjFOXzcyazR2NDVYeWdPSzNrNTZMVGJRMWoyRW02WlV0SXlpU3pnR0ZTZlNzRjBrNDQ?oc=5",
@@ -2513,79 +2660,6 @@
    "event_date": "",
    "chk": "ng",
    "chk_n": 3
-  },
-  {
-   "id": "8d3e6ee5cf654363",
-   "title": "【岡山大学】岡山大学名誉教授および名誉技監との懇談会を開催",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlLU4xQldLWG9ycjhCZWQyN2s5RWh3dXJyWnZVTUNfQ09qOGVDYkFMNHNPTWxXSVlPSkk4c2FYdVdNVDlRTllqTzY5dzFuY2lKdFE?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T11:20:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "8af752f21158ebe8",
-   "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】南部では、強風に注意してください。岡山県では、高波に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-25T10:58:18+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "3119bbabba31a6fb",
-   "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】南部では、強風に注意してください。岡山県では、高波に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-25T10:58:18+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "205edab61edc1554",
-   "title": "岡山の夏を彩る「うらじゃ」２０２７年は、８月２１日（土）２２日（日）に開催決定【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12c25rc203RHhsN1YtdUprU0NGMFpzMUZuRzlPaHAwMWwzZXB0WU9abWNKZ3kyVXlRcVNaRVhUUWVLSGtHS3dSQTNJVV82eWlRY1l3U3ZfajlkMS04?oc=5",
-   "source": "OHK岡山放送",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T10:41:04+09:00",
-   "event_date": "2027-08-21",
-   "chk": "ok"
-  },
-  {
-   "id": "066c0e8a9dc19085",
-   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（波浪）「【岡山県波浪警報・注意報】南部では、高波に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-25T10:10:26+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "2c76af96841fbfc4",
-   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（暴風）「【岡山県暴風（雪）警報・注意報】南部では、強風に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-25T10:10:26+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "ffb80bef1890ba10",
-   "title": "【岡山大学】岡山大学ビジネスクール創立20周年記念シンポジウムを開催",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96VkJQUUxVWG5VRTV5dFhMaU81UlR4WUtadVVmb3Fxa0VNWGxDSUZqcTNpeTJFX2tIMVVURmZPcWF2Sm1DMElzZFFOR0xsdXZnSmhsejg2QQ?oc=5",
-   "source": "chihososei-journal.jp",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T08:46:00+09:00",
-   "event_date": "",
-   "chk": "ok"
   }
  ]
 }
