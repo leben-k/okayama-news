@@ -1,19 +1,19 @@
 {
- "updated": "2027-01-01T13:08:02.315744+09:00",
+ "updated": "2027-01-01T21:47:25.200315+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 673,
-   "adopted": 312,
-   "new": 78
+   "raw": 677,
+   "adopted": 328,
+   "new": 90
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 724,
-   "adopted": 61,
-   "new": 9
+   "raw": 713,
+   "adopted": 59,
+   "new": 6
   },
   "Bingニュース": {
    "ok": 22,
@@ -67,9 +67,9 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 11,
-   "adopted": 11,
-   "new": 0
+   "raw": 13,
+   "adopted": 13,
+   "new": 6
   }
  },
  "stale_ids": {
@@ -417,18 +417,53 @@
   "580eca73b7d234d9": "2027-01-01",
   "43be775e91f637b0": "2027-01-01",
   "77d7be11839e2f80": "2027-01-01",
-  "d6e5a8d287490d65": "2027-01-01"
+  "d6e5a8d287490d65": "2027-01-01",
+  "6790096bfbdb81c8": "2027-01-01",
+  "d8691a78b987aee2": "2027-01-01",
+  "b01f90f027695218": "2027-01-01",
+  "db4ad02c53314136": "2027-01-01",
+  "ee8be4808e71ef4f": "2027-01-01",
+  "220ffe2003bd9d7e": "2027-01-01",
+  "af29ef17582fa317": "2027-01-01",
+  "f7a481b0c47c11aa": "2027-01-01",
+  "4dcf8f709d9618fd": "2027-01-01",
+  "b6f982b1f4ed3973": "2027-01-01",
+  "d78f1f4da1e6d08f": "2027-01-01",
+  "1a7c02ebddb8399d": "2027-01-01",
+  "c5930ac03b257e13": "2027-01-01",
+  "963ccc3240ab3e31": "2027-01-01",
+  "d67b77ea34abda04": "2027-01-01",
+  "b7ae8d719926ff79": "2027-01-01",
+  "10bb81528be3bfe3": "2027-01-01",
+  "806e9faedb9c9a0d": "2027-01-01",
+  "2b6c5177cf85db5a": "2027-01-01",
+  "9f4288d5ff8b26be": "2027-01-01",
+  "8143040f62f21023": "2027-01-01",
+  "efe7c483088f40cb": "2027-01-01",
+  "03e57eb2df303756": "2027-01-01",
+  "5dd34fd2202aa3b7": "2027-01-01",
+  "af3bd914352aed87": "2027-01-01",
+  "25ff2e3e7cfc944e": "2027-01-01",
+  "3aede4602242c935": "2027-01-01",
+  "32dba02d88b63bd6": "2027-01-01"
  },
  "verify_report": {
-  "time": "2027-01-01T13:08:02.315744+09:00",
-  "tried": 26,
-  "ok": 10,
-  "old": 15,
-  "ng": 1,
+  "time": "2027-01-01T21:47:25.200315+09:00",
+  "tried": 39,
+  "ok": 9,
+  "old": 28,
+  "ng": 2,
   "reasons": {
+   "decoder:Failed to fetch data attributes from Google News.": 1,
    "fetch:<HTTPError 403: 'Forbidden'>": 1
   },
   "samples": [
+   {
+    "title": "酒気帯び運転の男逮捕 容疑で岡山西署 (山陽新聞デジタル)",
+    "source": "Yahoo!ニュース",
+    "reason": "decoder:Failed to fetch data attributes from Google News.",
+    "detail": ""
+   },
    {
     "title": "有害鳥獣の生態や対策学ぼう 赤磐で1月31日にセミナー",
     "source": "Excite エキサイト",
@@ -439,6 +474,155 @@
   "fixed": 0
  },
  "items": [
+  {
+   "id": "889eb20e9285bf5d",
+   "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】北部では、大雪や落雷、なだれ、電線等への着雪に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2027-01-01T17:46:55+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "4b9107ecd5511adf",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】北部では、大雪や落雷、なだれ、電線等への着雪に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2027-01-01T17:46:55+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "4706fa94d6be7310",
+   "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】南部では、強風に注意してください。北部では、大雪や落雷、なだれ、電線等への着雪に注意してください。岡山県では、高波に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2027-01-01T16:58:37+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "d8d4d20c420854a4",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】南部では、強風に注意してください。北部では、大雪や落雷、なだれ、電線等への着雪に注意してください。岡山県では、高波に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2027-01-01T16:58:37+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "4455f3cff14eb202",
+   "title": "酒に酔って運転したか 自称会社員の男を逮捕 当て逃げ事件への関与もほのめかす 倉敷市 (2027年1月1日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKbmNXald2ZnBONGM2WVFLNFkxWlppaTdDWWRGR2J3ejNBcE5zSXBRNWZLLU5wSWJBRmVpWW9wS05yQUNHbGNjV1Y1UDRXWmt3Zkx0cUxlVURsWE1sdkE?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "事件",
+   "region": "倉敷市",
+   "pub": "2027-01-01T16:52:23+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "b4eee04001bc7189",
+   "title": "城下町のお正月を楽しむ 烏城初夢まつり 岡山",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FZjRuTVVBYjhhWGh6aGRycXIycjUyY2EyV0c0RHNYcXdITlluTXp1Z3dzTkkyOUlGaE1MWTNPbW9mNVFHZ0xieWdIaUttUmZTVmhIeUE0YkZEUzJDVGVDeGdaMlFvYlNWeXRvbzloSnTSAXZBVV95cUxOaFpfWkI2TE5XWUhKN3FMYmpPUVZFMjZrMGNhbkFwa29PWDBXT245RUNuT1BTdzE5RW5pMnZ4V0dkLVFMd1U2VVFxVGRYMkxKMWFWYkw3NndTbFF6T3JESkFvbFE0dVk5b3E2VWRtUkJzNzFVVldn?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2027-01-01T16:51:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "9c60755e7c28a4e8",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（暴風）「【岡山県暴風（雪）警報・注意報】南部では、強風に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2027-01-01T16:33:38+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "1de147a5c6f0d34d",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（その他注意報）「【岡山県雷・なだれ・着雪注意報】北部では、落雷やなだれ、電線等への着雪に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2027-01-01T16:33:38+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "5571e0f264b7a916",
+   "title": "酒に酔って運転したか 自称会社員の男を逮捕 当て逃げ事件への関与もほのめかす 倉敷市（KSB瀬戸内海放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HRGRybkVQdGRRV093T1hxbE5aTFlyVGhCRHBiNTZBaTNxUlJfY0RLUTlta1BnMU5uVWRQbDA2UWZKN1kteXV5MUdXbllmQVlqSHdwNWM4VW1PeUhzS2JtMjhnYlpPNENjUjhoRk5SM3RJNEFIYkoyN1ZzRjBEYzA?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事件",
+   "region": "倉敷市",
+   "pub": "2027-01-01T15:40:23+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "4ab00cd1ee4f2910",
+   "title": "酒に酔って運転したか 自称会社員の男を逮捕 当て逃げ事件への関与もほのめかす 倉敷市",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hdnRiNkFjZzQ2X0hTc1Q3cUU2ajYyZTZIZnhia2RXN2d5VUpNUEVCZmxjbk5ZaVhyYjVINHFieTB4X0hRWURhVjNQeEpqRWFZeHN1d1FjWW1SV20wUWJvWEI3encyaE9hdUw0YnFJWHTSAXZBVV95cUxPNFVndjZOaE80N0t1UC1aeFFVYThpbE96MVc5M3pjQ0YwSG4xelVLb2F3b2x4STdrR3JRVVJSX0czY3I1b0VZbUJ3WnUxWDlzUXdkd1Frd0hyY09lSUNKMld2dEozdVZVSzYzazdPX1k4alpPXzJB?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "事件",
+   "region": "倉敷市",
+   "pub": "2027-01-01T15:40:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "d39fea792f1ad5b7",
+   "title": "酒気帯び運転の男逮捕 容疑で岡山西署 (山陽新聞デジタル)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHVuaFZZVUJ6QkRMeHUzcW5XWlhDYm9tS2p4Skc1NzVyRlVEX0xGR0lnenowTjkwTUtfX18wbkttWGwxVmlCamp5SUpFTVVuNmdvalVvZ3FubXN2eXluVVJDX1BEVHhMYjBVcGY4d0tTQkhtdUNHSGQ5dS1HVWxHbG9jdEFwUzAwdmlpcV93?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2027-01-01T14:20:18+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
+  },
+  {
+   "id": "90e9c306d7407282",
+   "title": "酒気帯び運転の男逮捕 容疑で岡山西署",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iTmVwWVJRSmNiS1h6VVlQeXlhY0FkUllIckc4VXFZVV9KOEhUYjJJSFlqRUw2MjV3ZVhZUVZlNy0zNW1XempqNy05Rm1SNVVENEE?oc=5",
+   "source": "山陽新聞",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2027-01-01T13:48:11+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "d9077772ca922978",
+   "title": "「交通事故を起こし、酒を飲んでいたので逃げた」元日の早朝 酒酔い運転の容疑で自称・会社員の男（42）を逮捕 前部が壊れたまま走る軽乗用車←警察が運転していた男を職務質問【岡山】（RSK山陽放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qQ3I1R19hdldYeTBKS0cyTC02Q2pNcGFZcmloZ0h5MEZ5Zi1ibjFCbTlybWkyS3pLc3NnOW5RMUkxYzB4b3ctLTlMOWhxX3NRdGFSYWx0N2JWZ1c1QzhZbnRYWm5VcFo2Z09jZ3FjeHFsODJSaWJJQTREQ25VYTg?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2027-01-01T13:40:27+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "193c2b4a4656ce5d",
+   "title": "元日の早朝 酒酔い運転の容疑で自称・会社員の男（42）を逮捕 前部が壊れたまま走る軽乗用車←警察が運転していた男を職務質問【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kNTBGeXJDV1VOZ29PSUR4TWNINjJVeW9WbW9UeGllcTdveWFNN3ZBUU15UThTMXo3TkZZbGlkUFQxWGpfVk5Rc19FNWxfMGdSM2hFUHhKNzIxUmhV0gFiQVVfeXFMUDVYVHJyOWVKZnBPQTVaNmRBTDhTTEVfVDB5bDlZeDc0SjNHNkE0aV9DU0dDeUs3eDFtTVpJa0Y2RFhoS3VtbFVBcHlfMHppbFJFV3duSzZuLXM0UXJ0aEZZVkE?oc=5",
+   "source": "Infoseek",
+   "cat": "事件",
+   "region": "県内・その他",
+   "pub": "2027-01-01T13:38:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
   {
    "id": "fef82a6b763b9d98",
    "title": "【岡山大学】2026年度「プロジェクトマネジメント基礎研修」第3回（Day3）開催～リスク・課題管理の実践を通じて、プロジェクト推進力の向上を図る～",
@@ -682,6 +866,17 @@
    "chk": "ok"
   },
   {
+   "id": "ba214aee695c7037",
+   "title": "岡山大学、映画『やまぶき』上映会と監督トークを開催",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54U283WDIxZWMwTkRoQk5aSkdIVGNqYmhibE4tY2pXWFJxdmNORE9ISEU4WFNKZ3dQLTlVMTFnLWV2b2lEU1lj?oc=5",
+   "source": "Dellows News",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-30T20:22:05+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
    "id": "0185b4fcb5b82f77",
    "title": "【岡山大学】AIやHPC（High Performance Computing）を活用したい研究者・技術職員の交流の場「AI-HPCパートナーズ」第7回ミーティングを開催",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IWWphcVRVc3NDVUU5S2J1VGRhWDJualVQMXZScVNfQi1jVUVORGJDUlhQTzJTSHdJVjR5UGRXTTF1LXZ1Uzc0UjhiTHBWNE9yU3c?oc=5",
@@ -898,6 +1093,17 @@
    "cat": "事故",
    "region": "高梁市",
    "pub": "2026-12-30T10:18:23+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "6714d227cf486282",
+   "title": "日本語教室の一環で実施された病院での診察体験＝11月、岡山県総社市 - 【外国人の日本語学習】「地域任せ」脱却なるか 共生へ、問われる本気度 - 写真・画像(1/3)",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xWG92V0ZBRlZiWGVTeUhlQVhXREtKZVBuSW9NMDJ5U29IMjZQekUwQ2pOMHpmSm5GRHFnZ0hKSDRKaFhvczNISGw3R0lwOXhISFlBZ2twSQ?oc=5",
+   "source": "西日本新聞me",
+   "cat": "催し",
+   "region": "総社市",
+   "pub": "2026-12-30T10:16:23+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -1798,7 +2004,7 @@
    "pub": "2026-12-27T14:10:00+09:00",
    "event_date": "2027-01-31",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "065b6321f069d431",
@@ -2427,239 +2633,6 @@
    "pub": "2026-12-25T23:12:00+09:00",
    "event_date": "",
    "chk": "ok"
-  },
-  {
-   "id": "0385f27ea74fba14",
-   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（その他注意報）「【岡山県雷・着雪注意報】北部では、落雷や電線等への着雪に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-25T21:19:28+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "e150c9ec5a5b32ff",
-   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（大雪）「【岡山県大雪警報・注意報】北部では、大雪に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-25T21:19:28+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "01499ad2837e0f90",
-   "title": "回転寿司店「すし遊館あさひ・岡山西バイパス店」で月1回開催される生本マグロの解体ショー2",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrM1dLMWFBRHcwS3dpb0VWaWdwMDZnYW5BeTdpV3R5SWhZMWYyOGFnM19rRk0ybEpibGNiTldpX2xRMzFyMFBkZlFZZDlSbXpjWmswUHJB?oc=5",
-   "source": "岡山経済新聞",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T21:08:36+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "82790d9db60042e6",
-   "title": "なぜコブダイ!? 新年の干支「ひつじ」にちなんだ企画展 十二支で難度は最高 岡山・玉野市の渋川マリン水族館",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYQnVJcEFoMmhPYXYxNnNVTk1wUlk0NEdodV9nSGJYNTFMSjlHYmYtQmljMFV0bXlnMFNLS0ViLVhnS1pNSDNSTm94dHBxN0Ewc01GNWtvc08xazdxbnc?oc=5",
-   "source": "ライブドアニュース",
-   "cat": "催し",
-   "region": "玉野市",
-   "pub": "2026-12-25T18:42:24+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "5c4d308378081bdf",
-   "title": "ドローンで被災状況把握 津山市、三和電子と協定締結",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BNmZfUFU4M0RyWk9PYjNDZFJMLVRMNUh3amdBQlhNWEhWZEFXTHBxYWItYmFGNUtpT3Qyb0VxSXlHV0g5dW1UZ1UxbGNpSV9sX0E?oc=5",
-   "source": "山陽新聞",
-   "cat": "災害",
-   "region": "津山市",
-   "pub": "2026-12-25T18:30:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "556221229c350256",
-   "title": "女子ホッケー日本一を決める全日本女子ホッケー選手権 赤磐市で開幕【岡山】（RSK山陽放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HRjBiekJ0SlItZW13OUNLNzBHREdjalRLUmdpVzlONW1WTzFMdW11alhURnZ5X1RTZEFsNnQtOFRKTXYwR21nQnZyYXZmdFBqZi1iMmFSM1U0cE1HbEthSXEyYzQtOGVoMmJQLU1uTU8zVEJ3T1ZSOXY3Zk95bXM?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "催し",
-   "region": "赤磐市",
-   "pub": "2026-12-25T17:45:30+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "9ad6342d37cace00",
-   "title": "女子ホッケー日本一を決める全日本女子ホッケー選手権 赤磐市で開幕【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sdGVZZ1pBT2NWbE9yMXA5WEFadkxhWEVsUTlHaTZVODNMR3cxdlBVZDdHZkZxUUpHSkYtM1NXdE1maXcyZDJILWlKd3NRMmN1Z3BsZENEYw?oc=5",
-   "source": "TBS NEWS DIG",
-   "cat": "催し",
-   "region": "赤磐市",
-   "pub": "2026-12-25T17:45:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "330924fff1b508c4",
-   "title": "【画像】女子ホッケー日本一を決める全日本女子ホッケー選手権 赤磐市で開幕【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sVUdZakVFOVVHa0NBMFoxQmtzcTFKOUNhX3ZJZGJMTlR2RGN6MlFNaEdJdUc1SGhqMld0anJlZEF0eTViSy1Cel8tMGVQUmFWOXpULWNrUWlJbU02VWd1X0JMSzBWSTYta2NmX0JiZ21JajRWOUxwZEpjdFg?oc=5",
-   "source": "ライブドアニュース",
-   "cat": "催し",
-   "region": "赤磐市",
-   "pub": "2026-12-25T17:45:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "0b1d9ade3382e13e",
-   "title": "なぜコブダイ⁉ 新年の干支「ひつじ」にちなんだ企画展 十二支で難度は\"最高” 岡山・玉野市の渋川マリン水族館",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNb0tjc0lVeUtfNEJNN2piU2tncUxPS1Q2LVQ2NjdtQ1ltRkZFcHJ1eVJtTVIyRGRxbWt5bHpqTDJfd3hkNUFDdjlVY3Q3ZmlFcWpDVzkxWmJ6MS1CX1BpcHhOZjBmWm8xZmU2ZHIxUnVqREdLanRPVS1sNktuSzg?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "催し",
-   "region": "玉野市",
-   "pub": "2026-12-25T17:35:29+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "4ee4d7dace2881e4",
-   "title": "なぜコブダイ⁉ 新年の干支「ひつじ」にちなんだ企画展 十二支で難度は最高 岡山・玉野市の渋川マリン水族館",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uR1ZtcEc1ZE9yaHZJeXZwWVJxM2pDa28wYkRCSG95Ny1PZHRma3RnZDFRTWI4dGFNdHRsQ05lbk1YbnhJQmttSmlwOWtCZXJDYl9hVWtRRkRaZVE0X2dkVTA5dVh2QjJ4NUVTdEQyeG7SAXZBVV95cUxOdUQ1T1NOX2J4cmc0eXFwZzN0VEZveVNkbG5tT0p6czlJT2pqdWhWMm1oeTlUZlpvcUhhTlBFc19vSVllNzI0anU5eDJzeExFY1JQWV96Q2ZUTkozU0V5VkZMSE9pWFIxNEc4SVJ5MS1ZSXQwd0NB?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "催し",
-   "region": "玉野市",
-   "pub": "2026-12-25T17:35:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "cf417fb0930423d2",
-   "title": "なぜコブダイ!? 新年の干支「ひつじ」にちなんだ企画展 十二支で難度は“最高” 岡山・玉野市の渋川マリン水族館",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtakpCQjN2czI0ZTdwQ0F4S0w3QkY2dGttYzdsVXU4MjNmbnkyVjRKVzIyQy1ab3RMdmY2THA2RmgtaXQ0SjlGZkhtYmpVWF8w?oc=5",
-   "source": "KSBニュース",
-   "cat": "催し",
-   "region": "玉野市",
-   "pub": "2026-12-25T17:35:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "6ff51fd16d31ddb0",
-   "title": "回転寿司店「すし遊館あさひ・岡山西バイパス店」で月1回開催される生本マグロの解体ショー3",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4Y2dUTHcwa0U1WkRYb29fRXhRVElVTGlFT1A5V1Yyc2t0U3FYRFhrQzRSZUM1bTlJaGpteTJfNTBiNDJEUi1wU2lGT25jWU5PUC01NWltMlhLRFBWQThCTHpfTQ?oc=5",
-   "source": "岡山経済新聞",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T17:00:00+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "39ae7568e9b69818",
-   "title": "回転寿司店「すし遊館あさひ・岡山西バイパス店」で月1回開催される生本マグロの解体ショー",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yOFE2R0drNmJZVWtUSS1PeDJGQmxmdXNDRHdXemVEYmxxaExnT09YRnA4WENwVnlpaE1OMklvaUFrQXZxX1pRSUVxZU0yWXNvQ1Zzb3dkMVlpN0VmU3pJQjlQUQ?oc=5",
-   "source": "岡山経済新聞",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T17:00:00+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "2dbe0e9448b61373",
-   "title": "《オールトヨタ＆ダイハツ新春FUNフェスタ2027 in コンベックス岡山》入場無料！ スポーツ＆お仕事の体験、詰め放題やスクイーズの販売など、家族で一日満喫。",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KVVhqVWRtYWdHMUlrMUUtM21QWUJoaWhfLTAxUkR4MzM1RDdGTnlUSERKSE1FZ1ZENkpMS3FRUEFMNHdRdnNuRlYxMTBPc3NBa0ZkSUdZeWFldVVZNHZWa3NTSQ?oc=5",
-   "source": "Webタウン情報おかやま",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T16:53:29+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "ceaec99a47541b6b",
-   "title": "犬養木堂記念館 新春特別陳列「ひつじの木堂」を開催します",
-   "url": "https://www.pref.okayama.lg.jp/site/presssystem/1013646.html",
-   "source": "岡山県(報道発表)",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T16:00:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "d831d785dcebb29a",
-   "title": "技能五輪全国大会",
-   "url": "https://www.pref.okayama.lg.jp/page/495275.html",
-   "source": "岡山県(新着情報)",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T15:30:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "7b314300acd0dd1e",
-   "title": "「チョコっと勇気で、恋が動き出す」岡山県がバレンタインデーにマッチングイベント開催【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5icnVneE5PSUN1aVQwT3R1cEM1NEpPeEJwTXdNWVBzOXA1b2o2Yl8xSjhVNF9TeS1hWUc5WHV6UjcxalI4S0hPVUJRV2wzbXloUno3WjQwaGhKMnp6?oc=5",
-   "source": "OHK岡山放送",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T15:13:01+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "06828189f875836b",
-   "title": "「チョコっと勇気で、恋が動き出す」岡山県がバレンタインデーにマッチングイベント開催【岡山】（OHK岡山放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56cE15dkZKdHhhd2V5YnctWE5SbkcxRTZiOTR6Qk11NWhOdVpVd0VTVUhjbC15RF9WZGpSc1BKOHM0bW1xNzVwTkc3OS10WmNnWGNNb05QOUlodXIxZ0pKZ00zTmxxV19sdzN0XzZaTFRUbFZfNGRWakQ0MHJEcnc?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T15:12:01+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "e8c3e7982ef18ba5",
-   "title": "岡山キャンパスで第9回ランチタイムコンサートが開催",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45N1ZIVUZvWXhLWDV0NXF2YXhuaG5xUXk5dDJHWEllcE1Ec2ozTmFxN0g1dTZYaHdCUWo4a0dhWVpLbHhPNHhSb2UwOUNOQm9Hb0Y4eHphTkRBTGptbS1rV3ZxSTQtQlMtblE?oc=5",
-   "source": "J-CAST ニュース",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T13:39:00+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "9af20f62fc4e552e",
-   "title": "ハローキティのデジタルスタンプラリー 岡山で1月31日まで開催中",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPODU5b2Joa1lMQWpYN3UzUHRJTTFGeTVlWm1YTENjNGFPUEMzRTZoa19ZaXZLd1NwNXpnVXFOZWxmUVdoZWxkazZaOFFqS1d2MG4zTVplbXhNOUZHQ0RzdzExYmlRd3lHaUNtUkVHR1JSdmozNGdkMlNVWDdEQkxaby1aTmotZGVHX2hkc0lB?oc=5",
-   "source": "コラボカフェ",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T13:29:55+09:00",
-   "event_date": "2027-01-31",
-   "chk": "ok"
-  },
-  {
-   "id": "eddd6a3fba7d64e7",
-   "title": "三井アウトレットパーク 倉敷「新春運試し！モンスターガチャ」イベントに高さ2.4mの巨大ガチャ「モンスターカプセル」が登場！",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54YlF6bUJyd3RvdW4zSVhsNDJaUnd5NW43dmxlb3ZQX1lSdFpScmNYQjhqQWN2Tm51MTNhVEdEaC0tQjFKOU1PZUVnNTVDRVdyTmVNNA?oc=5",
-   "source": "岡山経済新聞",
-   "cat": "催し",
-   "region": "倉敷市",
-   "pub": "2026-12-25T13:18:53+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
   }
  ]
 }
