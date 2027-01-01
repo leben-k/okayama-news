@@ -1,26 +1,26 @@
 {
- "updated": "2027-01-01T21:47:25.200315+09:00",
+ "updated": "2027-01-02T05:35:31.213131+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 677,
-   "adopted": 328,
-   "new": 90
+   "raw": 684,
+   "adopted": 335,
+   "new": 91
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 713,
-   "adopted": 59,
-   "new": 6
+   "raw": 701,
+   "adopted": 56,
+   "new": 5
   },
   "Bingニュース": {
-   "ok": 22,
-   "ng": 0,
-   "raw": 53,
-   "adopted": 33,
-   "new": 21
+   "ok": 21,
+   "ng": 1,
+   "raw": 54,
+   "adopted": 29,
+   "new": 17
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -34,14 +34,14 @@
    "ng": 0,
    "raw": 100,
    "adopted": 30,
-   "new": 29
+   "new": 30
   },
   "岡山県(報道発表)": {
    "ok": 1,
    "ng": 0,
    "raw": 100,
    "adopted": 40,
-   "new": 24
+   "new": 25
   },
   "岡山市(緊急情報)": {
    "ok": 1,
@@ -67,9 +67,9 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 13,
-   "adopted": 13,
-   "new": 6
+   "raw": 10,
+   "adopted": 10,
+   "new": 1
   }
  },
  "stale_ids": {
@@ -445,25 +445,39 @@
   "af3bd914352aed87": "2027-01-01",
   "25ff2e3e7cfc944e": "2027-01-01",
   "3aede4602242c935": "2027-01-01",
-  "32dba02d88b63bd6": "2027-01-01"
+  "32dba02d88b63bd6": "2027-01-01",
+  "267baffd9634dd6a": "2027-01-02",
+  "7735a7158efb2234": "2027-01-02",
+  "45ecd46a5d22b750": "2027-01-02",
+  "dd19d54d838b9294": "2027-01-02",
+  "4054ecb2dd62e853": "2027-01-02",
+  "a7ddc2ffd0174dd9": "2027-01-02",
+  "3c215e250b98bd14": "2027-01-02",
+  "2841423b1548a616": "2027-01-02",
+  "4f70b99cdd5c551e": "2027-01-02",
+  "599d038a92db56f1": "2027-01-02",
+  "92c209d4e9a61390": "2027-01-02",
+  "58fbd2919ea90732": "2027-01-02",
+  "f48f2f205c485b34": "2027-01-02",
+  "e0e9c6dfb70aa64b": "2027-01-02",
+  "2efe9221d7990be6": "2027-01-02",
+  "52de57116a662db8": "2027-01-02",
+  "a0f77eb0bb3971fd": "2027-01-02",
+  "ffc8f808eb6cc64c": "2027-01-02",
+  "3d61c295fa37205b": "2027-01-02",
+  "faab1b37738deeba": "2027-01-02",
+  "9114e7a0d0837766": "2027-01-02"
  },
  "verify_report": {
-  "time": "2027-01-01T21:47:25.200315+09:00",
-  "tried": 39,
-  "ok": 9,
-  "old": 28,
-  "ng": 2,
+  "time": "2027-01-02T05:35:31.213131+09:00",
+  "tried": 23,
+  "ok": 1,
+  "old": 21,
+  "ng": 1,
   "reasons": {
-   "decoder:Failed to fetch data attributes from Google News.": 1,
    "fetch:<HTTPError 403: 'Forbidden'>": 1
   },
   "samples": [
-   {
-    "title": "酒気帯び運転の男逮捕 容疑で岡山西署 (山陽新聞デジタル)",
-    "source": "Yahoo!ニュース",
-    "reason": "decoder:Failed to fetch data attributes from Google News.",
-    "detail": ""
-   },
    {
     "title": "有害鳥獣の生態や対策学ぼう 赤磐で1月31日にセミナー",
     "source": "Excite エキサイト",
@@ -474,6 +488,16 @@
   "fixed": 0
  },
  "items": [
+  {
+   "id": "44a73623d37e1ea3",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（波浪）「【岡山県波浪警報・注意報】南部では、高波に注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2027-01-02T04:20:37+09:00",
+   "event_date": ""
+  },
   {
    "id": "889eb20e9285bf5d",
    "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】北部では、大雪や落雷、なだれ、電線等への着雪に注意してください。」",
@@ -587,7 +611,7 @@
    "region": "県内・その他",
    "pub": "2027-01-01T14:20:18+09:00",
    "event_date": "",
-   "chk": "ng",
+   "chk": "ok",
    "chk_n": 1
   },
   {
@@ -2004,7 +2028,7 @@
    "pub": "2026-12-27T14:10:00+09:00",
    "event_date": "2027-01-31",
    "chk": "ng",
-   "chk_n": 2
+   "chk_n": 3
   },
   {
    "id": "065b6321f069d431",
@@ -2598,41 +2622,6 @@
    "event_date": "",
    "chk": "ng",
    "chk_n": 3
-  },
-  {
-   "id": "3270ab755a005b20",
-   "title": "SUPER GT 2026年 第1戦（開幕戦）岡山 イベント情報",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZcUV3VmROTjljSkZUYlZpR3AxUzlzVHU1R1hyNEw1U2d2Nm1GRkotN1BDQWp5bUNlRWUxUndwRHZMN0syWDdueTI4TUx2YXlERXdkdmI5RkkxWGU1RUFLQ0ZzdzllQ3FMMXhYX2Qwcw?oc=5",
-   "source": "GAZOO Racing",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-26T02:41:18+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "f2b689ba5000dd35",
-   "title": "岡山県総社市長が「総くんで~す!」...保護シャム猫と2ショット生放送出演直前の貴重映像公開",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56XzBfeS1Lb052bmNoUkxjOXdwZENMM3pWUUMyQ1lyUXp1UmF6TnI5MlBrMVhkaUR4VXF1ZllMMTB5Y2VWSmdPU3JCMnhMblNmQ1N6UzF5dzE?oc=5",
-   "source": "ABEMA",
-   "cat": "事件",
-   "region": "総社市",
-   "pub": "2026-12-26T01:12:36+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "eb5d6f1395b46b80",
-   "title": "ＮＩＥ全国大会 岡山で２０２９年開催",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOYk1wMkNURUdUM2NsaTA2eEtJUlBDRUpuXzd0dkU3WGNWRV9GZWdJVEhUbnVaeS04OXh2T2xKVHlMYnlwcEZTVU9pYWpxLUhzcEE?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-25T23:12:00+09:00",
-   "event_date": "",
-   "chk": "ok"
   }
  ]
 }
