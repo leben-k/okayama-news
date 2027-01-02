@@ -1,25 +1,25 @@
 {
- "updated": "2027-01-02T10:41:47.394665+09:00",
+ "updated": "2027-01-02T17:33:16.370182+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 680,
-   "adopted": 350,
-   "new": 97
+   "raw": 674,
+   "adopted": 340,
+   "new": 95
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 700,
+   "raw": 697,
    "adopted": 61,
    "new": 8
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 56,
-   "adopted": 33,
+   "raw": 55,
+   "adopted": 32,
    "new": 18
   },
   "岡山県(緊急情報)": {
@@ -67,9 +67,9 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 14,
-   "adopted": 14,
-   "new": 1
+   "raw": 15,
+   "adopted": 15,
+   "new": 0
   }
  },
  "stale_ids": {
@@ -466,72 +466,123 @@
   "ffc8f808eb6cc64c": "2027-01-02",
   "3d61c295fa37205b": "2027-01-02",
   "faab1b37738deeba": "2027-01-02",
-  "9114e7a0d0837766": "2027-01-02"
+  "9114e7a0d0837766": "2027-01-02",
+  "28773e2fb916fab5": "2027-01-02",
+  "fac36c1229937b68": "2027-01-02",
+  "71b66d6e057b6bd3": "2027-01-02",
+  "b6185ea3bf6d4cd0": "2027-01-02",
+  "1af83e349ae4f7fa": "2027-01-02",
+  "8dc4d00b3f135f4b": "2027-01-02",
+  "d3d54b445c723c48": "2027-01-02",
+  "ced84be71904f40a": "2027-01-02",
+  "1b507c707a1905b1": "2027-01-02",
+  "1b187e01a33a8070": "2027-01-02",
+  "dd0eec7f074b4bbd": "2027-01-02",
+  "29e0cbfbede42cc2": "2027-01-02",
+  "81c376884c0c8536": "2027-01-02",
+  "91b470c79e015414": "2027-01-02",
+  "5b06f8b0430b6893": "2027-01-02",
+  "8fbe643de71a2e38": "2027-01-02"
  },
  "verify_report": {
-  "time": "2027-01-02T10:41:47.394665+09:00",
-  "tried": 8,
-  "ok": 0,
-  "old": 0,
-  "ng": 8,
-  "reasons": {
-   "decoder:Request error in decode: Client error '429 Too Many Requests": 7,
-   "decoder:Failed to fetch data attributes from Google News.": 1
-  },
-  "samples": [
-   {
-    "title": "交差点で衝突事故 酒気帯び運転の疑いで会社員(51)を逮捕 岡山・玉野市",
-    "source": "KSBニュース",
-    "reason": "decoder:Request error in decode: Client error '429 Too Many Requests' for url 'https://www.google.com/sorry/index?continue=https://news.google.com/_/DotsSplashUi/data/b",
-    "detail": ""
-   },
-   {
-    "title": "岡山市内でまた橋名板盗まれる １０月以降、被害は計５カ所に",
-    "source": "山陽新聞",
-    "reason": "decoder:Failed to fetch data attributes from Google News.",
-    "detail": ""
-   },
-   {
-    "title": "猛暑避け涼しい室内で遊ぼう 岡山市 ７、８月に夏休みイベント",
-    "source": "山陽新聞",
-    "reason": "decoder:Request error in decode: Client error '429 Too Many Requests' for url 'https://www.google.com/sorry/index?continue=https://news.google.com/_/DotsSplashUi/data/b",
-    "detail": ""
-   },
-   {
-    "title": "２０チーム熱戦、交流も 赤磐で全国ママさんバレー大会",
-    "source": "山陽新聞",
-    "reason": "decoder:Request error in decode: Client error '429 Too Many Requests' for url 'https://www.google.com/sorry/index?continue=https://news.google.com/_/DotsSplashUi/data/b",
-    "detail": ""
-   },
-   {
-    "title": "小中高生１３３人が熱戦 玉野ＬＣ杯市ジュニア卓球大会",
-    "source": "山陽新聞",
-    "reason": "decoder:Request error in decode: Client error '429 Too Many Requests' for url 'https://www.google.com/sorry/index?continue=https://news.google.com/_/DotsSplashUi/data/b",
-    "detail": ""
-   },
-   {
-    "title": "ふくふく通りで新イベント 岡山市、市場のにぎわい創出へ検討",
-    "source": "山陽新聞",
-    "reason": "decoder:Request error in decode: Client error '429 Too Many Requests' for url 'https://www.google.com/sorry/index?continue=https://news.google.com/_/DotsSplashUi/data/b",
-    "detail": ""
-   },
-   {
-    "title": "大規模停電時には電力供給を 真庭市が日本蓄電池と協力協定",
-    "source": "山陽新聞",
-    "reason": "decoder:Request error in decode: Client error '429 Too Many Requests' for url 'https://www.google.com/sorry/index?continue=https://news.google.com/_/DotsSplashUi/data/b",
-    "detail": ""
-   },
-   {
-    "title": "岡山初開催！サンリオ公式アプリ「Omoide Badge（オモイデバッジ）」で楽",
-    "source": "山陽新聞",
-    "reason": "decoder:Request error in decode: Client error '429 Too Many Requests' for url 'https://www.google.com/sorry/index?continue=https://news.google.com/_/DotsSplashUi/data/b",
-    "detail": ""
-   }
-  ],
-  "note": "aborted-after-8-failures",
+  "time": "2027-01-02T17:33:16.370182+09:00",
+  "tried": 27,
+  "ok": 11,
+  "old": 16,
+  "ng": 0,
+  "reasons": {},
+  "samples": [],
   "fixed": 0
  },
  "items": [
+  {
+   "id": "ba624840b4efef73",
+   "title": "岡山・玉野市沖でミニボートが転覆 乗船の兄弟2人は軽傷 当時は強風・波浪注意報発表中",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qS1lOQlFvMWt6bU44MFNvNnJJbkx3U2E4OW8ydzlnR0l3UHZfWk9teURuU2lqLVZoN0VQa3ZrWDBxZ2RzTnFDbXo3ZkR5RXV2R2RsZk11cVBVX1ZsY1hwTGJmNGJmWlQ3OWZYVkpJSUzSAXZBVV95cUxOdFBMdmJFSmhYdWtkZW5jZmk4VU5VaW01aFhvMmwyRUV6bXJIUW1RLVZZZmNMenA0YllHZ21aZ0pfWkxsMXQ0bkxvYXE2RFFza2poZUUtV3ZqbXlyeG9JejlUdEU4UHNicTJnSjJoMWxOeTNvcWhB?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "災害",
+   "region": "玉野市",
+   "pub": "2027-01-02T17:19:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "f14bb00430c2a0a3",
+   "title": "酒気帯び運転で5人が乗る車と衝突した疑い 会社員の男（51）を逮捕 4人が軽傷【岡山】（RSK山陽放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12cVJ6dE9TaF9qa2ZDV2ZBc1FydG1MTDljU3BsaFJlT2U2dWlnY29tUmlWTENGZnJLeGxoVk4zblROeFZteXQ4S2h6WDAyQnM4R2thYmg3VXNhX3A5bDROV08xUzhDbDBDQTh5Yk4tTmNPY1d5NC1WbGVGV2VsT0E?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2027-01-02T16:02:13+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "b0d870a0fad50151",
+   "title": "酒気帯び運転で5人が乗る車と衝突した疑い 会社員の男（51）を逮捕 ４人が軽傷【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTkR4OHFyNW5SNEpIbk1udlZERGd2R0xqTUtwT3c4OFhuNDBDZ1pESDZpYklzSzB2N3ZKZWRsYUFJN2pnd1J3SnJKSmVJam5GYWxwdFZfNUxvUjR3WE5NT0NYV3VjdUk0RDJ5SzRQS3Y3VjN5Qlo0Z0JEY21ISTlLeDBn0gF0QVVfeXFMUEwtN3R2LTVhN1dJc3JDOUNXc3A3R1dERlVQTGlBVG9RdWFhcXotWV96YTdZVUtJMUZNRVU1blBsRzdsZDR5QTJMNG5zRU1HOEp6SHBjQk8zazU0WDVaUkVqYWItUnpPOWhZaEo0VDBLTElFODU?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "事故",
+   "region": "県内・その他",
+   "pub": "2027-01-02T16:00:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "ce72c7c9bd9e96d0",
+   "title": "岡山市のデパートで初売り 新春恒例の「院展」も開幕 美術ファンでにぎわう【岡山市】",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xLU9YTVBLSTJKRUxRM3ZCTFJjZ09JQ1hJV25HLUF1R1EyYnN6MGJCWXB6NFhqdWR1UnBhclJZU1EzZEtGckpKaDg5MW8xWGJhM2xLMXRwM2NlVXpHdFZZeVYwcG1ZSEhYQWUzb1draXdIQdIBckFVX3lxTE4xLU9YTVBLSTJKRUxRM3ZCTFJjZ09JQ1hJV25HLUF1R1EyYnN6MGJCWXB6NFhqdWR1UnBhclJZU1EzZEtGckpKaDg5MW8xWGJhM2xLMXRwM2NlVXpHdFZZeVYwcG1ZSEhYQWUzb1draXdIQQ?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "催し",
+   "region": "岡山市",
+   "pub": "2027-01-02T14:00:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "7e8595083a735d5f",
+   "title": "酒気帯びの男逮捕 玉野署（山陽新聞デジタル）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tWG1tNjFNZ0pLZXBja1YxaFQ2cldyUVZSX0Z2enpFQXpsQWdTNTJsdXpSOFhBOXplenNTdWtDdU4wVXM4M0Zxd2ZCbzh3Z0hxdF9fSExuX1k0UVZja1I3d0E5cThQUVE1eXV0WHdNWkhrNVhvVnlMcTEzYlBZaDA?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事件",
+   "region": "玉野市",
+   "pub": "2027-01-02T12:54:56+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "81b754ae53f07e8f",
+   "title": "酒気帯びの男逮捕 玉野署",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01c2NZcnJKZHV2dkpDRWwxT3ZiN1Rob3FsM0dyZmdKcUpVTktjQ3FQc1prZVVOZDRWRVg5dkNmVjl6TmJNV2p6aC1pSmozekw2NXNjd2J5WG1FUEF2VE5ySUZMQ3QxVHRVM2FEYzJlVV8xQjNqUjM3S254a1RCd9IBgwFBVV95cUxQN21QVlQ2cV9LMW5lRUY4WjFqREpvWi1BdW5QVDI3dW52RmVQeXMzSV91YTVNU0hlRFFrTmE5UkZlS055dHcxVV9PV0ZpQWNrdkxDdDNqemdrT2lCMkJzUDY1LXJRcVp1ZUoxT2YxbkRVcExNbjNoZTJIb0Zsc3dKUzJVZw?oc=5",
+   "source": "ｄメニューニュース",
+   "cat": "事件",
+   "region": "玉野市",
+   "pub": "2027-01-02T12:30:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "cfe030fcd736f9a4",
+   "title": "交差点で衝突事故 酒気帯び運転の疑いで会社員(51)を逮捕 岡山・玉野市 (2027年1月2日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EM1Z0VGNzRExpaklHcVdobTFReTJNcVZNYU1UMS1FRW5uWVZMak5wYTZKUWJZMlVFdDFIdXpaUDhHelBPSDc4a1pxWHRZOE9OcXNramp0ckQyT3hITXc?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "事故",
+   "region": "玉野市",
+   "pub": "2027-01-02T11:42:21+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "9f384a488427deb2",
+   "title": "交差点で衝突事故 酒気帯び運転の疑いで会社員(51)を逮捕 岡山・玉野市（KSB瀬戸内海放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44dzQyUC16dVRXNE1JSXdUMXV0YWZvS3gyT3JPdUlwQmVzSnVxYm1Iek5iOThSV3VPZGY1RExwNFZDRGdoejBDdlc5RGJLVE0tTmVYRHljRDNUS05qd2V4ZFZoSE9TdEJRR2hlQ2oyOXBNMURmTEM2ZDc2bkFNbWs?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "事故",
+   "region": "玉野市",
+   "pub": "2027-01-02T10:34:07+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
   {
    "id": "25fa3856545acc10",
    "title": "交差点で衝突事故 酒気帯び運転の疑いで会社員(51)を逮捕 岡山・玉野市",
@@ -541,7 +592,7 @@
    "region": "玉野市",
    "pub": "2027-01-02T10:34:00+09:00",
    "event_date": "",
-   "chk": "ng",
+   "chk": "ok",
    "chk_n": 1
   },
   {
@@ -583,6 +634,17 @@
    "region": "県内・その他",
    "pub": "2027-01-01T17:46:55+09:00",
    "event_date": ""
+  },
+  {
+   "id": "e100478225199a93",
+   "title": "【画像】酒に酔って運転したか 自称会社員の男を逮捕 当て逃げ事件への関与もほのめかす 倉敷市",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92THFJd1BTMjhSR2x6Y3FWOHFING5oOFpSalFlalJrZU9Makhzd3hNX3JNeF93SjdNV3p1OWoxbHNzMG9KN2lPQ1lXSUVyY3o1Rk5EcjJOa2lQNkZKUWpGengzOG5QNjZGU1VMa3kwVlhTSEdlTHRpeXJXMkg?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "事件",
+   "region": "倉敷市",
+   "pub": "2027-01-01T17:22:23+09:00",
+   "event_date": "",
+   "chk": "ok"
   },
   {
    "id": "4706fa94d6be7310",
@@ -647,18 +709,6 @@
    "event_date": ""
   },
   {
-   "id": "b6185ea3bf6d4cd0",
-   "title": "岡山市内でまた橋名板盗まれる １０月以降、被害は計５カ所に",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeUxCYnFvOFcyUHNRZXlBLXkyMll1YV80LXNCZUI5REFnVGNOOHdRU0s2cVVRamRTaEZQMmNkSDJjWjNvcHY3RFJuUGZZa2dWWDNONFhSbEpob3pBY0pHeVBtbjlsRk5DVmEwTlJqcnJLNzFqMXh0cnFWdGhZUW9RSw?oc=5",
-   "source": "山陽新聞",
-   "cat": "事件",
-   "region": "岡山市",
-   "pub": "2027-01-01T16:20:40+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 1
-  },
-  {
    "id": "5571e0f264b7a916",
    "title": "酒に酔って運転したか 自称会社員の男を逮捕 当て逃げ事件への関与もほのめかす 倉敷市（KSB瀬戸内海放送）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HRGRybkVQdGRRV093T1hxbE5aTFlyVGhCRHBiNTZBaTNxUlJfY0RLUTlta1BnMU5uVWRQbDA2UWZKN1kteXV5MUdXbllmQVlqSHdwNWM4VW1PeUhzS2JtMjhnYlpPNENjUjhoRk5SM3RJNEFIYkoyN1ZzRjBEYzA?oc=5",
@@ -681,18 +731,6 @@
    "chk": "ok"
   },
   {
-   "id": "1af83e349ae4f7fa",
-   "title": "猛暑避け涼しい室内で遊ぼう 岡山市 ７、８月に夏休みイベント",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzRThTbG12S3pIblVGRjlqSGRBZV9XZXNkSThoNVhHeFZfeEx0OUg4Q3pJLWxQS1BsNlNWUC0yY2o3M3cxT2pjNjF2R29IU041SWc?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2027-01-01T15:37:01+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 1
-  },
-  {
    "id": "d39fea792f1ad5b7",
    "title": "酒気帯び運転の男逮捕 容疑で岡山西署 (山陽新聞デジタル)",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHVuaFZZVUJ6QkRMeHUzcW5XWlhDYm9tS2p4Skc1NzVyRlVEX0xGR0lnenowTjkwTUtfX18wbkttWGwxVmlCamp5SUpFTVVuNmdvalVvZ3FubXN2eXluVVJDX1BEVHhMYjBVcGY4d0tTQkhtdUNHSGQ5dS1HVWxHbG9jdEFwUzAwdmlpcV93?oc=5",
@@ -702,18 +740,6 @@
    "pub": "2027-01-01T14:20:18+09:00",
    "event_date": "",
    "chk": "ok",
-   "chk_n": 1
-  },
-  {
-   "id": "d3d54b445c723c48",
-   "title": "２０チーム熱戦、交流も 赤磐で全国ママさんバレー大会",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90WUhjVlBmMDFsUGFMM3U2dXZlSlU2MDdseTVXODVtTUd1TzIyZ0dXbWRwUmpTOW5UZ2dwWjhxYUpoay1RWEZqai1tbks3ZXNPWmc?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "赤磐市",
-   "pub": "2027-01-01T13:56:33+09:00",
-   "event_date": "",
-   "chk": "ng",
    "chk_n": 1
   },
   {
@@ -750,18 +776,6 @@
    "chk": "ok"
   },
   {
-   "id": "ced84be71904f40a",
-   "title": "小中高生１３３人が熱戦 玉野ＬＣ杯市ジュニア卓球大会",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKRWNzak0zajd5bXFIcE55VlNnN3FkTV9hQ21ILXV3RWgtcWE0RXpZMWE3OFp4VGs0M3o4WGQ0V1JJSGVBYnROZzdVMXFHMjc4Q2c?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "玉野市",
-   "pub": "2027-01-01T13:24:57+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 1
-  },
-  {
    "id": "fef82a6b763b9d98",
    "title": "【岡山大学】2026年度「プロジェクトマネジメント基礎研修」第3回（Day3）開催～リスク・課題管理の実践を通じて、プロジェクト推進力の向上を図る～",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xQTA5cWRkSE12RVhIQUpWMS1MajdBQU5EaG5USnpnTDBiUmd0cWcybFlCWFhxWm1mMHJkcEQ1ZnZMb3hQaG5Ed2xLbEtBRXR0Z0E?oc=5",
@@ -782,18 +796,6 @@
    "pub": "2027-01-01T12:02:24+09:00",
    "event_date": "",
    "chk": "ok"
-  },
-  {
-   "id": "1b187e01a33a8070",
-   "title": "ふくふく通りで新イベント 岡山市、市場のにぎわい創出へ検討",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3RUgxQU5jMC1XdWJVYW1fODdTOFVuNFAtWUNRTUpSNU42Y0xpR3VvVS11NGVlbE9OTFI4dkNWVnhtZnZhcTNXdlZDWnZqNmtRaEw3aXZrTU5jT0hvQ25adFN2UGR3SGM?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "岡山市",
-   "pub": "2027-01-01T11:39:20+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 1
   },
   {
    "id": "d8c60bc2ef45d454",
@@ -840,18 +842,6 @@
    "chk": "ok"
   },
   {
-   "id": "29e0cbfbede42cc2",
-   "title": "大規模停電時には電力供給を 真庭市が日本蓄電池と協力協定",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUXBEaE5nYlhaTU56V2FTS2NLeXFwdjk2Y2ZhcW1Sd1Z0OXNXdkVpcmlCRUMwQ0ZYdXNaQkhmc3JPaWNPUXpTb3dIMndXRWd1VUpxY2dnTWxtYzdNYTE3QVpHV3RuS3R6QmhFeGZEWURuOVlPa2p5UEM0X1ZJZDhrNF9qNlAtQQ?oc=5",
-   "source": "山陽新聞",
-   "cat": "災害",
-   "region": "真庭市",
-   "pub": "2027-01-01T09:34:06+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 1
-  },
-  {
    "id": "0391719cc0063c2b",
    "title": "新年祝う大輪の花火 真庭・春日神社一帯",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15WHlLLXhjQlZSWEVIbllmVmE5N1ZESWRLZ1dIX2pSdjM2RGk0bEo5YzJmaUU4Mi04RTZ0emxzVV8tam9PSEFLRDZTUWZTczdOWHc?oc=5",
@@ -874,18 +864,6 @@
    "chk": "ok"
   },
   {
-   "id": "81c376884c0c8536",
-   "title": "岡山初開催！サンリオ公式アプリ「Omoide Badge（オモイデバッジ）」で楽しむスタンプラリー ハローキティと岡山をめぐって、オリジナルグッズを手に入れよう！",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hOXF4am5zcGRlVWx6enpCVVhleVBBNVhnMWRBZVJfMFA5N3czV0ZyM01tWDFtZFg2dTFwakFPd2Y2MVo1ZnZNUGtkT09GODVYSU1QdjVIZUxseUFP?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2027-01-01T05:16:06+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 1
-  },
-  {
    "id": "ad0078bc3569c57a",
    "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（その他注意報）「【岡山県雷注意報】北部では、落雷に注意してください。」",
    "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
@@ -893,16 +871,6 @@
    "cat": "災害",
    "region": "県内・その他",
    "pub": "2027-01-01T04:11:20+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "91b470c79e015414",
-   "title": "「まにあぷり」さらなる活用を 真庭市がセミナー開催",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NMzdpUUtuWXBnc3VWVW1MZ3dLc2NJenVVdm9NQmZ2YWlCczRrT0NYY0pMMXFCMExsYk1DSjNyRWpVRzJCeGRrajA0ZzFQVHB2MU9xOGUydlZhQQ?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "真庭市",
-   "pub": "2027-01-01T01:25:24+09:00",
    "event_date": ""
   },
   {
@@ -925,16 +893,6 @@
    "pub": "2026-12-31T19:36:00+09:00",
    "event_date": "",
    "chk": "ok"
-  },
-  {
-   "id": "5b06f8b0430b6893",
-   "title": "岡山、広島など４７都道府県 栄養状況を可視化 花火形のチャートで啓発 ゼスプリ【動画あり】",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nWUVSbFhiaTRPdVBHUzIyeE54YVZfSk9BUmlYbmpEWDJUeFN2TnM2WkpMQlZvSGxLMmViNFhvYzBJVFVTR1pKV2RpbjhMRkRqbVE?oc=5",
-   "source": "山陽新聞",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-31T17:00:00+09:00",
-   "event_date": ""
   },
   {
    "id": "f34ae4a563e28cc8",
@@ -2219,7 +2177,8 @@
    "cat": "催し",
    "region": "岡山市",
    "pub": "2026-12-27T12:00:55+09:00",
-   "event_date": "2027-01-10"
+   "event_date": "2027-01-10",
+   "chk": "ok"
   },
   {
    "id": "60a79aa435a9954c",
@@ -2581,73 +2540,6 @@
    "cat": "事故",
    "region": "備前市",
    "pub": "2026-12-26T17:40:25+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "1bae974fd27886e1",
-   "title": "備前市伊部で87歳女性はねられ重体の模様 会社員の男（41）を過失運転傷害で逮捕【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxQU54RFdGSzVUcUxLWkpmdWlCY0NyaF9DeWtSUDdMZDk0UzloaWk2QWFhUXNFSG9pOW42RWpBM0w1bXp3eWlSbkU0UlJSN1ZLLWdLY0l0YVJXZUxXR2lqWUo1XzdDVGs?oc=5",
-   "source": "TBS NEWS DIG",
-   "cat": "事故",
-   "region": "備前市",
-   "pub": "2026-12-26T17:00:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "78fa17cb7f1d14f2",
-   "title": "【画像】備前市伊部で87歳女性はねられ重体の模様 会社員の男（41）を過失運転傷害で逮捕【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54SkJXdkZ4c0VQTldERGVLX0Vlc3RyQ1Z2V2laWXdHWWhZWXB1S0loU1hxRmNaWEVNa0FWV1ZXYUJ0cjlBQ2tPTkx5Ml9ZVTFiS0xoMXVuTE4wZTIzb3owM2tFbHF1WV9WR190Q1htZ1U1WVFqQlppYWZqbkw?oc=5",
-   "source": "ライブドアニュース",
-   "cat": "事故",
-   "region": "備前市",
-   "pub": "2026-12-26T17:00:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "a7348af78757b242",
-   "title": "2027 岡山国際サーキット花火大会 produced by 磯谷煙火店",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5lbFcwZ0MyaE1BNkdGMjNmQVJxWFNualJSY3V2ZmxycDIxbjN1SUoxYWRlblUxcWRrbDM0?oc=5",
-   "source": "Howl.link",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-26T16:07:11+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "ee0ca3421209985b",
-   "title": "岡山県内の高速道路、通行止め・冬用タイヤ装着情報（12月26日午後3時現在）",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51MEpFNENYT0FVMEEzVjFxSm02YW1lLWdaenlqbzNjVVU0QUpFcDNGN3M0UXhlRFFhLVJGNzgtanVCQmh3aGZWSU5MY0l0dUdtLWFzS05LdXBqZw?oc=5",
-   "source": "中国新聞デジタル",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-26T15:06:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "52ec3e33cfcf4e06",
-   "title": "備前市で87歳の女性が車にはねられ重体 運転していた会社員の男(41)を現行犯逮捕 岡山",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5faXFaZEw0elM1OWtidWU0a1lZQ2ZEUXA4TlBrOWIxU3pwWlp1RjZPdXFpZnFBNXhZTnZNcjBtaWxlSFVOMVVpbVp6eUw0bkJKRWJlWWE4bkExVHJrSUFfc1F4YV9xMXk4M0lNOEJmZ3rSAXZBVV95cUxOcE9DR0FRc0FjY1o1YWJRYXI3OVlFMUxYWmJEUXRwTGlzZ2RMNnJnNXdTWnBVd2I2QVNfNHhuMlhBYVk5OTVncWEwaGRLMld4dUdmdE5ZZVJRd2NESVFyOGQ3MXhyUTdJWHZjZTJSRktnaTZuRlNn?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "事故",
-   "region": "備前市",
-   "pub": "2026-12-26T14:08:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "53f79443c70f5290",
-   "title": "岡山県北部で積雪 真庭市などで大雪警報発令（山陽新聞デジタル）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90UlliMWZtdm5HUTdwUE9sNWlGTjFWdEdqVVhRQXFYODhEOWVwYUxvMmxaTUNJWjBJcUhSUE1zS3VTLUN6UV9kS2drenladi1zSExtc0Fyak9oMUo5Wmw2bVBmdTFyMnRRYlcxUEZwZUR0d19vak1KT3NYS2R3TGc?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "災害",
-   "region": "真庭市",
-   "pub": "2026-12-26T11:05:22+09:00",
    "event_date": "",
    "chk": "ok"
   }
