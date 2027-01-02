@@ -1,25 +1,25 @@
 {
- "updated": "2027-01-02T17:33:16.370182+09:00",
+ "updated": "2027-01-03T00:48:08.058092+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 674,
-   "adopted": 340,
-   "new": 95
+   "raw": 681,
+   "adopted": 333,
+   "new": 107
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 697,
-   "adopted": 61,
-   "new": 8
+   "raw": 682,
+   "adopted": 52,
+   "new": 7
   },
   "Bingニュース": {
    "ok": 22,
    "ng": 0,
    "raw": 55,
-   "adopted": 32,
+   "adopted": 33,
    "new": 18
   },
   "岡山県(緊急情報)": {
@@ -67,9 +67,9 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 15,
-   "adopted": 15,
-   "new": 0
+   "raw": 12,
+   "adopted": 12,
+   "new": 3
   }
  },
  "stale_ids": {
@@ -482,19 +482,95 @@
   "81c376884c0c8536": "2027-01-02",
   "91b470c79e015414": "2027-01-02",
   "5b06f8b0430b6893": "2027-01-02",
-  "8fbe643de71a2e38": "2027-01-02"
+  "8fbe643de71a2e38": "2027-01-02",
+  "bc123aa059ab1e69": "2027-01-03",
+  "e7fbb1c6881ca816": "2027-01-03",
+  "2cb0d7e038f87e13": "2027-01-03",
+  "17706384cfaee550": "2027-01-03",
+  "fc087ebcf77bb749": "2027-01-03",
+  "2474cd20f5da1818": "2027-01-03",
+  "b6ad4915cd11637e": "2027-01-03",
+  "f3f74e1b8de5227a": "2027-01-03",
+  "1c0396b7583ed82c": "2027-01-03",
+  "387a939e189c716f": "2027-01-03",
+  "cf2966832fa81d01": "2027-01-03",
+  "d175a00241bca36c": "2027-01-03",
+  "cb0171b04482cfa6": "2027-01-03",
+  "8d224541a111e98a": "2027-01-03"
  },
  "verify_report": {
-  "time": "2027-01-02T17:33:16.370182+09:00",
-  "tried": 27,
-  "ok": 11,
-  "old": 16,
-  "ng": 0,
-  "reasons": {},
-  "samples": [],
+  "time": "2027-01-03T00:48:08.058092+09:00",
+  "tried": 18,
+  "ok": 3,
+  "old": 14,
+  "ng": 1,
+  "reasons": {
+   "fetch:<HTTPError 404: 'Not Found'>": 1
+  },
+  "samples": [
+   {
+    "title": "岡山・玉野市沖でミニボートが転覆 乗船の兄弟2人は軽傷 当時は強風・波浪注意報発",
+    "source": "Yahoo!ニュース",
+    "reason": "fetch:<HTTPError 404: 'Not Found'>",
+    "detail": "news.yahoo.co.jp"
+   }
+  ],
   "fixed": 0
  },
  "items": [
+  {
+   "id": "d65d46476b2488a7",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】北部では、なだれに注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2027-01-02T23:29:10+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "8fba147c16a21b20",
+   "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】北部では、なだれに注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2027-01-02T23:29:10+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "881e78e7e19a60d3",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（その他注意報）「【岡山県雷・なだれ・着雪注意報】北部では、なだれに注意してください。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2027-01-02T23:29:08+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "23d24a9aedf354d7",
+   "title": "「釣りをしていたところ転覆した」玉野市日之出海岸沖でミニボートが転覆 通りかかった漁船により救助され命に別状はなし 当時玉野市には強風・波浪注意報",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oX2Y2ZEVDS0JOdGJuY3MxV0EyLUc3Ny1NZEVibHhGT0ZBQ05IRmxCdlZXN0NiTWZ1TXcwcU9mVjB3M0Qzb1ZGd0xTVEJnOGRPa3BRVVotMzBMdw?oc=5",
+   "source": "TBS NEWS DIG",
+   "cat": "災害",
+   "region": "玉野市",
+   "pub": "2027-01-02T17:48:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "63fdf5bd25ba49d8",
+   "title": "岡山・玉野市沖でミニボートが転覆 乗船の兄弟2人は軽傷 当時は強風・波浪注意報発表中（KSB瀬戸内海放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xZWZmUFVsbi1SQnZ3TGMxZUtlM2xra19HNnBPLXhUYWJ5ODZPT2dsUmE4aTV5V0pIUDZ0Tzk1cmpya0Qtc0ZfMmtxbkgySDl4MzROVTNHenljWWVJNzV4RHdkdXU5RlAxNi1pM1d1RmZwbWlYQWN4X193eEtDcXM?oc=5",
+   "source": "Yahoo!ニュース",
+   "cat": "災害",
+   "region": "玉野市",
+   "pub": "2027-01-02T17:19:05+09:00",
+   "event_date": "",
+   "chk": "ng",
+   "chk_n": 1
+  },
   {
    "id": "ba624840b4efef73",
    "title": "岡山・玉野市沖でミニボートが転覆 乗船の兄弟2人は軽傷 当時は強風・波浪注意報発表中",
@@ -503,6 +579,17 @@
    "cat": "災害",
    "region": "玉野市",
    "pub": "2027-01-02T17:19:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "a8b3f8ce307af33f",
+   "title": "【風雪関連】米子道の通行止め解除 湯原―米子間の上下線 ＪＲ因美線が運転再開 智頭―美作加茂間",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJZ0g5RjRReTgwLVY0NkZlZDlnSnRGQW1IZVlubUpIaUhvVVZDWnAyTk0yeXNoc0FQbGJEbmZ3NkQwWXZmV2dQQ2hFMTM0clBi?oc=5",
+   "source": "日本海新聞",
+   "cat": "災害",
+   "region": "美作市",
+   "pub": "2027-01-02T16:10:00+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -961,18 +1048,6 @@
    "chk": "ok"
   },
   {
-   "id": "e7885d075d99d214",
-   "title": "2027年1月2日(土)～1月3日（日）岡山週末イベントスケジュール",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9HXzA5LVRfb2VkckZ4RUt6Zl9RZC1kdjhOVU10S3l3X0g3MFM5d0JnOFR0TjVGLXU0S0VIajc3bUFlaG9QLUJodlRB?oc=5",
-   "source": "岡山おにさんぽ",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-31T02:39:31+09:00",
-   "event_date": "2027-01-02",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
    "id": "3d65ddc765c730db",
    "title": "第7回宴joy備中地酒フェスSAKEべ！！",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBGX3RUQnRObFkweGpzUnI1bUpqRVQ4TjNfNTk1OVFRRGxMSmJWR18zMlBGZkQ5YmV1Q1JONWlnYWtBY0RELTZpVjZB?oc=5",
@@ -1058,6 +1133,17 @@
    "cat": "催し",
    "region": "県内・その他",
    "pub": "2026-12-30T19:26:00+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "a3daf846a11d372f",
+   "title": "岡山大学、南米2カ国の県人会が推薦した候補生と学生の交流会を開催",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oV2R1d3k5dkc2UXlrNkczakdLQmZBbmlqQmlEeUxKbUFod1hmazVmejlmWWhUR3lscUZlSjVKNjJQckhHWEhhLTVmLWlwQ1NsUkNZNUs3bGt4UE5XR1pj?oc=5",
+   "source": "とれまがニュース",
+   "cat": "催し",
+   "region": "県内・その他",
+   "pub": "2026-12-30T19:18:41+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -2373,175 +2459,6 @@
    "region": "県内・その他",
    "pub": "2026-12-27T01:52:00+09:00",
    "event_date": ""
-  },
-  {
-   "id": "eeb0804daf49942e",
-   "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】北部では、落雷に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-26T23:56:17+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "51d0f7f64301f246",
-   "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】北部では、落雷に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-26T23:56:17+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "14412e3b7b40c6ba",
-   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（大雪）「【岡山県大雪警報・注意報】注意報を解除します。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-26T23:56:02+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "8169c4da0aaa8b3c",
-   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（その他注意報）「【岡山県雷・着雪注意報】北部では、落雷に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-26T23:56:02+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "8de6543623ada2dd",
-   "title": "【岡山地方気象台】気象特別警報・警報・注意報「【岡山県気象警報・注意報】北部では、大雪や落雷、電線等への着雪に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-26T22:58:04+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "24370bb83dd56de4",
-   "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】北部では、大雪や落雷、電線等への着雪に注意してください。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-26T22:58:04+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "7b91c98db29a3e87",
-   "title": "「呼吸ができないような、涙だけがポロポロ」15年前に娘を殺害された父親 事件後の歩みや自らの思い【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSMkxiQm0zSFNsMktRNGhGeXFUcGZORlBrbndVb094MFBxc004TDhIMlJyX2g1WmxGaDJSX1FqUEJ6RWpXUktVbWdxT1VCYnZTalBxNTN4RmhMQQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "cat": "事件",
-   "region": "県内・その他",
-   "pub": "2026-12-26T20:00:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "6a818b7b4c24480d",
-   "title": "備前で歩行者の女性はねられ重体 容疑で車の男逮捕",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXRHdISmVkQjhmM2pWTzhFcG1nYlNvTkdZMHNmZ1RxSFA1cjFPdUdHXzBpSzNuUGZDTHdCVkxJaHhKaHRXUGFwTlhCVW5yU3NBa1lBTjlBLThWejZzcl9zUkozTFVpcWYtMXlDLVpB?oc=5",
-   "source": "au Webポータル",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-26T18:36:23+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "9131371f12dd2401",
-   "title": "備前で歩行者の女性はれられ重体 容疑で車の男逮捕",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WR1BrX21IZGZtc3ppcWxvOFRRNXY2LUdmdjh6SFhlaFhFdW9JNzUxV01nVUR5Z1ZsenVRUmxwWVM1bUl6OVBPV3ZZSTlSbnRYWFZsSlFKdHVzd2hBOWFYb0t2cGtUVjA?oc=5",
-   "source": "山陽新聞",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-26T18:36:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "2f24651ca2e8ebf0",
-   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（暴風）「【岡山県暴風（雪）警報・注意報】注意報を解除します。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-26T18:35:55+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "826077774ed8b0a2",
-   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（波浪）「【岡山県波浪警報・注意報】注意報を解除します。」",
-   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
-   "source": "気象庁",
-   "cat": "災害",
-   "region": "県内・その他",
-   "pub": "2026-12-26T18:35:55+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "9cfd064ca5442c36",
-   "title": "岡山大学Jホールレインボーコンサート バレエとピアノと語りによる「くるみ割り人形」ハイライト",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pT1hRdEtzTnZwYm5URmp3UU1mR0JjeDVXbkdvMHluOGMwczEwRndKLXpMNEtNTVpVZFVfY3NCeVJZTUx6aXB6MWx3?oc=5",
-   "source": "OHK岡山放送",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-26T18:15:28+09:00",
-   "event_date": "",
-   "chk": "ng",
-   "chk_n": 3
-  },
-  {
-   "id": "fa1e362c5b47974d",
-   "title": "厳しい冷え込みで岡山県北に大雪警報 津山市では去年より２３日遅い初雪を観測【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wOXdvcVFZVVN5UjNNc0hZSGRJMFk3S2FacEhGb2dwWnBpMi1pQ3k4R05ySkpPZVNRLVlRMVhBa2ZpTC1VelNfS2FwRGNZTWdQbThhVUJLZjM0VENP?oc=5",
-   "source": "OHK岡山放送",
-   "cat": "災害",
-   "region": "津山市",
-   "pub": "2026-12-26T18:12:01+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "590b821007d62f54",
-   "title": "厳しい冷え込みで岡山県北に大雪警報 津山市では去年より２３日遅い初雪を観測【岡山】（OHK岡山放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OYVUxUUZaN1YyUWRHbHp5dDlWRi1RNW54dVkySU05UlZVSGhpaTV6QnNteVB0Mkw1X203STFtS2ZheDVTNUVrdzFFdDlUaTY0VjZZSkFEX1F1a3BKbWJuRVdyX052cHBlTTVzTnhCMXd6Y0RkY3ZYd2wxR2IwVFE?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "災害",
-   "region": "津山市",
-   "pub": "2026-12-26T18:11:02+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "50e551eefa68dd2a",
-   "title": "道路を横断中の高齢女性が乗用車にはねられ重体 車を運転していた４１歳の男を現行犯逮捕【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91eG9Ec240bEZVTDdiNU1fbmdKenFwRlhmdXlhLUgtR0duTk0zSDNJVmtqTUJXcmZpVmtjSmxfX3pySkVzZEs0cFI2M1A2Vm9lSWZxeUt3Mk5TVlJ5WkJkUzAyWjdyalM0eHVrStIBckFVX3lxTFBXY1RkUnIyUFNTaktXUU5qMGZUTjVpdEwwUE1rYjZpczM2YXJOSEotRjdPTlUyRXB4eUhzOHJUcjJGMjNTVzlNdWUxXzJQTmJTdkxUb25hSDJNWFQ2YXhaX0wwY2RmNFg1WGNFYUltWlZiUQ?oc=5",
-   "source": "ｄメニューニュース",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-26T18:00:00+09:00",
-   "event_date": "",
-   "chk": "ok"
-  },
-  {
-   "id": "efbef83553505bed",
-   "title": "備前市伊部で87歳女性はねられ重体の模様 会社員の男（41）を過失運転傷害で逮捕【岡山】 (RSK山陽放送)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS3N4MVJ5VHhtNlFwUEFCY3hBLWlJcTZCcGtVZGZUY0lVdFJYVWtENzMzZDNuSVpIUnFTOHA5Umx2aXViS09fcll3LXE5MU5sSVA5XzNnNjhBSWVXVjlSTklfTHo2N1Q1TkpUTmF5b2hhNGc4c0NydVNtUWd1M3FLaDZaOWtvdjdsSzdvWTRR?oc=5",
-   "source": "Yahoo!ニュース",
-   "cat": "事故",
-   "region": "備前市",
-   "pub": "2026-12-26T17:40:25+09:00",
-   "event_date": "",
-   "chk": "ok"
   }
  ]
 }
