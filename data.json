@@ -1,26 +1,26 @@
 {
- "updated": "2027-01-03T00:48:08.058092+09:00",
+ "updated": "2027-01-03T05:21:26.746237+09:00",
  "source_stats": {
   "Googleニュース": {
    "ok": 22,
    "ng": 0,
-   "raw": 681,
-   "adopted": 333,
-   "new": 107
+   "raw": 678,
+   "adopted": 334,
+   "new": 101
   },
   "Googleニュース(媒体別)": {
    "ok": 16,
    "ng": 0,
-   "raw": 682,
-   "adopted": 52,
-   "new": 7
+   "raw": 688,
+   "adopted": 53,
+   "new": 8
   },
   "Bingニュース": {
-   "ok": 22,
-   "ng": 0,
-   "raw": 55,
-   "adopted": 33,
-   "new": 18
+   "ok": 19,
+   "ng": 3,
+   "raw": 39,
+   "adopted": 25,
+   "new": 14
   },
   "岡山県(緊急情報)": {
    "ok": 1,
@@ -67,9 +67,9 @@
   "気象庁": {
    "ok": 1,
    "ng": 0,
-   "raw": 12,
-   "adopted": 12,
-   "new": 3
+   "raw": 13,
+   "adopted": 13,
+   "new": 4
   }
  },
  "stale_ids": {
@@ -496,13 +496,22 @@
   "cf2966832fa81d01": "2027-01-03",
   "d175a00241bca36c": "2027-01-03",
   "cb0171b04482cfa6": "2027-01-03",
-  "8d224541a111e98a": "2027-01-03"
+  "8d224541a111e98a": "2027-01-03",
+  "0ab50ca6ad0f49f2": "2027-01-03",
+  "9f29ff5dc58c8c7d": "2027-01-03",
+  "3006bef4efe61232": "2027-01-03",
+  "f830b41c9c81f70d": "2027-01-03",
+  "8bfa7dea0267cdbc": "2027-01-03",
+  "e3117d06492c87d7": "2027-01-03",
+  "de5ced0acf7ed8a2": "2027-01-03",
+  "bcf76e8c1f14c67a": "2027-01-03",
+  "d9a07138b82103e7": "2027-01-03"
  },
  "verify_report": {
-  "time": "2027-01-03T00:48:08.058092+09:00",
-  "tried": 18,
-  "ok": 3,
-  "old": 14,
+  "time": "2027-01-03T05:21:26.746237+09:00",
+  "tried": 11,
+  "ok": 1,
+  "old": 9,
   "ng": 1,
   "reasons": {
    "fetch:<HTTPError 404: 'Not Found'>": 1
@@ -518,6 +527,16 @@
   "fixed": 0
  },
  "items": [
+  {
+   "id": "2cce6b8b2296b781",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（その他注意報）「【岡山県なだれ注意報】注意報を解除します。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2027-01-03T03:30:11+09:00",
+   "event_date": ""
+  },
   {
    "id": "d65d46476b2488a7",
    "title": "【岡山地方気象台】気象警報・注意報（Ｈ２７）「【岡山県気象警報・注意報】北部では、なだれに注意してください。」",
@@ -549,6 +568,36 @@
    "event_date": ""
   },
   {
+   "id": "8dc26493d99777c4",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（大雪）「【岡山県大雪警報・注意報】注意報を解除します。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2027-01-02T23:29:08+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "2798df17be3463c3",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（波浪）「【岡山県波浪警報・注意報】注意報を解除します。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2027-01-02T20:10:11+09:00",
+   "event_date": ""
+  },
+  {
+   "id": "db508cee3c99a779",
+   "title": "【岡山地方気象台】気象警報・注意報（Ｒ０６）（暴風）「【岡山県暴風（雪）警報・注意報】注意報を解除します。」",
+   "url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=330000",
+   "source": "気象庁",
+   "cat": "災害",
+   "region": "県内・その他",
+   "pub": "2027-01-02T20:10:11+09:00",
+   "event_date": ""
+  },
+  {
    "id": "23d24a9aedf354d7",
    "title": "「釣りをしていたところ転覆した」玉野市日之出海岸沖でミニボートが転覆 通りかかった漁船により救助され命に別状はなし 当時玉野市には強風・波浪注意報",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oX2Y2ZEVDS0JOdGJuY3MxV0EyLUc3Ny1NZEVibHhGT0ZBQ05IRmxCdlZXN0NiTWZ1TXcwcU9mVjB3M0Qzb1ZGd0xTVEJnOGRPa3BRVVotMzBMdw?oc=5",
@@ -569,7 +618,7 @@
    "pub": "2027-01-02T17:19:05+09:00",
    "event_date": "",
    "chk": "ng",
-   "chk_n": 1
+   "chk_n": 2
   },
   {
    "id": "ba624840b4efef73",
@@ -634,6 +683,17 @@
    "cat": "事件",
    "region": "玉野市",
    "pub": "2027-01-02T12:54:56+09:00",
+   "event_date": "",
+   "chk": "ok"
+  },
+  {
+   "id": "df755d7191511a4b",
+   "title": "【画像】交差点で衝突事故 酒気帯び運転の疑いで会社員(51)を逮捕 岡山・玉野市",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkSVhVVHJrTHl2bUJXeXRkNXQ3Q09vTGpvbU0ta0w3aGZ1c2xNR0w2OFZEenF3d3dBNUcyYUprTk80SDcxbTBsR2lFc0xOMWJuMmJhVUw0N1RTSmpPd1JqSXlqTUp6dWV3U1I1cE5tZ1QxUnpvbTMzbGVkRVk?oc=5",
+   "source": "ライブドアニュース",
+   "cat": "事故",
+   "region": "玉野市",
+   "pub": "2027-01-02T12:42:23+09:00",
    "event_date": "",
    "chk": "ok"
   },
@@ -2439,26 +2499,6 @@
    "event_date": "",
    "chk": "ng",
    "chk_n": 3
-  },
-  {
-   "id": "485060cd369708e5",
-   "title": "【きょうだけ】大阪・巨大ビル最上階で「ミニマルシェ」、岡山 ...",
-   "url": "https://news.yahoo.co.jp/articles/3d3242517478c0e967c2b4405a781ec19e8c56b2",
-   "source": "Yahoo!ニュース",
-   "cat": "催し",
-   "region": "県内・その他",
-   "pub": "2026-12-27T03:03:00+09:00",
-   "event_date": ""
-  },
-  {
-   "id": "81352c7c16892aa0",
-   "title": "酒酔い運転で追突、けが負わす 容疑で男逮捕 岡山",
-   "url": "https://www.sanyonews.jp/article/2045364/?c=39546741839462401",
-   "source": "山陽新聞デジタル",
-   "cat": "事故",
-   "region": "県内・その他",
-   "pub": "2026-12-27T01:52:00+09:00",
-   "event_date": ""
   }
  ]
 }
